@@ -742,7 +742,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il régule la communication de données financières d'entreprises par la Banque de France aux assureurs et gestionnaires."
+      "ai_summary": "Ce décret modifie les modalités de communication de données financières d'entreprises par la Banque de France aux organismes d'assurance et sociétés de gestion, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "24c9e432b9fac063",
@@ -814,7 +814,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet arrêté applique les obligations de lutte contre le blanchiment de capitaux et le financement du terrorisme prévues par le code monétaire et financier."
     },
     {
       "hash": "ecb6f230846bb7f9",
@@ -832,7 +832,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet arrêté applique les dispositions du code monétaire et financier relatives au gel des avoirs, à la lutte anti-blanchiment et au contrôle des flux financiers."
     },
     {
       "hash": "c6476cf450ba24be",
@@ -1031,24 +1031,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet arrêté applique les règles de lutte contre le blanchiment de capitaux et le financement du terrorisme définies au code monétaire et financier."
-    },
-    {
-      "hash": "858f779fd076b6a8",
-      "source_name": "AMF - Actualités",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "L'AMF publie ses recommandations sur la liquidité des fonds monétaires",
-      "url": "https://www.amf-france.org/fr/actualites-publications/actualites/lamf-publie-ses-recommandations-sur-la-liquidite-des-fonds-monetaires#xts=607212&at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
-      "author": "",
-      "published": "2026-10-30T11:03:47",
-      "summary": "Actualité                  Fonds monétaires              Gestion d&#039;actifs              Coopération                    L&#039;AMF publie ses recommandations sur la liquidité des fonds monétaires",
-      "score": 82,
-      "score_breakdown": "+10 mots forts: amf | +25 Source FR | +20 Géo FR: amf | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'AMF encadre la liquidité des fonds monétaires pour assurer la stabilité financière et protéger les investisseurs."
     },
     {
       "hash": "fc04d37b995beaab",
@@ -1372,7 +1354,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e77a28728f182c2a",
@@ -1501,60 +1483,6 @@
       "ai_summary": "Les réformes AML de Taiwan renforcent la lutte anti-blanchiment via la transparence des bénéficiaires et la conformité des cryptoactifs."
     },
     {
-      "hash": "1166ab93ed73707a",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Ireland: understanding the regulatory framework amid fresh legislative developments",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/ireland-understanding-the-regulatory-framework-amid-fresh-legislative-developments",
-      "author": "Karen Reynolds,Connor Cassidy,Aishlinn Gannon,Paula Shine,Lorna Murphy",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Ireland’s regulators are sharpening their focus on financial crime, sanctions, AI and cybersecurity. With corporate enforcement capacity being strengthened and new rules targeting areas including greenwashing, companies face a broader range of investigative and compliance risks.",
-      "score": 72,
-      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: compliance | +5 mots moyens: risk | +3 Presse | +10 Géo EU: ireland | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des cadres réglementaires irlandais, de la lutte contre la criminalité financière, des sanctions et des risques de conformité accrus pour les entreprises."
-    },
-    {
-      "hash": "0ff14730eba1dd83",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Italy: authorities zero in on tax evasion",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/italy-authorities-zero-in-tax-evasion",
-      "author": "Giuseppe Fornari,Enrico Di Fiorino,Emanuele Angiuli,Lorena Morrone",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Tax evasion, corruption and cybercrime are firmly on Italy’s enforcement agenda. New sanctions offences and proposed reforms to corporate liability could reshape the risks for companies, placing still greater emphasis on effective compliance programmes and remediation.",
-      "score": 72,
-      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: compliance | +5 mots moyens: risk | +3 Presse | +10 Géo EU: italy | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des risques de fraude fiscale, corruption et criminalité informatique en Italie."
-    },
-    {
-      "hash": "dd3c1e0e7068af79",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Compliance: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/compliance-the-uk-perspective",
-      "author": "Margaret B Beasley,Mark Hunting,Bryan McCracken ,Anisha Sandhu",
-      "published": "2026-10-30T09:00:00",
-      "summary": "UK corporate compliance lacks mandatory programmes but benefits from effective risk-targeted, friction-based, culture-driven controls to prevent financial crimes such as bribery, fraud and money laundering. Key elements include tailored risk assessments, proportionate procedures, top-level commitment, due diligence, communication and ongoing monitoring, with enhanced requirements for regulated ent...",
-      "score": 72,
-      "score_breakdown": "+20 mots critiques: money laundering, fraud | +20 mots forts: due diligence, compliance | +5 mots moyens: risk | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de la conformité financière en analysant les mécanismes de prévention des crimes financiers au Royaume-Uni."
-    },
-    {
       "hash": "a2eb0a0e5c46999d",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -1588,7 +1516,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cette loi renforce la régulation économique et la concurrence outre-mer, encadrant les pratiques commerciales pour lutter contre l'inflation et garantir la conformité des entreprises aux règles de marché."
+      "ai_summary": "Cette loi renforce la régulation économique et la concurrence outre-mer, encadrant les pratiques commerciales, ce qui relève de la conformité réglementaire et de la gouvernance économique."
     },
     {
       "hash": "103dd2c5d9ccc876",
@@ -1714,7 +1642,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de directives sur l'externalisation et la diligence raisonnable client, éléments clés de la lutte anti-blanchiment."
+      "ai_summary": "Cet article concerne la conformité en matière de lutte anti-blanchiment et de due diligence client dans les arrangements d'externalisation."
     },
     {
       "hash": "6fd5a9831a0873e4",
@@ -1786,7 +1714,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA évalue la résilience des banques et les risques de conformité incluant les menaces cyber et la vulnérabilité des emprunteurs."
+      "ai_summary": "L'article concerne la conformité financière car il rapporte l'évaluation des risques des banques EU/EEA par l'EBA, régulateur clé de la conformité bancaire."
     },
     {
       "hash": "19fbbceaf5e2eb5c",
@@ -1915,24 +1843,6 @@
       "ai_summary": "Cet article traite de la conformité AML/CFT en analysant comment les superviseurs bancaires font face aux défis actuels de la lutte anti-blanchiment."
     },
     {
-      "hash": "8477a70388b3b9c6",
-      "source_name": "AMLA - Anti-Money Laundering Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Call for expression of interest: technology providers roundtable on partnerships for information sharing",
-      "url": "https://www.amla.europa.eu/call-expression-interest-technology-providers-roundtable-partnerships-information-sharing_en",
-      "author": "",
-      "published": "2026-10-30T11:44:58",
-      "summary": "AMLA and the European Data Protection Board (EDPB) are inviting technology providers with practical experience of AML/CFT information-sharing arrangements to join an online roundtable on 30 November 2026.",
-      "score": 67,
-      "score_breakdown": "+20 mots forts: aml, cft, amla | +15 Source EU | +10 Géo EU: amla, edpb | ×1.5 (<24h)",
-      "doc_type": "CONSULTATION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne le partage d'informations sur la lutte anti-blanchiment et contre le financement du terrorisme entre prestataires technologiques."
-    },
-    {
       "hash": "cf715aaef9725faf",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -1967,6 +1877,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "La CNIL sanctionne le non-respect des obligations légales en matière de protection des données, relevant de la conformité réglementaire."
+    },
+    {
+      "hash": "972118de1b167938",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer",
+      "url": "https://www.lemonde.fr/societe/video/2026/11/29/fraude-sur-airbnb-enquete-sur-les-milliers-d-annonces-illegales-que-la-plateforme-laisse-prosperer_6816241_3224.html",
+      "author": "",
+      "published": "2026-11-29T05:00:52",
+      "summary": "Alors qu’une grave crise du logement touche la France, « Le Monde » a enquêté sur la fraude aux meublés touristiques, et dénombré pour la première fois les annonces illégales dans la capitale. Grâce à la complicité passive des plateformes de location, il est très facile de contourner la loi.",
+      "score": 64,
+      "score_breakdown": "+20 mots critiques: fraude, fraud | +3 Presse | +20 Géo FR: france | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "90634515714f5113",
@@ -2128,7 +2056,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA surveille les risques systémiques, les ratios prudentiels et les expositions en devises des banques de l'UE."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire européenne, des risques de change et de la concentration de marché des banques étrangères."
     },
     {
       "hash": "6f92e7c0254b4bd9",
@@ -2365,60 +2293,6 @@
       "ai_summary": "Cet article traite du retrait de quatre pays de la liste grise du GAFI suite à leurs progrès en conformité anti-blanchiment et anti-terrorisme."
     },
     {
-      "hash": "a79183d5503129ca",
-      "source_name": "Corporate Compliance Insights",
-      "source_type": "press",
-      "category": "presse",
-      "title": "On Theranos & Holmes, We Can See Everything — the Fraud Is Still Clear",
-      "url": "https://www.corporatecomplianceinsights.com/theranos-holmes-we-can-see-everything-fraud-still-clear/",
-      "author": "Jennifer L. Gaskin",
-      "published": "2026-10-30T11:00:53",
-      "summary": "For those softening to ex-founder after new movie, don’t lose sight of the hard facts\nThe post On Theranos &#038; Holmes, We Can See Everything — the Fraud Is Still Clear appeared first on Corporate Compliance Insights.",
-      "score": 57,
-      "score_breakdown": "+20 mots critiques: fraud | +10 mots forts: compliance | +5 mots moyens: ppe | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de la fraude Theranos et concerne la conformité financière car il expose les manquements éthiques et légaux d'une entreprise."
-    },
-    {
-      "hash": "0e784e53e09aee53",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Forensic accounting skills in investigations: the US perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/forensic-accounting-skills-in-investigations-the-us-perspective",
-      "author": "Eric Hines,Kyla Curley,Joshua Dennis,Snežana Gebauer",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Global investigations increasingly demand multidisciplinary forensic expertise to address complex financial misconduct amid evolving technology and regulations. Forensic accountants, technologists and intelligence specialists collaborate with legal teams, employing data analytics, AI tools and corporate intelligence to uncover fraud, assess controls, trace assets and support regulatory compliance ...",
-      "score": 57,
-      "score_breakdown": "+20 mots critiques: fraud | +10 mots forts: compliance | +5 mots moyens: regulation | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "La comptabilité judiciaire aide à détecter et prouver les fraudes financières, directement liée à la conformité et au contrôle interne."
-    },
-    {
-      "hash": "55fbfa234ced6236",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "The evolution of risk management in global investigations",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/the-evolution-of-risk-management-in-global-investigations",
-      "author": "John Gibson",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Corporate criminal risk management now demands political literacy alongside legal compliance. US enforcement shifts from rule-based to transactional resolutions influenced by geopolitics; whistleblower rewards globalise; UK law mandates self-policing via strict liability; sanctions risk grows; and independent internal investigations face heightened scrutiny.",
-      "score": 57,
-      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: compliance | +5 mots moyens: risk | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "La gestion des risques pénaux exige la conformité légale et implique la conformité financière via les enquêtes, sanctions et resolutions."
-    },
-    {
       "hash": "56432be56bbea4a1",
       "source_name": "ACPR",
       "source_type": "rss",
@@ -2452,7 +2326,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "57fe7475745dc28e",
@@ -2488,7 +2362,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "62c4278db2d86d88",
@@ -2596,7 +2470,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté définit les modalités de constitution des garanties financières requises pour les activités d'exploitation minière, assurant la conformité réglementaire des opérateurs miniers."
+      "ai_summary": "Cet arrêté régule la constitution des garanties financières requises pour les travaux miniers, assurant que les exploitants disposent de ressources suffisantes pour couvrir leurs obligations de restauration environnementale et financière."
     },
     {
       "hash": "8f1d6348db5b825b",
@@ -2956,7 +2830,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Binance se retire d'Europe faute de conformité réglementaire MiCA, illustrant les exigences strictes de conformité financière de l'UE sur les cryptoactifs."
+      "ai_summary": "Binance se retire d'Europe faute de conformité réglementaire MiCA, illustrant l'importance du respect des normes de licences financières."
     },
     {
       "hash": "725ce317ca8bdd10",
@@ -3085,24 +2959,6 @@
       "ai_summary": "Monaco améliore son conformité financière en renforçant ses contrôles contre le blanchiment d'argent pour sortir de la liste grise du GAFI."
     },
     {
-      "hash": "66de2fb6d35c7dcd",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Extraterritoriality: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/extraterritoriality-the-uk-perspective",
-      "author": "Matthew Banham,Sara Thomas Arano",
-      "published": "2026-10-30T09:00:00",
-      "summary": "UK extraterritorial corporate liability laws, expanded by ECCTA and CPA 2026, enable prosecution of overseas misconduct with UK connections, covering economic crimes, bribery, fraud, sanctions and modern slavery. Enforcement relies on territorial jurisdiction, senior manager attribution and investigatory powers, demanding robust compliance in multinational organisations.",
-      "score": 49,
-      "score_breakdown": "+20 mots critiques: sanction, fraud | +10 mots forts: compliance | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des lois de responsabilité extraterritoriale couvrant les crimes économiques, la corruption et les sanctions."
-    },
-    {
       "hash": "e8d2bf67a5da7ed6",
       "source_name": "Conseil d'État (JURICAF)",
       "source_type": "rss",
@@ -3118,7 +2974,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "45770bc74bf36a4d",
@@ -3136,25 +2992,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire et de l'application convergente des règles de défaut par les autorités de l'UE/EEA."
-    },
-    {
-      "hash": "c7230bb414d1405c",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Switzerland: enforcement remains focused on financial institutions",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/switzerland-enforcement-remains-focused-financial-institutions",
-      "author": "Flavio Romerio,Claudio Bazzani,Reto Ferrari-Visca",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Money laundering, corruption and sanctions breaches remain firmly in Swiss authorities’ sights, with financial institutions facing particular scrutiny. Recent penalties linked to Operation Lava Jato and 1MDB, alongside increased sanctions enforcement, show the breadth of risks confronting companies.",
-      "score": 46,
-      "score_breakdown": "+20 mots critiques: sanction, money laundering | +5 mots moyens: risk | +3 Presse | +3 Géo Intl: switzerland | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte contre le blanchiment, la corruption et les violations de sanctions en Suisse."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la convergence de la supervision bancaire dans l'application des règles de défaut en Europe."
     },
     {
       "hash": "a5ffe88f4174e063",
@@ -3172,7 +3010,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ef353c9d9ee95e82",
@@ -3208,7 +3046,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0579ec116b779b9b",
@@ -3514,7 +3352,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "3658174ad597c87d",
@@ -3550,7 +3388,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article traite de la responsabilité des banques face aux fraudes financières et de leurs obligations de conformité dans la prévention des escroqueries et la protection des clients."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la responsabilité des banques face aux fraudes et de leurs obligations de vigilance envers les clients."
     },
     {
       "hash": "0d7c0eecb29f14aa",
@@ -3661,24 +3499,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de l'évolution des solutions GRC et des technologies de conformité en entreprise."
     },
     {
-      "hash": "f476f76cdc2abf7a",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Spain: a new dawn in corporate crime enforcement",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/spain-new-dawn-in-corporate-crime-enforcement",
-      "author": "Miguel García Casas,Marian Ruiz",
-      "published": "2026-10-30T09:00:00",
-      "summary": "A series of major investigations involving prominent companies and former government officials is testing Spain’s corporate liability framework. Effective compliance programmes can provide an exemption from criminal liability, making the strength of a company’s internal controls particularly consequential when misconduct comes to light.",
-      "score": 42,
-      "score_breakdown": "+10 mots forts: compliance | +5 mots moyens: internal control | +3 Presse | +10 Géo EU: spain | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la responsabilité pénale des sociétés et l'importance des programmes de conformité pour éviter les poursuites criminelles."
-    },
-    {
       "hash": "753a078b9b642f4b",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -3730,7 +3550,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des risques de blanchiment d'argent et de financement du terrorisme liés aux services de transfert de valeur informels, stablecoins et cryptoactifs."
+      "ai_summary": "Cet article concerne la lutte contre le blanchiment d'argent et le financement du terrorisme via les services de transfert informels et crypto-actifs."
     },
     {
       "hash": "9d244e86c78bb830",
@@ -3911,6 +3731,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite des obligations de signalement prudentiel pour les établissements de crédit."
+    },
+    {
+      "hash": "f5fcdee83c1812e7",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "📢 EBA publishes hotfix for Reporting Framework 4.4 – Phase 1 The European Banking Authority (EBA) has issued a hotfix for its Repo...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532741415190167552",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-11-29T09:45:05",
+      "summary": "📢 EBA publishes hotfix for Reporting Framework 4.4 – Phase 1\n\nThe European Banking Authority (EBA) has issued a hotfix for its Reporting Framework 4.4 – Phase 1, addressing technical issues identified following the release of the final technical package.\nThe updates include:\n\n🔹 The addition of a missing member.\n🔹 Amendments to a limited number of validation rules.\n🔹 Updates to the applicable reference date for the Pillar 3 modules.\n\nThe first reporting reference date remains 31 December 2026.\n\nT",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "a0f22437cfc2e8ad",
@@ -4180,7 +4018,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "1f8f4a4b2eef4230",
@@ -4216,7 +4054,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e080a5f7363fbc1b",
@@ -4234,7 +4072,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6f90681762ba5076",
@@ -4273,6 +4111,24 @@
       "ai_summary": "Meta a été sanctionnée de 805 millions d'euros pour accès illégal aux données personnelles des utilisateurs, relevant de la conformité réglementaire."
     },
     {
+      "hash": "9593d69946562218",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
+      "url": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
+      "author": "",
+      "published": "2026-11-29T05:00:32",
+      "summary": "Fraude au président, aux faux investissements… la jurisprudence tente de s’adapter aux nouveaux modes opératoires des escrocs. Le remboursement dépend du statut de l’opération en cause.",
+      "score": 34,
+      "score_breakdown": "+20 mots critiques: fraude, fraud | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "b151e27ea1cf4f10",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -4288,7 +4144,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite du respect obligatoire du Smic et de la conformité salariale des entreprises avec la réglementation du salaire minimum."
+      "ai_summary": "Cet article concerne la conformité financière car il traite du respect obligatoire du Smic et des obligations légales de conformité salariale des entreprises."
     },
     {
       "hash": "75919988dbedfdde",
@@ -4324,7 +4180,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les droits de douane et accusations de subventions illicites relèvent du droit commercial international, non de la conformité financière interne des entreprises."
+      "ai_summary": "Cet article concerne les sanctions commerciales et les enjeux de conformité réglementaire pour les entreprises exportatrices face aux nouvelles mesures tarifaires américaines."
     },
     {
       "hash": "a8e2e21cd96f2984",
@@ -4471,114 +4327,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de fraude financière, de blanchiment et de risques de non-respect des régulations."
     },
     {
-      "hash": "9982c66c96f695c4",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Fraude documentaire : Resistant AI fait de l’IA un nouveau standard de contrôle",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/les-emissions-partenaires/video-fraude-documentaire-resistant-ai-fait-de-l-ia-un-nouveau-standard-de-controle_VN-202610300417.html",
-      "author": "",
-      "published": "2026-10-30T10:30:23",
-      "summary": "#GRAND ANGLE - RESISTANT AI\nChristophe PALLÉE a reçu Jonathan Lemonnier, Directeur Marketing Produit de RESISTANT AI dans GRAND ANGLE. \nCette émission a été réalisée par notre partenaire Scribeo.",
-      "score": 34,
-      "score_breakdown": "+20 mots critiques: fraude, fraud | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte contre la fraude documentaire en utilisant l'IA comme outil de contrôle."
-    },
-    {
-      "hash": "225b7bb2078d3da9",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Privilege: the US perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/privilege-the-us-perspective",
-      "author": "Richard M Strassberg,Meghan K Spillane",
-      "published": "2026-10-30T09:00:00",
-      "summary": "The attorney–client privilege protects confidential legal communications, while attorney work-product shields materials prepared for litigation. Joint defence agreements preserve privilege among parties. Corporate privilege extends to employees under Upjohn factors. Privilege can be waived by disclosure, crime-fraud exception or inadvertent release. AI tool communications lack clear privi...",
-      "score": 34,
-      "score_breakdown": "+20 mots critiques: fraud | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de la conformité en abordant les protections légales contre la divulgation d'informations financières sensibles."
-    },
-    {
-      "hash": "5d8612d90f8a5988",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Greece: a comprehensive overview of corporate investigation and compliance intricacies",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/greece-comprehensive-overview-of-corporate-investigation-and-compliance-intricacies",
-      "author": "Ilias Anagnostopoulos,Jerina Zapanti,Alexandros Tsagkalidis",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Bribery can expose legal entities in Greece to substantial penalties, with further reforms on the horizon. As anti-corruption remains an enforcement priority, developments in environmental crime and AI are adding new dimensions to the investigations landscape.",
-      "score": 34,
-      "score_breakdown": "+10 mots forts: compliance | +3 Presse | +10 Géo EU: greece | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il aborde la lutte anti-corruption et les enquêtes d'entreprise."
-    },
-    {
-      "hash": "4d737d17e39c3bcf",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Fines, disgorgement, injunctions, debarment: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/fines-disgorgement-injunctions-debarment-the-uk-perspective",
-      "author": "Tom Epps,Benjamin Sharrock-Mason",
-      "published": "2026-10-30T09:00:00",
-      "summary": "",
-      "score": 34,
-      "score_breakdown": "+10 mots forts: eba | +3 Presse | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite des sanctions financières, restitutions et mesures d'exclusion imposées au Royaume-Uni en cas de violations de conformité."
-    },
-    {
-      "hash": "6dfdc0ab13ae490b",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Fines, disgorgement, injunctions, debarment: the US perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/fines-disgorgement-injunctions-debarment-the-us-perspective",
-      "author": "Matthew Kutcher,Alexandra Eber,Tom Peabody,George T Papademetriou",
-      "published": "2026-10-30T09:00:00",
-      "summary": "",
-      "score": 34,
-      "score_breakdown": "+10 mots forts: eba | +3 Presse | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite des sanctions financières et mesures punitives appliquées par les autorités américaines en matière de conformité réglementaire."
-    },
-    {
-      "hash": "551c3f505a099bbc",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Negotiating global settlements: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/negotiating-global-settlements-the-uk-perspective",
-      "author": "Nicholas Purnell KC,Kate Meakin,Jessica Chappatte,Eamon McCarthy-Keen",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Corporate criminal liability has evolved with statutory reforms expanding senior manager liability and introducing failure to prevent fraud offences. Settlement options include deferred prosecution agreements, civil recovery orders and plea agreements, each with distinct legal and strategic considerations, especially amid increasing global enforcement cooperation and complex multi-jurisdictional i...",
-      "score": 34,
-      "score_breakdown": "+20 mots critiques: fraud | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Les réformes de responsabilité pénale des dirigeants et les accords de règlement concernent directement la conformité financière."
-    },
-    {
       "hash": "9b3df30937114604",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -4615,42 +4363,6 @@
       "ai_summary": "Cet article concerne les incitations du DOJ aux lanceurs d'alerte pour signaler les infractions sanitaires."
     },
     {
-      "hash": "6a52fe4bc2f498b3",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Whistleblowers: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/whistleblowers-the-uk-perspective",
-      "author": "James Chadwick,Chantal Stroker",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Whistleblowing promotes corporate accountability and regulatory compliance, protected under the Employment Rights Act 1996. UK reforms consider financial incentives and stronger protections. The FCA and PRA impose strict whistleblowing controls on regulated firms. There are legal risks for whistleblowers and employers, with evolving case law and regulatory expectations emphasising transparency and...",
-      "score": 31,
-      "score_breakdown": "+10 mots forts: compliance | +5 mots moyens: risk | +3 Presse | +3 Géo Intl: fca | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des mécanismes de dénonciation imposés par les régulateurs financiers britanniques."
-    },
-    {
-      "hash": "4506ad528dc84c43",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Compliance: the US perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/compliance-the-us-perspective",
-      "author": "Kevin T Abikoff,Bryan Sillaman,Emma Baker,Jessica Griffith,Chelsea Samuels",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Corporate compliance programmes must evolve with legal standards, regulatory expectations and emerging risks such as AI. Key drivers include US Sentencing Guidelines, Delaware fiduciary duties, DOJ and SEC policies. Effective programmes require risk assessments, strong leadership tone, adequate resources, clear policies, training, whistleblower mechanisms, and continuous improvement to mitigate li...",
-      "score": 31,
-      "score_breakdown": "+10 mots forts: compliance | +5 mots moyens: risk | +3 Presse | +3 Géo Intl: doj | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de l'évolution des programmes de conformité aux États-Unis face aux normes légales et aux risques émergents."
-    },
-    {
       "hash": "7c392e3f524b3a01",
       "source_name": "JORF - Bancaire",
       "source_type": "rss",
@@ -4666,7 +4378,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4669f8016f4ca94c",
@@ -4774,7 +4486,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite de la fraude bancaire, des cyberattaques et des risques systémiques pour la stabilité financière liés à l'IA."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la fraude, des cyberattaques et des risques systémiques pour la stabilité bancaire liés à l'IA."
     },
     {
       "hash": "6ac7ccd23fce723c",
@@ -4846,7 +4558,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "2c9c3d4cbb5b84aa",
@@ -5026,7 +4738,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "d3064617ca47d8c7",
@@ -5098,7 +4810,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "5157522f7dad974e",
@@ -5188,7 +4900,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il établit les priorités de supervision bancaire portant sur la gestion des risques, la gouvernance et la cybersécurité."
+      "ai_summary": "Cet article concerne la conformité financière car il établit les priorités de supervision bancaire portant sur la gestion des risques, la gouvernance et la cybersécurité des banques."
     },
     {
       "hash": "44a9b1480cff6aca",
@@ -5242,7 +4954,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -5263,24 +4975,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende imposée par l'autorité de protection des données pour violations du RGPD."
     },
     {
-      "hash": "4fc985cdcef25b18",
-      "source_name": "Eurojust",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Practitioners exchange expertise on the response to evolving threats at Eurojust’s annual counter-terrorism meeting",
-      "url": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism",
-      "author": "",
-      "published": "2026-11-18T12:00:00",
-      "summary": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism.",
-      "score": 20,
-      "score_breakdown": "+15 Source EU | +10 Géo EU: eurojust | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "bfd179297cb4eed7",
       "source_name": "EDPB - European Data Protection Board",
       "source_type": "rss",
@@ -5294,6 +4988,24 @@
       "score_breakdown": "+10 mots forts: compliance | +15 Source EU | ×0.8 (14d)",
       "doc_type": null,
       "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "4fc985cdcef25b18",
+      "source_name": "Eurojust",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Practitioners exchange expertise on the response to evolving threats at Eurojust’s annual counter-terrorism meeting",
+      "url": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism",
+      "author": "",
+      "published": "2026-11-18T12:00:00",
+      "summary": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism.",
+      "score": 20,
+      "score_breakdown": "+15 Source EU | +10 Géo EU: eurojust | ×0.8 (14d)",
+      "doc_type": null,
+      "action_class": "info",
       "status": "new",
       "early_brief": false,
       "ai_summary": null
@@ -5314,7 +5026,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "500c2dd3054da1c9",
@@ -5461,60 +5173,6 @@
       "ai_summary": "Cet article concerne la conformité financière car Binance fait face à des crises de confiance liées à la régulation des cryptomonnaies."
     },
     {
-      "hash": "138f9e488e87e800",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Romania: EU reforms drive corporate accountability",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/romania-eu-reforms-drive-corporate-accountability",
-      "author": "Alexandru Ambrozie,Ana Stoenescu",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Billions of euros in estimated losses are at stake in active EPPO investigations in Romania. Against that backdrop, tax evasion, corruption and cybercrime remain enforcement priorities, while major EU-driven reforms promise important changes to corporate liability and compliance.",
-      "score": 19,
-      "score_breakdown": "+10 mots forts: compliance | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il aborde les réformes de responsabilité d'entreprise, la fiscalité et la lutte contre la fraude."
-    },
-    {
-      "hash": "135fc4908d85f122",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Introduction to Part I",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/introduction-part-i",
-      "author": "Judith Seddon,Eleanor Davison,Rita Mitchell,Jason Linder,Sonali Patel,Michelle de Kluyver",
-      "published": "2026-10-30T09:00:00",
-      "summary": "UK and US corporate criminal liability differ: UK law evolved from the identification doctrine to broader senior manager liability, while US law emphasises respondeat superior and compliance culture. Double jeopardy protections vary, with limited international recognition, complicating global investigations. Effective compliance programmes and strategic cooperation are crucial across inve...",
-      "score": 19,
-      "score_breakdown": "+10 mots forts: compliance | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne les différences de responsabilité pénale entre UK et US, incluant la conformité et les obligations des dirigeants."
-    },
-    {
-      "hash": "9a0c2cbd14d6239c",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Investigations into cryptocurrency and blockchain: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/investigations-cryptocurrency-and-blockchain-the-uk-perspective",
-      "author": "Caroline Black,Shannon Thomas,Morgan Lim",
-      "published": "2026-10-30T09:00:00",
-      "summary": "",
-      "score": 19,
-      "score_breakdown": "+10 mots forts: crypto | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne les enquêtes sur les cryptomonnaies et blockchain au Royaume-Uni, relevant de la conformité financière et anti-blanchiment."
-    },
-    {
       "hash": "ef43ef8d87aea2eb",
       "source_name": "FATF/GAFI (X)",
       "source_type": "rss",
@@ -5603,24 +5261,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite de l'application d'une loi anti-blanchiment de capitaux et de financement du terrorisme."
-    },
-    {
-      "hash": "278f5427aff728fa",
-      "source_name": "OpenSanctions",
-      "source_type": "rss",
-      "category": "autorite_intl",
-      "title": "Removing the `origin` field on entities",
-      "url": "https://www.opensanctions.org/changelog/53/",
-      "author": "",
-      "published": "2026-10-30T13:54:40",
-      "summary": "We have been using the `origin` field [at the statement level](/docs/statements/) to describe the origin of a given statement about an entity.\n\nHowever, we haven't found aggregating these at the entity level to be useful or particularly meaningful, and will therefore remove this field from FollowTheMoney JSON data published by OpenSanctions on February 15th, 2027.\n\nSpecifically, that means `entities.ftm.json` files, `entities.delta.json` files, and `targets.nested.json` files.\n\nYente installatio",
-      "score": 15,
-      "score_breakdown": "+20 mots critiques: sanction | +5 Source Intl | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f2833feb99211189",
@@ -5747,42 +5387,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il aborde la simplification des normes de capital bancaire et leur proportionnalité réglementaire."
-    },
-    {
-      "hash": "3de1e9fc36d8a053",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "🚨 𝗙𝗶𝗻𝗱𝗶𝗻𝗴 𝗘𝗕𝗔 𝗚𝘂𝗶𝗱𝗲𝗹𝗶𝗻𝗲𝘀 𝗮𝗻𝗱 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗦𝘁𝗮𝗻𝗱𝗮𝗿𝗱𝘀 𝗷𝘂𝘀𝘁 𝗴𝗼𝘁 𝘀𝗼 𝗺𝘂𝗰𝗵 𝗲𝗮𝘀𝗶𝗲𝗿!   Our new 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗼𝗿𝘆 𝗱𝗮𝘀𝗵𝗯𝗼𝗮𝗿𝗱 brings them together in o...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521925326067904512",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-10-30T13:25:48",
-      "summary": "🚨 𝗙𝗶𝗻𝗱𝗶𝗻𝗴 𝗘𝗕𝗔 𝗚𝘂𝗶𝗱𝗲𝗹𝗶𝗻𝗲𝘀 𝗮𝗻𝗱 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗦𝘁𝗮𝗻𝗱𝗮𝗿𝗱𝘀 𝗷𝘂𝘀𝘁 𝗴𝗼𝘁 𝘀𝗼 𝗺𝘂𝗰𝗵 𝗲𝗮𝘀𝗶𝗲𝗿!\n \nOur new 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗼𝗿𝘆 𝗱𝗮𝘀𝗵𝗯𝗼𝗮𝗿𝗱 brings them together in one place, helping you navigate the Single Rulebook and find the information relevant to your work.\n📄 𝗕𝗿𝗼𝘄𝘀𝗲 two dedicated pages: Guidelines and Recommendations on the first, Technical Standards on the second.\n📋 𝗘𝘅𝗽𝗹𝗼𝗿𝗲 document references, relevant legal provisions and status information, compliance and application dates, with links to supporting resources.\n🔎 𝗙𝗶𝗹𝘁𝗲𝗿 b",
-      "score": 15,
-      "score_breakdown": "+10 mots forts: compliance | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article présente un tableau de bord réglementaire facilitant l'accès aux directives EBA et normes techniques pour la conformité financière."
-    },
-    {
-      "hash": "e416fe40c53a1968",
-      "source_name": "BCE/ECB (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "Securitisation needs proper safeguards to help banks manage capital and foster lending, Supervisory Board member Pedro Machado tells Bloomberg (@business). When reviewing capital requirements, we should not lose sight of a holistic assessment of resilience",
-      "url": "https://x.com/ecb/status/2116116065558102456",
-      "author": "@ecb",
-      "published": "2026-10-30T10:32:00",
-      "summary": "Securitisation needs proper safeguards to help banks manage capital and foster lending, Supervisory Board member Pedro Machado tells Bloomberg ( @business). When reviewing capital requirements, we should not lose sight of a holistic assessment of resilience  link.europa.eu/Y649vY— European Central Bank (@ecb) Oct 30, 2026",
-      "score": 15,
-      "score_breakdown": "+10 mots moyens: supervisory, bank | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "La titrisation et les exigences de capital sont des éléments clés de la conformité financière bancaire."
     },
     {
       "hash": "83543ef91eee9b8b",
@@ -6037,24 +5641,6 @@
       "ai_summary": "FinCEN retire des règles proposées sur les portefeuilles non hébergés et le mélange de crypto-monnaies, impactant la conformité AML."
     },
     {
-      "hash": "8c48ca472755382d",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Individual penalties and third-party rights: the UK perspective",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/individual-penalties-and-third-party-rights-the-uk-perspective",
-      "author": "Elizabeth Robertson,Paddy Ferguson",
-      "published": "2026-10-30T09:00:00",
-      "summary": "Criminal liability in the United Kingdom increasingly targets individuals linked to corporate wrongdoing, with deferred prosecution agreements and enhanced corporate liability laws. The SFO faces challenges in prosecuting individuals, while reforms focus on whistleblower incentives, early guilty pleas and expanded enforcement tools such as unexplained wealth and confiscation orders. Regulatory bod...",
-      "score": 9,
-      "score_breakdown": "+3 Presse | +3 Géo Intl: united kingdom, sfo | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de la responsabilité pénale individuelle et des poursuites en cas de fraude financière, relevant de la conformité réglementaire."
-    },
-    {
       "hash": "dc19f37182e9e8ef",
       "source_name": "BCE/ECB (X)",
       "source_type": "rss",
@@ -6070,7 +5656,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "380087d17e9849e0",
@@ -6217,24 +5803,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte contre la corruption internationale et l'application de lois anti-corruption."
     },
     {
-      "hash": "f33b7783ecefbbc9",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Japan: challenges and solutions for cross-border investigations",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations",
-      "author": "Hideaki Umetsu,Aruto Kagami,Shiho Ono,Takaaki Kanayama,Aritsune Miyoda,Hiroyuki Sato",
-      "published": "2026-10-30T09:00:00",
-      "summary": "When serious misconduct surfaces in Japan, the investigation may be only the beginning. As companies probe wider failures in governance, quality control and internal reporting, AI-assisted reviews, tougher penalties and stronger whistleblower protection are adding new dimensions to the investigations process.",
-      "score": 6,
-      "score_breakdown": "+3 Presse | +3 Géo Intl: japan | ×1.0 (7d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Les enquêtes transfrontalières au Japon impliquent conformité aux règles de gouvernance, contrôle qualité et protection des lanceurs d'alerte."
-    },
-    {
       "hash": "1a3184fae0346d3c",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -6325,24 +5893,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de charges de corruption étrangère contre une entreprise."
     },
     {
-      "hash": "bfd7206af584f049",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "South Africa: navigating a sea change in the corporate crime landscape",
-      "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/south-africa-navigating-sea-change-in-the-corporate-crime-landscape",
-      "author": "Cameron Dunstan Smith,Fiorella Noriega Del Valle,Jenalee Harrison,Za’eem Laher,Tameez Casoo,Kulani Ngobeni",
-      "published": "2026-10-30T09:00:00",
-      "summary": "More than 16 billion rand in state-capture assets has been recovered as South Africa steps up its response to corporate crime. A new failure to prevent corruption offence and an alternative route for resolving corporate cases add further weight to the shift towards greater accountability.",
-      "score": 4,
-      "score_breakdown": "+3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte contre la corruption d'entreprise et des obligations de prévention."
-    },
-    {
       "hash": "5a35941363b70a15",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -6358,10 +5908,10 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les conséquences de conformité financière liées aux décisions judiciaires brésiliennes affectant les enquêtes et poursuites internationales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des conséquences de cas de corruption transfrontaliers et de leur impact sur les enquêtes et poursuites internationales."
     }
   ],
-  "last_update": "2026-11-29T07:46:57.528383+00:00",
+  "last_update": "2026-11-29T14:46:52.966176+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
