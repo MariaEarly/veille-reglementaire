@@ -742,7 +742,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret modifie les modalités de communication de données financières d'entreprises par la Banque de France aux organismes d'assurance et sociétés de gestion, relevant de la conformité réglementaire financière."
+      "ai_summary": "Ce décret concerne la conformité financière car il régit la communication de données financières d'entreprises par la Banque de France aux organismes d'assurance et sociétés de gestion."
     },
     {
       "hash": "24c9e432b9fac063",
@@ -814,7 +814,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté applique les obligations de lutte contre le blanchiment de capitaux et le financement du terrorisme prévues par le code monétaire et financier."
+      "ai_summary": "Cet arrêté applique le code monétaire et financier en matière de gel d'avoirs et contrôle des flux financiers, relevant de la conformité réglementaire."
     },
     {
       "hash": "ecb6f230846bb7f9",
@@ -832,7 +832,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté applique les dispositions du code monétaire et financier relatives au gel des avoirs, à la lutte anti-blanchiment et au contrôle des flux financiers."
+      "ai_summary": "Cet arrêté applique les obligations de lutte contre le financement du terrorisme et du blanchiment d'argent prévues au code monétaire et financier."
     },
     {
       "hash": "c6476cf450ba24be",
@@ -1354,7 +1354,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article aborde les risques de conformité liés à la gestion des données clients avec l'IA générative sous le régime français du secret professionnel."
     },
     {
       "hash": "e77a28728f182c2a",
@@ -1516,7 +1516,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cette loi renforce la régulation économique et la concurrence outre-mer, encadrant les pratiques commerciales, ce qui relève de la conformité réglementaire et de la gouvernance économique."
+      "ai_summary": "Cette loi renforce la régulation économique et la concurrence outre-mer pour lutter contre la vie chère, impactant la conformité des entreprises aux règles concurrentielles."
     },
     {
       "hash": "103dd2c5d9ccc876",
@@ -1714,7 +1714,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il rapporte l'évaluation des risques des banques EU/EEA par l'EBA, régulateur clé de la conformité bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car il présente l'évaluation des risques des banques de l'UE/EEE par l'Autorité bancaire européenne (ABE)."
     },
     {
       "hash": "19fbbceaf5e2eb5c",
@@ -1894,7 +1894,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il expose le non-respect des obligations réglementaires d'Airbnb concernant la location touristique et les annonces illégales."
     },
     {
       "hash": "90634515714f5113",
@@ -2056,7 +2056,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire européenne, des risques de change et de la concentration de marché des banques étrangères."
+      "ai_summary": "Cet article concerne la conformité financière car il rapporte les données de l'EBA sur les risques de change et la concentration bancaire, éléments clés de la régulation prudentielle."
     },
     {
       "hash": "6f92e7c0254b4bd9",
@@ -2275,24 +2275,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions contre la Russie et des mécanismes contournement utilisés pour les éviter."
     },
     {
-      "hash": "b5c5ee5292a61fcc",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Ils ne sont plus sous \"surveillance renforcée\" pour risques de blanchiment: le Groupe d'action financière retire Monaco, la Bulgarie, la Côte d'Ivoire et la RDC de sa liste grise",
-      "url": "https://www.bfmtv.com/economie/ils-ne-sont-plus-sous-surveillance-renforcee-pour-risques-de-blanchiment-le-groupe-d-action-financiere-retire-monaco-la-bulgarie-la-cote-d-ivoire-et-la-rdc-de-sa-liste-grise_AD-202610300715.html",
-      "author": "",
-      "published": "2026-10-30T16:54:57",
-      "summary": "Le Groupe d'action financière (Gafi) a salué les progrès réalisés par les quatre pays dans la lutte contre le blanchiment de capitaux et le financement du terrorisme. Leur retrait de la liste grise intervient après la mise en œuvre de l'ensemble des mesures correctives demandées par l'organisation internationale.",
-      "score": 57,
-      "score_breakdown": "+20 mots critiques: blanchiment, financement du terrorisme | +10 mots forts: gafi | +5 mots moyens: risque | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite du retrait de quatre pays de la liste grise du GAFI suite à leurs progrès en conformité anti-blanchiment et anti-terrorisme."
-    },
-    {
       "hash": "56432be56bbea4a1",
       "source_name": "ACPR",
       "source_type": "rss",
@@ -2326,7 +2308,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "57fe7475745dc28e",
@@ -2362,7 +2344,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "62c4278db2d86d88",
@@ -2470,7 +2452,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté régule la constitution des garanties financières requises pour les travaux miniers, assurant que les exploitants disposent de ressources suffisantes pour couvrir leurs obligations de restauration environnementale et financière."
+      "ai_summary": "Cet arrêté régit la constitution des garanties financières requises pour les exploitations minières, assurant la conformité des obligations de sécurisation financière."
     },
     {
       "hash": "8f1d6348db5b825b",
@@ -2941,24 +2923,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une violation majeure de sécurité affectant la garde d'actifs numériques."
     },
     {
-      "hash": "338a54c4b9f8b683",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Blanchiment : Monaco sort de la « liste grise » du Groupe d’action financière grâce aux « progrès » de son arsenal de contrôle",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/30/blanchiment-monaco-sort-de-la-liste-grise-du-groupe-d-action-financiere-grace-aux-progres-de-son-arsenal-de-controle_6803119_4355770.html",
-      "author": "",
-      "published": "2026-10-30T16:30:23",
-      "summary": "Durement pénalisée par ce fichage du GAFI depuis 2024, la Principauté a entrepris une série de réformes à marche forcée pour prouver qu’elle est capable de lutter efficacement contre les fonds illicites.",
-      "score": 49,
-      "score_breakdown": "+20 mots critiques: blanchiment | +10 mots forts: gafi | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Monaco améliore son conformité financière en renforçant ses contrôles contre le blanchiment d'argent pour sortir de la liste grise du GAFI."
-    },
-    {
       "hash": "e8d2bf67a5da7ed6",
       "source_name": "Conseil d'État (JURICAF)",
       "source_type": "rss",
@@ -2974,7 +2938,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "45770bc74bf36a4d",
@@ -2992,7 +2956,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la convergence de la supervision bancaire dans l'application des règles de défaut en Europe."
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA supervise l'application convergente des règles de défaut bancaire en Europe."
     },
     {
       "hash": "a5ffe88f4174e063",
@@ -3010,7 +2974,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ef353c9d9ee95e82",
@@ -3046,7 +3010,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0579ec116b779b9b",
@@ -3352,7 +3316,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite de l'utilisation des nouvelles technologies par les autorités de régulation financière de l'UE."
     },
     {
       "hash": "3658174ad597c87d",
@@ -3661,24 +3625,6 @@
       "ai_summary": "Cet article concerne la conformité sanctions et la compréhension des obligations réglementaires en matière de gel de transactions financières."
     },
     {
-      "hash": "37142336dd189d44",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Les États-Unis prolongent jusqu'au 11 décembre la licence d'exploitation de la compagnie serbe NIS, visée par des sanctions en raison de ses liens avec la Russie",
-      "url": "https://www.bfmtv.com/economie/entreprises/energie/les-etats-unis-prolongent-jusqu-au-11-decembre-la-licence-d-exploitation-de-la-compagnie-serbe-nis-visee-par-des-sanctions-en-raison-de-ses-liens-avec-la-russie_AD-202610300868.html",
-      "author": "",
-      "published": "2026-10-30T19:17:38",
-      "summary": "La prolongation permet à la compagnie de continuer à importer du pétrole brut et de faire fonctionner l'unique raffinerie de Serbie, malgré les sanctions américaines visant le secteur énergétique russe. Belgrade cherche toujours à organiser la vente de la participation russe dans l'entreprise au groupe hongrois MOL.",
-      "score": 39,
-      "score_breakdown": "+20 mots critiques: sanction | +3 Presse | +3 Géo Intl: états-unis | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité aux sanctions financières imposées par les États-Unis contre la Russie et ses entités associées."
-    },
-    {
       "hash": "413c941f3b32d233",
       "source_name": "AMF - Actualités",
       "source_type": "rss",
@@ -3748,7 +3694,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'EBA publie un correctif pour le cadre de reporting 4.4 destiné à améliorer la conformité des déclarations financières des banques."
     },
     {
       "hash": "a0f22437cfc2e8ad",
@@ -4003,24 +3949,6 @@
       "ai_summary": "Cet article concerne la conformité financière car l'EBA recommande des simplifications réglementaires et de supervision bancaire en Europe."
     },
     {
-      "hash": "75dc00fe08832afe",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "🇪🇺 Making Europe more competitive takes more than less regulation  🤝 Yesterday we welcomed Paulina Dejmek Hack, Director-General of...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531703569272451072",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-26T13:01:03",
-      "summary": "🇪🇺 Making Europe more competitive takes more than less regulation\n\n 🤝 Yesterday we welcomed Paulina Dejmek Hack, Director-General of @DG FISMA, to our offices in La Défense for the latest edition of #EBATalks.\n\n💬 In an open, informal exchange with EBA staff, Paulina set out DG FISMA's priorities for the years ahead:\n🏦 Completing the banking package\n 💶 Advancing the Savings and Investments Union\n 🤖 Supporting financial innovation, from digitalisation and tokenisation to AI\n ⚖️ Simplifying regulat",
-      "score": 36,
-      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: regulation, bank | +10 Géo EU: eba | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "1f8f4a4b2eef4230",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -4054,7 +3982,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e080a5f7363fbc1b",
@@ -4072,7 +4000,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "6f90681762ba5076",
@@ -4126,7 +4054,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des obligations de remboursement des banques face aux fraudes et de la régulation des opérations frauduleuses."
     },
     {
       "hash": "b151e27ea1cf4f10",
@@ -4180,7 +4108,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions commerciales et les enjeux de conformité réglementaire pour les entreprises exportatrices face aux nouvelles mesures tarifaires américaines."
+      "ai_summary": "Cet article concerne la conformité financière car les droits de douane impliquent le respect des réglementations commerciales internationales et des obligations de conformité tarifaire."
     },
     {
       "hash": "a8e2e21cd96f2984",
@@ -4378,7 +4306,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4669f8016f4ca94c",
@@ -4486,7 +4414,25 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la fraude, des cyberattaques et des risques systémiques pour la stabilité bancaire liés à l'IA."
+      "ai_summary": "L'article traite de la conformité financière en abordant les risques de fraude par IA, la sécurité bancaire et la stabilité du système financier."
+    },
+    {
+      "hash": "75dc00fe08832afe",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🇪🇺 Making Europe more competitive takes more than less regulation  🤝 Yesterday we welcomed Paulina Dejmek Hack, Director-General of...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531703569272451072",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-11-26T13:01:03",
+      "summary": "🇪🇺 Making Europe more competitive takes more than less regulation\n\n 🤝 Yesterday we welcomed Paulina Dejmek Hack, Director-General of @DG FISMA, to our offices in La Défense for the latest edition of #EBATalks.\n\n💬 In an open, informal exchange with EBA staff, Paulina set out DG FISMA's priorities for the years ahead:\n🏦 Completing the banking package\n 💶 Advancing the Savings and Investments Union\n 🤖 Supporting financial innovation, from digitalisation and tokenisation to AI\n ⚖️ Simplifying regulat",
+      "score": 30,
+      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: regulation, bank | +10 Géo EU: eba | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "6ac7ccd23fce723c",
@@ -4558,7 +4504,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "2c9c3d4cbb5b84aa",
@@ -4705,24 +4651,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite d'un plan d'entrée pour les services de conformité en crypto-monnaies."
     },
     {
-      "hash": "cbc4429db8d60f0a",
-      "source_name": "ComplyAdvantage",
-      "source_type": "press",
-      "category": "presse",
-      "title": "FATF plenary October 2026: Four grey list exits, a virtual asset review, and a new focus on scam compounds",
-      "url": "https://complyadvantage.com/insights/fatf-plenary-october-2026-four-grey-list-exits-a-virtual-asset-review-and-a-new-focus-on-scam-compounds/",
-      "author": "Audrey Langevin",
-      "published": "2026-10-30T18:23:50",
-      "summary": "The Financial Action Task Force (FATF) held its October 2026 plenary in Paris from October 28 to 30, 2026, the first plenary under the UK Presidency of Giles Thomson, who took over from the Mexican Presidency at the end of [&#8230;]\nThe post FATF plenary October 2026: Four grey list exits, a virtual asset review, and a new focus on scam compounds appeared first on ComplyAdvantage.",
-      "score": 27,
-      "score_breakdown": "+10 mots forts: fatf | +5 mots moyens: ppe | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des décisions du FATF sur la lutte anti-blanchiment, les actifs virtuels et la fraude."
-    },
-    {
       "hash": "6d3649ac1d76c372",
       "source_name": "EDPB - European Data Protection Board",
       "source_type": "rss",
@@ -4738,7 +4666,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "d3064617ca47d8c7",
@@ -4810,7 +4738,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "5157522f7dad974e",
@@ -4900,7 +4828,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il établit les priorités de supervision bancaire portant sur la gestion des risques, la gouvernance et la cybersécurité des banques."
+      "ai_summary": "Cet article concerne la conformité financière car il établit les priorités de supervision bancaire portant sur la gestion des risques, la gouvernance et la cybersécurité."
     },
     {
       "hash": "44a9b1480cff6aca",
@@ -4954,7 +4882,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -4975,24 +4903,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende imposée par l'autorité de protection des données pour violations du RGPD."
     },
     {
-      "hash": "bfd179297cb4eed7",
-      "source_name": "EDPB - European Data Protection Board",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
-      "author": "EDPB",
-      "published": "2026-11-18T12:00:00",
-      "summary": "Background informationDate of final decision: 20/10/2026National caseController: Techpartner S.r.l.Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject),&nbsp;Decision: Administrative fine, Compliance orderKey words: Fines, Basic principles, Data subjects rightsSummary of the DecisionOrigin of the caseT",
-      "score": 20,
-      "score_breakdown": "+10 mots forts: compliance | +15 Source EU | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "4fc985cdcef25b18",
       "source_name": "Eurojust",
       "source_type": "rss",
@@ -5006,6 +4916,24 @@
       "score_breakdown": "+15 Source EU | +10 Géo EU: eurojust | ×0.8 (14d)",
       "doc_type": null,
       "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "bfd179297cb4eed7",
+      "source_name": "EDPB - European Data Protection Board",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
+      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
+      "author": "EDPB",
+      "published": "2026-11-18T12:00:00",
+      "summary": "Background informationDate of final decision: 20/10/2026National caseController: Techpartner S.r.l.Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject),&nbsp;Decision: Administrative fine, Compliance orderKey words: Fines, Basic principles, Data subjects rightsSummary of the DecisionOrigin of the caseT",
+      "score": 20,
+      "score_breakdown": "+10 mots forts: compliance | +15 Source EU | ×0.8 (14d)",
+      "doc_type": null,
+      "action_class": "action",
       "status": "new",
       "early_brief": false,
       "ai_summary": null
@@ -5026,7 +4954,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "500c2dd3054da1c9",
@@ -5171,24 +5099,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car Binance fait face à des crises de confiance liées à la régulation des cryptomonnaies."
-    },
-    {
-      "hash": "ef43ef8d87aea2eb",
-      "source_name": "FATF/GAFI (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "The first FATF Plenary under the UK Presidency of Giles Thomson concluded today, with countries agreeing global action to tackle evolving financial crime threats, including the rising threat posed by virtual assets, fraud and scam compounds. 🔗Learn more:",
-      "url": "https://x.com/FATFNews/status/2116223238657200622",
-      "author": "@FATFNews",
-      "published": "2026-10-30T17:38:00",
-      "summary": "The first FATF Plenary under the UK Presidency of Giles Thomson concluded today, with countries agreeing global action to tackle evolving financial crime threats, including the rising threat posed by virtual assets, fraud and scam compounds.🔗Learn more:  bit.ly/4jPnx6m Video  — FATF (@FATFNews) Oct 30, 2026",
-      "score": 18,
-      "score_breakdown": "+20 mots critiques: fraud | +10 mots forts: fatf | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Le FATF coordonne l'action mondiale contre la criminalité financière, incluant les actifs virtuels et la fraude, essentiel pour la conformité."
     },
     {
       "hash": "22582c6d19a6f4ce",
@@ -5656,7 +5566,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "380087d17e9849e0",
@@ -5908,10 +5818,10 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des conséquences de cas de corruption transfrontaliers et de leur impact sur les enquêtes et poursuites internationales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des conséquences de cas de corruption brésilienne sur les enquêtes et poursuites internationales."
     }
   ],
-  "last_update": "2026-11-29T20:45:06.966983+00:00",
+  "last_update": "2026-11-29T23:33:02.483226+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
