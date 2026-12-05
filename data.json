@@ -580,7 +580,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'AMF impose aux acteurs financiers de renforcer leur cybersécurité via la cryptographie post-quantique pour assurer la conformité réglementaire."
     },
     {
       "hash": "937a156da7798ea4",
@@ -688,7 +688,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne directement la conformité financière car AMLA publie des directives pour évaluer et surveiller les risques de blanchiment de capitaux."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des directives pour évaluer et surveiller les risques de blanchiment."
     },
     {
       "hash": "d85b6463f9b8c28c",
@@ -724,7 +724,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car l'AMF analyse la protection des épargnants et la régulation des placements collectifs et produits financiers."
+      "ai_summary": "Cet article concerne la conformité financière car l'AMF analyse la protection de l'épargne et la régulation des crypto-actifs et placements collectifs."
     },
     {
       "hash": "dafa0c92f4419b09",
@@ -760,7 +760,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté modifie les entités autorisées à recevoir des informations de TRACFIN concernant le blanchiment de capitaux et financement du terrorisme, relevant de la conformité financière."
+      "ai_summary": "Cet arrêté modifie les entités autorisées à recevoir les informations de TRACFIN, service de lutte contre le blanchiment et le financement du terrorisme, relevant directement de la conformité financière."
     },
     {
       "hash": "31712d36c8647853",
@@ -868,7 +868,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'AMF restreint la commercialisation des CFD aux investisseurs non professionnels pour protéger les consommateurs et assurer la conformité réglementaire des intermédiaires financiers."
+      "ai_summary": "L'AMF restreint la commercialisation de CFD aux non-professionnels pour protéger les investisseurs, mesure de conformité réglementaire majeure."
     },
     {
       "hash": "5666aa5260100373",
@@ -886,7 +886,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il régit la communication de données financières d'entreprises par la Banque de France aux assureurs et gestionnaires."
+      "ai_summary": "Ce décret modifie les obligations de communication de données financières d'entreprises par la Banque de France aux assureurs et gestionnaires, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "24c9e432b9fac063",
@@ -905,24 +905,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Ce décret réforme la régulation des titres de créances négociables, directement pertinent pour la conformité financière et bancaire des émetteurs."
-    },
-    {
-      "hash": "d03a5f8bf70b3576",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Décision n° 2026-C-42 du 20 octobre 2026 portant délégation de compétence du collège de supervision de l'Autorité de contrôle prudentiel et de résolution à son président",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055058493",
-      "author": "Autorité de contrôle prudentiel",
-      "published": "2026-11-05T00:00:00",
-      "summary": "Il est donné délégation de compétences au gouverneur de la Banque de France, ou au sous-gouverneur qu'il désigne pour le représenter, président de l'Autorité de contrôle prudentiel et de résolution, pour, selon les cas, prendre les décisions à caractère individuel ou arrêter les propositions de décision transmises à la Banque centrale européenne suivantes, sauf lorsqu'elles portent également sur une autre décision ou proposition de décision liée ne faisant pas elle-même l'objet d'une délégation ",
-      "score": 90,
-      "score_breakdown": "+10 mots forts: contrôle prudentiel | +5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la délégation de pouvoirs de supervision prudentielle et de conformité réglementaire au sein de l'autorité bancaire française."
     },
     {
       "hash": "4428a9b44530073f",
@@ -1372,7 +1354,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article traite de la conformité financière en analysant les risques de tiers et la réglementation DORA applicable aux établissements financiers."
     },
     {
       "hash": "04401cd1db7c77fd",
@@ -1391,42 +1373,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "La CNIL sanctionne le non-respect des obligations de sécurité et de conservation des données clients, relevant de la conformité réglementaire."
-    },
-    {
-      "hash": "47de30e496beab87",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Block reaches tentative DOJ deal over alleged AML failures&nbsp;",
-      "url": "https://globalinvestigationsreview.com/article/block-reaches-tentative-doj-deal-over-alleged-aml-failures",
-      "author": "Dan Novak",
-      "published": "2026-11-04T20:43:50",
-      "summary": "The Jack Dorsey-led fintech firm would be penalised nearly $1 billion under a deferred prosecution agreement with the DOJ, adding to a string of large anti-money laundering settlements with US regulators.",
-      "score": 76,
-      "score_breakdown": "+20 mots critiques: money laundering | +20 mots forts: aml, anti-money | +5 mots moyens: fintech | +3 Presse | +3 Géo Intl: doj | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Block doit payer près d'un milliard de dollars suite à des manquements en matière de lutte contre le blanchiment d'argent."
-    },
-    {
-      "hash": "8d9d67eae81a53a5",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Conférence des présidents",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182619",
-      "author": "",
-      "published": "2026-12-04T00:00:00",
-      "summary": "Assemblée nationaleSession ordinaire 2026-2027Convocation de la Conférence des PrésidentsLa Conférence, constituée conformément à l'article 47 du Règlement, est convoquée le mardi 8 décembre 2026, à 9 h 15, dans les salons de la Présidence, Salon des Jeux, rez-de-chaussée de l'Hôtel de Lassay.Ordre du jour de l'Assemblée nationale(Conférence des présidents du mardi 1er décembre 2026 et lettre du ministre délégué chargé des relations avec le Parlement du mardi 1er décembre 2026)DATESMATINAPRÈS-MI",
-      "score": 75,
-      "score_breakdown": "+10 mots forts: esma | +5 mots moyens: règlement | +25 Source FR | +10 Géo EU: esma | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "26efe53d6f99b151",
@@ -1462,7 +1408,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la mise en œuvre du cadre du Point de Contact Central pour les institutions de monnaie électronique et prestataires de services de paiement."
+      "ai_summary": "Cet article concerne la conformité financière car l'AMLA évalue la mise en œuvre du cadre CCP pour les EMI et PSP, relevant de la lutte anti-blanchiment."
     },
     {
       "hash": "f41813fea204d3e3",
@@ -1663,24 +1609,6 @@
       "ai_summary": "Cet article concerne la conformité réglementaire et la lutte contre les pratiques commerciales déloyales en matière d'étiquetage des produits."
     },
     {
-      "hash": "b96f834981b3f200",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "JBS, Barclays targeted for alleged AML violations",
-      "url": "https://globalinvestigationsreview.com/article/jbs-barclays-targeted-alleged-aml-violations",
-      "author": "Malavika Devaya",
-      "published": "2026-11-05T00:00:05",
-      "summary": "A group of civil society organisations has accused the meat company of handling proceeds connected to illegal deforestation in the Amazon. Lenders Barclays and Standard Chartered, auditors KPMG and EY, Dutch law firm Loyens &amp; Loeff and asset manager BlackRock have been accused of related anti-money laundering failures.",
-      "score": 72,
-      "score_breakdown": "+20 mots critiques: money laundering | +20 mots forts: aml, anti-money | +5 mots moyens: audit | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "JBS et ses prestataires sont accusés de violations anti-blanchiment liées au financement de la déforestation illégale en Amazonie."
-    },
-    {
       "hash": "5456dfe7ccb2d39a",
       "source_name": "ACPR",
       "source_type": "rss",
@@ -1696,7 +1624,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'ACPR évalue la résilience des assureurs-vie face aux risques climatiques via stress tests, relevant de la conformité prudentielle et de gestion des risques financiers."
+      "ai_summary": "L'ACPR évalue la résilience financière des assureurs-vie face aux risques climatiques via des stress tests conformément aux normes prudentielles."
     },
     {
       "hash": "a2eb0a0e5c46999d",
@@ -1717,22 +1645,58 @@
       "ai_summary": "Entain conclut un accord avec l'agence australienne AML concernant des clients liés au crime organisé."
     },
     {
-      "hash": "76927b4a1d1211b0",
+      "hash": "6699ed268b544c1d",
       "source_name": "JORF - Financier",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Avis de vacance d'emplois de directeur ou de directrice d'établissements sanitaires, sociaux et médico-sociaux",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182795",
-      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
-      "published": "2026-12-04T00:00:00",
-      "summary": "L'avis de vacance d'emplois de directeur ou de directrice d'établissements sanitaires, sociaux et médico-sociaux publié au Journal officiel de la République française du 28 novembre 2026, texte 95 sur 110 (NOR : SFHN2632019V), est modifié comme suit :Dans le paragraphe I :Il convient d'ajouter les emplois suivants :- Centre Cantoloup Lavallée à Saint-Clar et EHPAD Lavallée à Saint-Clar, direction commune (Gers), (cf. fiche de poste en annexe I-1) ;- EHPAD public autonome « Le Parc et l'Ostal de ",
+      "title": "Arrêté du 17 novembre 2026 relatif à l'abandon partiel de l'aide de soutien à la trésorerie consentie à la société SYNOXIS SAS",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194514",
+      "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "published": "2026-12-05T00:00:00",
+      "summary": "Un abandon de créance d'un montant de 187 404 euros est accordé à la société SYNOXIS (428 794 663) relatif au remboursement du prêt n° DOS0151327/00 de trois cent dix mille (310 000) euros octroyé au titre de l'aide au soutien de sa trésorerie imputée sur le compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés ».Le solde du prêt.\nLe présent arrêté sera publié au Journal officiel de la République française.",
       "score": 67,
       "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.5 (<24h)",
-      "doc_type": "AVIS",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "7bb9fcb1c4958522",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Conférence des présidents",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055195180",
+      "author": "",
+      "published": "2026-12-05T00:00:00",
+      "summary": "Assemblée nationaleSession ordinaire 2026-2027Ordre du jour de l'Assemblée nationale(Conférence des présidents du mardi 1er décembre 2026 et lettre du ministre délégué chargé des relations avec le Parlement du mardi 1er décembre 2026)DATESMATINAPRÈS-MIDISOIRSemaine du GouvernementDÉCEMBRELUNDI 7A 16 heures :- CMP Pn améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués (3475). (1)- Pn Sénat faciliter la création et le fonctionnement des communes ",
+      "score": 67,
+      "score_breakdown": "+10 mots forts: esma | +25 Source FR | +10 Géo EU: esma | ×1.5 (<24h)",
+      "doc_type": null,
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
+    },
+    {
+      "hash": "f246973e51538aa1",
+      "source_name": "JORF - Lois",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "LOI n° 2025-568 du 23 juin 2025 visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (rectificatif)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194343",
+      "author": "",
+      "published": "2026-12-05T00:00:00",
+      "summary": "Rectificatif au Journal officiel n° 0145 du 24 juin 2025, texte n° 4 :Au c du 1° du I de l'article 3, au lieu de : « “, sauf lorsque que ceux-ci ont été confiés à un tiers par une décision administrative ou judiciaire” »,lire : « “, sauf lorsque ceux-ci ont été confiés à un tiers par une décision administrative ou judiciaire” ».",
+      "score": 67,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: journal officiel | ×1.5 (<24h)",
+      "doc_type": "LOI",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "2a5544a048c00c25",
@@ -1876,7 +1840,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA émet des alertes sur l'utilisation de l'IA, la tokenisation et les risques quantiques pour les banques de l'UE."
+      "ai_summary": "Cet article traite de la conformité financière car l'EBA émet des alertes sur les risques de sécurité informatique et l'utilisation de technologies émergentes par les banques européennes."
     },
     {
       "hash": "887b8e749ac7d7ec",
@@ -2218,7 +2182,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire des embargos et du contrôle des flux financiers."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire de conformité aux régimes de sanctions."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2254,7 +2218,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il expose le non-respect par Airbnb des réglementations légales sur les locations touristiques et sa responsabilité dans la fraude."
+      "ai_summary": "Cet article concerne la conformité financière car il révèle comment Airbnb facilite l'évasion fiscale et contrevient aux régulations légales sur les locations touristiques."
     },
     {
       "hash": "90634515714f5113",
@@ -2293,24 +2257,6 @@
       "ai_summary": "Cet article concerne la conformité financière car les sanctions sont un domaine clé du respect des réglementations financières internationales."
     },
     {
-      "hash": "ff8b619edb030913",
-      "source_name": "ACPR",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "La transition quantique : l’incertitude n’est pas une raison pour attendre - Banque de France",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGp0NWRYS0g3VHgzVGVLYms1b3JLc2U2dGgtSnNlcjhhVDdQOS1sQ2FHNmQzNnN6OVRQazJtQTNpZTVWT3dEc0xWdjN6cF9oWEQxTWRiRFJVc3VBaXhQNFFaU0pGV1JvRlNNQmdzbGF2c0hxX3A3T2RJbGJGT09NcnIzNF9kZ3dGbEY3TERVSnJ4VjRYMXpmaE9qb3VuX1JhamhINDlXbVRYUlZodGdaUi1rYzBsSXF1SlZjZzFQajBlM2Y5OERoRU9n?oc=5",
-      "author": "",
-      "published": "2026-12-01T13:57:43",
-      "summary": "La transition quantique : l’incertitude n’est pas une raison pour attendre&nbsp;&nbsp;Banque de France",
-      "score": 60,
-      "score_breakdown": "+5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "6cf668d995d3d8bf",
       "source_name": "EBA - News",
       "source_type": "rss",
@@ -2326,7 +2272,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA publie son calendrier de produits statistiques pour 2027, essentiels à la supervision et la conformité bancaire en Europe."
     },
     {
       "hash": "97d66a398665e8c8",
@@ -2344,7 +2290,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il porte sur une directive européenne régulant les services de paiement et les obligations légales des prestataires."
+      "ai_summary": "Cet article concerne la directive sur les services de paiement, régulant les obligations de conformité financière et de lutte anti-blanchiment des prestataires de services de paiement."
     },
     {
       "hash": "5caa7f5f80dabd03",
@@ -2470,7 +2416,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision réglementaire des banques étrangères dans l'UE et de la gestion des risques de change."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire, des risques de change et de la concentration de marché des banques étrangères dans l'UE."
     },
     {
       "hash": "6f92e7c0254b4bd9",
@@ -2707,22 +2653,22 @@
       "ai_summary": "Cet article traite de la conformité financière car il aborde l'innovation des moyens de paiement, domaine clé de la régulation bancaire et financière."
     },
     {
-      "hash": "7432dfd74ef71cba",
-      "source_name": "JORF - Sanctions",
+      "hash": "76927b4a1d1211b0",
+      "source_name": "JORF - Financier",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Arrêté du 2 novembre 2026 modifiant les obligations de service public sur les services aériens entre Limoges et Paris (Orly)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175450",
-      "author": "Ministère des transports",
-      "published": "2026-12-02T00:00:00",
-      "summary": "Les obligations de service public dont le contenu est annexé au présent arrêté sont imposées sur les services aériens réguliers entre Limoges et Paris (Orly), à compter du 28 mars 2027.\nL'arrêté du 25 juillet 2025 relatif à l'imposition d'obligations de service public sur les services aériens réguliers entre Limoges et Paris (Orly) est abrogé, à compter du 28 mars 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE1. Les obligations de service public imposé",
+      "title": "Avis de vacance d'emplois de directeur ou de directrice d'établissements sanitaires, sociaux et médico-sociaux",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182795",
+      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "published": "2026-12-04T00:00:00",
+      "summary": "L'avis de vacance d'emplois de directeur ou de directrice d'établissements sanitaires, sociaux et médico-sociaux publié au Journal officiel de la République française du 28 novembre 2026, texte 95 sur 110 (NOR : SFHN2632019V), est modifié comme suit :Dans le paragraphe I :Il convient d'ajouter les emplois suivants :- Centre Cantoloup Lavallée à Saint-Clar et EHPAD Lavallée à Saint-Clar, direction commune (Gers), (cf. fiche de poste en annexe I-1) ;- EHPAD public autonome « Le Parc et l'Ostal de ",
       "score": 54,
       "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.2 (<3d)",
-      "doc_type": "ARRÊTÉ",
-      "action_class": "action",
+      "doc_type": "AVIS",
+      "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance."
+      "ai_summary": null
     },
     {
       "hash": "57fe7475745dc28e",
@@ -2797,24 +2743,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte contre la fraude aux investissements en ligne."
     },
     {
-      "hash": "481b2bdd293694fc",
-      "source_name": "Commission EU - DG FISMA",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Commission meeting on sanctions implementation brings together Member States and international partners",
-      "url": "https://finance.ec.europa.eu/news/commission-meeting-sanctions-implementation-brings-together-member-states-and-international-partners-2026-11-05_en",
-      "author": "",
-      "published": "2026-11-04T23:00:00",
-      "summary": "The eighth meeting of the High‑Level Group on Union Restrictive Measures (sanctions) is being held today&nbsp;5&nbsp;November&nbsp;2026.",
-      "score": 54,
-      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: member state | ×1.2 (<3d)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la mise en œuvre des mesures restrictives (sanctions) de l'Union."
-    },
-    {
       "hash": "6f5a2deca1d66d80",
       "source_name": "Tracfin (LinkedIn)",
       "source_type": "rss",
@@ -2830,7 +2758,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce guide Tracfin-ACPR aide les professionnels bancaires et assurantiels à transformer les alertes en soupçons conformément à la lutte anti-blanchiment."
+      "ai_summary": "Ce guide pratique de Tracfin et l'ACPR aide les professionnels bancaires et assurantiels à transformer les alertes en signalements de soupçon de blanchiment."
     },
     {
       "hash": "df209131e86f08ae",
@@ -2884,7 +2812,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté fixe les modalités de constitution des garanties financières requises pour les travaux miniers, assurant leur conformité réglementaire et financière."
+      "ai_summary": "Cet arrêté définit les modalités de constitution des garanties financières requises pour les exploitations minières, assurant la conformité réglementaire des demandeurs."
     },
     {
       "hash": "8dadde946c49d788",
@@ -2902,7 +2830,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'EBA publie son calendrier 2027 pour les produits statistiques clés, relevant de la conformité réglementaire bancaire."
     },
     {
       "hash": "36143faa4e78fccb",
@@ -3010,7 +2938,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision DORA, régulation européenne imposant aux institutions financières des normes de résilience opérationnelle numérique."
+      "ai_summary": "Cet article concerne la conformité financière car il porte sur DORA, réglementation européenne exigeant la résilience opérationnelle numérique des établissements financiers."
     },
     {
       "hash": "cef0ae582ecedeca",
@@ -3319,6 +3247,24 @@
       "ai_summary": "La technologie accroît les risques de blanchiment d'argent, exigeant une conformité renforcée et des outils numériques pour les superviseurs."
     },
     {
+      "hash": "ff8b619edb030913",
+      "source_name": "ACPR",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "La transition quantique : l’incertitude n’est pas une raison pour attendre - Banque de France",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGp0NWRYS0g3VHgzVGVLYms1b3JLc2U2dGgtSnNlcjhhVDdQOS1sQ2FHNmQzNnN6OVRQazJtQTNpZTVWT3dEc0xWdjN6cF9oWEQxTWRiRFJVc3VBaXhQNFFaU0pGV1JvRlNNQmdzbGF2c0hxX3A3T2RJbGJGT09NcnIzNF9kZ3dGbEY3TERVSnJ4VjRYMXpmaE9qb3VuX1JhamhINDlXbVRYUlZodGdaUi1rYzBsSXF1SlZjZzFQajBlM2Y5OERoRU9n?oc=5",
+      "author": "",
+      "published": "2026-12-01T13:57:43",
+      "summary": "La transition quantique : l’incertitude n’est pas une raison pour attendre&nbsp;&nbsp;Banque de France",
+      "score": 50,
+      "score_breakdown": "+5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "0d0b4f05f5c655d6",
       "source_name": "Commission EU - Press",
       "source_type": "rss",
@@ -3352,25 +3298,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "38dd999c2ee20552",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Danger sur les cryptos, Jensen Huang secoué et moqué au Congrès... Le journal de l'éco du 4 décembre",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/danger-sur-les-cryptos-jensen-huang-secoue-et-moque-au-congres-le-journal-de-l-eco-du-4-decembre_EN-202612040237.html",
-      "author": "",
-      "published": "2026-12-04T07:15:33",
-      "summary": "Le journal de l'éco du 4 décembre\n\nLe bitcoin plonge après une alerte de sécurité de la NSA... Jensen Huang sous le feu des soupçons et de moqueries des sénateurs... Air France-KLM se renomme : c'est l'essentiel de l'actu éco du jour !\n\nLéo Dumas",
-      "score": 49,
-      "score_breakdown": "+10 mots forts: crypto | +3 Presse | +20 Géo FR: france | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "2968b36795e64fae",
@@ -3514,7 +3442,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la compétitivité du secteur bancaire et du marché unique bancaire européen, domaines clés de la régulation financière."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "45770bc74bf36a4d",
@@ -3550,25 +3478,25 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions, du blanchiment et de la conformité bancaire internationale."
     },
     {
-      "hash": "b15b0bf4ba7e7aab",
-      "source_name": "JORF - Financier",
+      "hash": "7432dfd74ef71cba",
+      "source_name": "JORF - Sanctions",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Décret n° 2026-1100 du 26 novembre 2026 portant publication de l'accord entre le Gouvernement de la République française et le Gouvernement de la République du Bénin relatif à la création de l'Académie des frontières, signé à Cotonou le 12 janvier 2026 (1)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159156",
-      "author": "Ministère de l'Europe et des affaires étrangères",
-      "published": "2026-11-28T00:00:00",
-      "summary": "L'accord entre le Gouvernement de la République française et le Gouvernement de la République du Bénin relatif à la création de l'Académie des frontières, signé à Cotonou le 12 janvier 2026, sera publié au Journal officiel de la République française.\nLe Premier ministre et le ministre de l'Europe et des affaires étrangères sont chargés, chacun en ce qui le concerne, de l'exécution du présent décret, qui sera publié au Journal officiel de la République française.\nACCORD ENTRE LE GOUVERNEMENT DE L",
+      "title": "Arrêté du 2 novembre 2026 modifiant les obligations de service public sur les services aériens entre Limoges et Paris (Orly)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175450",
+      "author": "Ministère des transports",
+      "published": "2026-12-02T00:00:00",
+      "summary": "Les obligations de service public dont le contenu est annexé au présent arrêté sont imposées sur les services aériens réguliers entre Limoges et Paris (Orly), à compter du 28 mars 2027.\nL'arrêté du 25 juillet 2025 relatif à l'imposition d'obligations de service public sur les services aériens réguliers entre Limoges et Paris (Orly) est abrogé, à compter du 28 mars 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE1. Les obligations de service public imposé",
       "score": 45,
       "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.0 (7d)",
-      "doc_type": "DÉCRET",
+      "doc_type": "ARRÊTÉ",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ef353c9d9ee95e82",
@@ -3658,7 +3586,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision DORA, un règlement européen imposant des obligations de résilience opérationnelle et de cybersécurité aux entreprises de services financiers."
+      "ai_summary": "Cet article concerne la conformité financière car DORA impose aux entreprises financières des exigences strictes en matière de résilience opérationnelle et de cybersécurité."
     },
     {
       "hash": "098dbcb0bccb604d",
@@ -3676,7 +3604,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'euro numérique relève de la conformité financière car il s'inscrit dans la régulation des systèmes de paiement et la stabilité du système financier européen."
+      "ai_summary": "L'euro numérique relève de la conformité financière car il concerne la régulation des moyens de paiement et la stabilité du système financier européen."
     },
     {
       "hash": "7fc8f9cae0a71e45",
@@ -3928,7 +3856,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des exigences MREL (passif résolvable) et de la stratégie de résolution bancaire, éléments clés de la réglementation prudentielle."
     },
     {
       "hash": "3658174ad597c87d",
@@ -3964,7 +3892,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite de fraude transfrontalière complexe et de son poursuites judiciaires."
     },
     {
       "hash": "81dd1cc98587b50c",
@@ -3982,7 +3910,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "La cybersécurité des données bancaires, renforcée par régulation, est un enjeu majeur de conformité financière face aux menaces IA."
     },
     {
       "hash": "e0c7d4d627ab7295",
@@ -4000,7 +3928,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite du trafic illégal de puces Nvidia vers la Chine, violation des sanctions export et des règles de contrôle des transactions."
+      "ai_summary": "Cet article concerne les contrôles de conformité aux sanctions commerciales et les exportations de technologies sensibles vers des pays interdits."
     },
     {
       "hash": "c092a66e1dab0926",
@@ -4018,7 +3946,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les puces Nvidia contrebandées soulèvent des enjeux de conformité réglementaire, de contrôle des exportations et de lutte contre le blanchiment d'argent."
+      "ai_summary": "Conformité aux contrôles d'exportation et aux sanctions commerciales internationales imposées par le gouvernement américain."
     },
     {
       "hash": "ee8a080e4259b045",
@@ -4036,7 +3964,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite d'une violation de données et de cybersécurité, domaines critiques de la conformité bancaire."
+      "ai_summary": "Cette incident de cybersécurité impacte la conformité car il touche à la protection des données clients et à la gestion des risques opérationnels réglementés par la CNIL et le RGPD."
     },
     {
       "hash": "823dcea66cdece14",
@@ -4054,7 +3982,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il aborde la résilience, les risques liés aux technologies émergentes et la coopération internationale en matière de régulation financière."
+      "ai_summary": "Cet article concerne la conformité financière car il aborde l'impact des technologies émergentes sur les risques et la résilience du secteur financier."
     },
     {
       "hash": "ae15f4422416f285",
@@ -4216,7 +4144,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "753a078b9b642f4b",
@@ -4378,7 +4306,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Les exigences MREL (passifs éligibles pour résolution bancaire) restent stables, avec 247 milliards d'euros à refinancer dans 12 mois."
     },
     {
       "hash": "1469980ea46024f3",
@@ -4684,7 +4612,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6f90681762ba5076",
@@ -4756,7 +4684,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car Narrative est une plateforme GRC destinée aux secteurs réglementés, notamment les services financiers."
+      "ai_summary": "Narrative, plateforme GRC, lève 30M$ pour développer ses solutions de conformité et gestion des risques dans les secteurs réglementés."
     },
     {
       "hash": "3368815f041da20b",
@@ -4792,7 +4720,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des obligations de remboursement des victimes de fraude bancaire et de la prévention des arnaque."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des obligations de remboursement des victimes de fraude et des règles légales encadrant les responsabilités des banques."
     },
     {
       "hash": "b151e27ea1cf4f10",
@@ -5026,25 +4954,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "4669f8016f4ca94c",
-      "source_name": "ACPR",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Comment comprendre ma cotation Banque de France ? - Banque de France",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0VWQzhtMUFScHNnaGkyZ09XYkZjYjBscHFzUUZmUEVKZWZSenRoM1Fkd0RVaXZfM2gzRW95ZXBJemFSM09SMU04RXBpcnE1a3pBbVAxdFBPNFJpQWI4ZXZUY2cteWkwZmdoR29heFUxaTRzaWFTWkNIN0dDc3JSN2lqNmx5dDNNWDExUXE4LUg?oc=5",
-      "author": "",
-      "published": "2026-11-05T00:36:03",
-      "summary": "Comment comprendre ma cotation Banque de France ?&nbsp;&nbsp;Banque de France",
-      "score": 30,
-      "score_breakdown": "+5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article explique comment interpréter sa cotation Banque de France, essentielle pour la conformité financière et le risque de crédit."
+      "ai_summary": null
     },
     {
       "hash": "cd9295e44797fbaf",
@@ -5134,7 +5044,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "3c692d79f23a86e7",
@@ -5152,7 +5062,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "bf1edb88806815b7",
@@ -5242,7 +5152,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "72e469c5300e340f",
@@ -5314,7 +5224,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6547f44a9b5109b0",
@@ -5332,7 +5242,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "ComplyAdvantage reçoit un prix pour son IA qui réduit les alertes de lutte anti-blanchiment de 82% tout en maintenant la détection des risques financiers."
     },
     {
       "hash": "2c9c3d4cbb5b84aa",
@@ -5443,42 +5353,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la sécurité des actifs cryptomonnaies et des risques liés aux intermédiaires."
     },
     {
-      "hash": "8b0213b1198a6f38",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Cyberattaque au Crédit mutuel Arkéa : une enquête ouverte après un détournement estimé à près de 100 millions d’euros",
-      "url": "https://www.lemonde.fr/pixels/article/2026/11/04/cyberattaque-au-credit-mutuel-arkea-une-enquete-ouverte-apres-un-detournement-estime-a-pres-de-100-millions-d-euros_6806141_4408997.html",
-      "author": "",
-      "published": "2026-11-04T20:47:47",
-      "summary": "Les hackers « ont utilisé le compte propre de Crédit mutuel Arkéa pour réaliser des transactions vers d’autres acteurs bancaires », ils ont ensuite « converti cet argent en cryptomonnaie via des plateformes spécialisées », selon un communiqué de la banque.",
-      "score": 27,
-      "score_breakdown": "+10 mots forts: crypto | +5 mots moyens: banque | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il évoque un détournement de fonds, la lutte anti-blanchiment et les risques de fraude bancaire."
-    },
-    {
-      "hash": "5c0d5bfb101f4ddc",
-      "source_name": "Conseil d'État (JURICAF)",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Conseil d'État, Juge des référés, 02 décembre 2026, 521670",
-      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261202-521670",
-      "author": "Juge des référés",
-      "published": "2026-12-02T12:00:00",
-      "summary": "Vu la procédure suivante :    M. N... B... a demandé au juge des référés du tribunal administratif de Cergy-Pontoise, statuant sur le fondement de l’article L. 521‑2 du code de justice administrative, d’ordonner qu’il soit mis un terme au refus opposé par le préfet du Val-d’Oise, le 28 octobre 2026, à sa demande d’autorisation de sortie de courte durée non accompagnée du Pôle santé mentale adultes de l’hôpital nord-ouest Val-d’Oise. Par une ordonnance n° 2623713 du 5 novembre 2026, la juge des r",
-      "score": 24,
-      "score_breakdown": "+20 Géo FR: france | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "d3064617ca47d8c7",
       "source_name": "Cass. - Blanchiment",
       "source_type": "rss",
@@ -5512,7 +5386,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "c8ee752ab7a7c449",
@@ -5638,25 +5512,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "1f534964226f619d",
-      "source_name": "Eurojust",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Eurojust gathers experts to exchange knowledge and strengthen cooperation on battlefield evidence",
-      "url": "https://www.eurojust.europa.eu/news/eurojust-gathers-experts-exchange-knowledge-and-strengthen-cooperation-battlefield-evidence",
-      "author": "",
-      "published": "2026-11-20T12:00:00",
-      "summary": "The collection and use of battlefield evidence is fast becoming a cornerstone of efforts to hold perpetrators of the most serious international crimes to account. On 18-19 November, Eurojust, in cooperation with the Genocide Prosecution Network, brought together terrorism and core international crimes practitioners from 34 countries to share expertise on how this evidence can be accessed, preserved, and successfully presented in court. Together they also explored the impact of new technologies, ",
-      "score": 20,
-      "score_breakdown": "+15 Source EU | +10 Géo EU: eurojust | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -5692,7 +5548,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "La fermeture du BHV Marais pour mise en conformité et assurance relève de la gestion de risques et de la conformité réglementaire."
     },
     {
       "hash": "4ee90c246ed2b2fa",
@@ -5710,7 +5566,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article traite des risques de l'IA sur la sécurité cryptographique affectant les cryptomonnaies, relevant de la conformité en matière de cybersécurité financière et de gestion des risques systémiques."
+      "ai_summary": "L'article traite des risques de sécurité cryptographique posés par l'IA aux cryptomonnaies, ce qui relève de la conformité financière et de la gestion des risques numériques."
     },
     {
       "hash": "ee6dd6734788d19e",
@@ -5800,7 +5656,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des entreprises de paiement régulées et des obligations de conformité sous la Payment Services Act de Singapour."
     },
     {
       "hash": "500c2dd3054da1c9",
@@ -5926,7 +5782,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6d3649ac1d76c372",
@@ -5944,7 +5800,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fc778e44d772c37f",
@@ -5962,7 +5818,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "22582c6d19a6f4ce",
@@ -6037,6 +5893,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de l'application d'une loi anti-blanchiment de capitaux et de financement du terrorisme."
     },
     {
+      "hash": "1f534964226f619d",
+      "source_name": "Eurojust",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Eurojust gathers experts to exchange knowledge and strengthen cooperation on battlefield evidence",
+      "url": "https://www.eurojust.europa.eu/news/eurojust-gathers-experts-exchange-knowledge-and-strengthen-cooperation-battlefield-evidence",
+      "author": "",
+      "published": "2026-11-20T12:00:00",
+      "summary": "The collection and use of battlefield evidence is fast becoming a cornerstone of efforts to hold perpetrators of the most serious international crimes to account. On 18-19 November, Eurojust, in cooperation with the Genocide Prosecution Network, brought together terrorism and core international crimes practitioners from 34 countries to share expertise on how this evidence can be accessed, preserved, and successfully presented in court. Together they also explored the impact of new technologies, ",
+      "score": 15,
+      "score_breakdown": "+15 Source EU | +10 Géo EU: eurojust | ×0.6 (>14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "bfd179297cb4eed7",
       "source_name": "EDPB - European Data Protection Board",
       "source_type": "rss",
@@ -6052,7 +5926,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité en matière de protection des données personnelles et de droits d'accès des employés."
     },
     {
       "hash": "4fc985cdcef25b18",
@@ -6070,7 +5944,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "71b12bf2ffbc1cc8",
@@ -6286,7 +6160,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "La conférence de la BCE sur la stabilité financière aborde la régulation, supervision et arbitrage réglementaire, éléments clés de la conformité financière."
     },
     {
       "hash": "4a4ddc8a071901b5",
@@ -6341,6 +6215,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la lutte contre les centres d'arnaque à l'étranger, un enjeu clé de la conformité financière et de la prévention du blanchiment."
+    },
+    {
+      "hash": "9a8846c899914252",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "SEC breaks nearly two-year FCPA enforcement drought",
+      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/sec-breaks-nearly-two-year-fcpa-enforcement-drought",
+      "author": "Estelle Atkinson",
+      "published": "2026-12-04T19:33:42",
+      "summary": "The agency’s $17 million settlement with Chicago-headquartered marketing company RR Donnelley is its first foreign bribery enforcement action since 2024.",
+      "score": 9,
+      "score_breakdown": "+3 Presse | +3 Géo Intl: fcpa | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "b3264f17846e1c8d",
@@ -6865,24 +6757,6 @@
       "ai_summary": "La Chine renforce sa conformité anti-corruption en révisant sa loi contre les pots-de-vin internationaux."
     },
     {
-      "hash": "b170376ac5e63059",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Smartmatic judge finds “some evidence” of vindictive prosecution, orders discovery",
-      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/smartmatic-judge-finds-some-evidence-of-vindictive-prosecution-orders-discovery",
-      "author": "Duncan Randall",
-      "published": "2026-11-04T21:47:08",
-      "summary": "The DOJ will need to hand over internal documents and communications on its rare decision to bring foreign bribery charges against the voting technology company.",
-      "score": 4,
-      "score_breakdown": "+3 Presse | +3 Géo Intl: doj | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de charges de corruption étrangère contre une entreprise."
-    },
-    {
       "hash": "501869c82c60bfa0",
       "source_name": "OFAC - Recent Actions",
       "source_type": "rss",
@@ -6919,7 +6793,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-04T21:03:13.821561+00:00",
+  "last_update": "2026-12-05T05:13:09.163569+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
