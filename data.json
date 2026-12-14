@@ -904,7 +904,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté fixe la rémunération de La Banque Postale pour ses obligations de distribution du livret A, relevant de la conformité réglementaire financière."
+      "ai_summary": "Cet arrêté fixe la compensation financière versée à La Banque Postale pour ses obligations de distribution du livret A, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "be4d0124592d9554",
@@ -1066,25 +1066,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté applique la réglementation sur le gel des avoirs et ressources économiques, relevant de la conformité financière et de la lutte anti-blanchiment."
-    },
-    {
-      "hash": "fba8eca6d0047bd0",
-      "source_name": "JORF - Sanctions",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Avis sur les droits des personnes intersexes",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243671",
-      "author": "Commission nationale consultative des droits de l'homme",
-      "published": "2026-12-13T00:00:00",
-      "summary": "Adopté lors de l'Assemblée plénière du 10 novembre 2026 (35 votes pour, 1 vote contre, 1 abstention)RésuméAlors que plusieurs organes supranationaux ont souligné la non-conformité aux standards internationaux du droit français concernant les personnes intersexes, la CNCDH a estimé nécessaire d'engager une profonde réflexion sur la protection des droits humains des personnes intersexes en France. Le présent Avis, qui s'inscrit dans le cadre de son mandat de Rapporteur national indépendant sur les",
-      "score": 82,
-      "score_breakdown": "+10 mots forts: conformité | +25 Source FR | +20 Géo FR: france, français | ×1.5 (<24h)",
-      "doc_type": "AVIS",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": "Cet arrêté applique les obligations de lutte contre le blanchiment de capitaux et le financement du terrorisme prévues au code monétaire et financier."
     },
     {
       "hash": "2af7416cd059f6b2",
@@ -1156,7 +1138,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne directement la conformité financière car il présente les enquêtes de Tracfin, l'unité de renseignement financier française chargée de lutter contre le blanchiment et le financement du terrorisme."
+      "ai_summary": "Cet article concerne la conformité financière car il présente les enquêtes de Tracfin, unité de renseignement financier chargée de détecter et prévenir le blanchiment d'argent et le financement du terrorisme."
     },
     {
       "hash": "51b71ab6c8083d25",
@@ -1427,6 +1409,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte anti-blanchiment et contre le financement du terrorisme en Europe."
+    },
+    {
+      "hash": "0c46931ed4b63a17",
+      "source_name": "Tracfin (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "#Publication 📖 | Les paiements in-app et les réseaux sociaux au cœur du 2e « FOCUS TRACFIN » ! Pour ce deuxième numéro, zoom sur l...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538169519928676353",
+      "author": "Tracfin",
+      "published": "2026-12-14T09:14:26",
+      "summary": "#Publication 📖 | Les paiements in-app et les réseaux sociaux au cœur du 2e « FOCUS TRACFIN » !\n\nPour ce deuxième numéro, zoom sur les paiements intégrés aux réseaux sociaux, un vecteur émergent de circulation de fonds susceptible d'être détourné à des fins de blanchiment de capitaux et de financement du terrorisme (BC-FT).\n\n📱 Des paiements détournés à des fins illicites : Diamants TikTok, Bits Twitch… Ces actifs numériques internes peuvent servir d'intermédiaires pour transférer des fonds entre ",
+      "score": 82,
+      "score_breakdown": "+20 mots critiques: blanchiment, financement du terrorisme | +10 mots forts: tracfin | +5 mots moyens: paiement | +20 Géo FR: tracfin | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "e9d21a1897334073",
@@ -1840,7 +1840,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article traite de la conformité financière en analysant les interdépendances réglementaires entre acteurs du système financier sous supervision de l'ACPR."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "314dfde8e30b1c7b",
@@ -1966,7 +1966,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté établit une commission disciplinaire pour les agents réservistes des douanes, relevant de la conformité réglementaire de l'administration douanière."
+      "ai_summary": "Cet arrêté établit une commission de discipline pour les agents des douanes réservistes, relevant de la conformité réglementaire des procédures administratives."
     },
     {
       "hash": "6699ed268b544c1d",
@@ -2075,6 +2075,60 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet arrêté concerne la conformité financière car il établit une délégation de signature pour l'approbation des budgets d'une entité publique."
+    },
+    {
+      "hash": "941647290fe63d90",
+      "source_name": "EBA - News",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "author": "Jana Jaklic",
+      "published": "2026-12-14T09:00:00",
+      "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of the transitional period applicable to them under the Capital Requirements Regulation (CRR).",
+      "score": 67,
+      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: regulation, bank | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "c1140ee54c3e0cbd",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Questions and answers on the new EU sanctions framework countering threats posed by organised crime",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821",
+      "author": "",
+      "published": "2026-12-14T08:58:44",
+      "summary": "European Commission Questions and answers Brussels, 14 Dec 2026 Why have Member States adopted such a regime?\nIn her 2025 State of the Union address, President von der Leyen called for a new sanctions regime to address the t...",
+      "score": 67,
+      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: european commission, member state | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "90b2210bb448f8ca",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
+      "author": "",
+      "published": "2026-12-14T08:27:30",
+      "summary": "European Commission Press release Brussels, 14 Dec 2026 The European Commission welcomes today's Council decision to approve a new sanctions regime tackling migrant smuggling and other serious forms of organised crime, including trafficking in human beings, firearms and illicit drugs, as announced in President von der Leyen's 2025 State of the Union speech.",
+      "score": 67,
+      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: european commission | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "ce423da674ecd01a",
@@ -2329,6 +2383,24 @@
       "ai_summary": "La Commission EU met à jour la liste des pays à haut risque AML/CFT, ajoutant Iraq, Koweït et Papouasie-Nouvelle-Guinée."
     },
     {
+      "hash": "fba8eca6d0047bd0",
+      "source_name": "JORF - Sanctions",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Avis sur les droits des personnes intersexes",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243671",
+      "author": "Commission nationale consultative des droits de l'homme",
+      "published": "2026-12-13T00:00:00",
+      "summary": "Adopté lors de l'Assemblée plénière du 10 novembre 2026 (35 votes pour, 1 vote contre, 1 abstention)RésuméAlors que plusieurs organes supranationaux ont souligné la non-conformité aux standards internationaux du droit français concernant les personnes intersexes, la CNCDH a estimé nécessaire d'engager une profonde réflexion sur la protection des droits humains des personnes intersexes en France. Le présent Avis, qui s'inscrit dans le cadre de son mandat de Rapporteur national indépendant sur les",
+      "score": 66,
+      "score_breakdown": "+10 mots forts: conformité | +25 Source FR | +20 Géo FR: france, français | ×1.2 (<3d)",
+      "doc_type": "AVIS",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "c9125f6e80817277",
       "source_name": "JORF - Financier",
       "source_type": "rss",
@@ -2344,7 +2416,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "84c81a4985ea74b6",
@@ -2380,7 +2452,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du droit des sanctions et de la conformité réglementaire."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre la Russie et du contrôle des flux commerciaux illicites."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2704,7 +2776,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des risques de change et de la concentration bancaire, enjeux clés du contrôle prudentiel."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des banques étrangères et de la gestion des risques de change par les banques de l'UE."
     },
     {
       "hash": "6f92e7c0254b4bd9",
@@ -2815,6 +2887,24 @@
       "ai_summary": "Cet article concerne la conformité DORA, régulation financière européenne sur la résilience opérationnelle des prestataires ICT critiques."
     },
     {
+      "hash": "c88c58a93244553d",
+      "source_name": "Corporate Compliance Insights",
+      "source_type": "press",
+      "category": "presse",
+      "title": "2026: The Year Export Controls Became a Bargaining Chip",
+      "url": "https://www.corporatecomplianceinsights.com/2026-year-export-controls-became-bargaining-chip/",
+      "author": "Parisa Salehi",
+      "published": "2026-12-14T12:00:01",
+      "summary": "China controls, Russia sanctions &#038; chip licenses all moved with politics in 2026; several deadlines carry uncertainty into 2027\nThe post 2026: The Year Export Controls Became a Bargaining Chip appeared first on Corporate Compliance Insights.",
+      "score": 57,
+      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: compliance | +5 mots moyens: ppe | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "2561c9f6b13e63cb",
       "source_name": "ComplyAdvantage",
       "source_type": "press",
@@ -2830,7 +2920,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article traite de la conformité financière en abordant comment les responsables de conformité peuvent obtenir le soutien organisationnel pour moderniser leurs systèmes de détection des fraudes."
+      "ai_summary": "Cet article traite de la gestion du changement dans la conformité financière face aux défis croissants de fraude."
     },
     {
       "hash": "a2e64f40aed26af6",
@@ -2848,7 +2938,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car l'autorité de régulation contrôle la transparence et la régularité des pratiques commerciales des assureurs."
+      "ai_summary": "Cet article concerne la conformité financière car l'ACPR contrôle les pratiques des assureurs concernant les bonus des fonds euros."
     },
     {
       "hash": "e1f761b73f175d1c",
@@ -3067,6 +3157,24 @@
       "ai_summary": "Cet arrêté régit la constitution des garanties financières requises pour les exploitations minières, assurant la conformité financière des demandeurs."
     },
     {
+      "hash": "544de3b44c5fee9a",
+      "source_name": "EBA - European Banking Authority",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "EBA E-mail alert 14 December, 2026",
+      "url": "https://www.eba.europa.eu/node/20360",
+      "author": "Anonymous",
+      "published": "2026-12-14T16:00:03",
+      "summary": "EBA E-mail alert 14 December, 2026\n\n  \n    Date\n          14/12/2026\n\n      \n\nAnonymous (not verified)\n\nMon, 12/14/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          The EBA confirms that existing mappings apply to credit ratings excluding government support \n          ​The EBA completes the initial validation of ISDA SIMM and publishes key regulatory products on initial margin authorisation\n      ",
+      "score": 52,
+      "score_breakdown": "+10 mots forts: eba | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
       "hash": "35e8495f3939d53c",
       "source_name": "ECB - Banking Supervision",
       "source_type": "rss",
@@ -3226,7 +3334,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les initiatives d'éducation financière renforcent la conformité en sensibilisant les consommateurs aux obligations réglementaires et aux risques financiers."
+      "ai_summary": "Les initiatives d'éducation financière des autorités nationales contribuent à la conformité en renforçant la connaissance des consommateurs sur les obligations réglementaires."
     },
     {
       "hash": "5c09bc6801e8a516",
@@ -3784,7 +3892,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ffe3d3b2232bde3b",
@@ -4183,6 +4291,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite des exigences MREL, un élément clé de la réglementation prudentielle bancaire européenne."
     },
     {
+      "hash": "35402eb32a1ab7e7",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "KPMG questioned over money laundering concerns at Venezuela oil fund",
+      "url": "https://globalinvestigationsreview.com/article/kpmg-questioned-over-money-laundering-concerns-venezuela-oil-fund",
+      "author": "Malavika Devaya",
+      "published": "2026-12-14T17:08:36",
+      "summary": "Democrats have asked the consultancy to preserve records of its handling of a US government-controlled bank account collecting Venezuela’s natural resource revenue, as senators investigate whether illicit money has entered the account.",
+      "score": 42,
+      "score_breakdown": "+20 mots critiques: money laundering | +5 mots moyens: bank | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "24a2b09363e6d845",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -4198,7 +4324,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il guide l'évaluation des plaintes de lanceurs d'alerte, essentielles pour les programmes de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il guide l'évaluation des plaintes de lanceurs d'alerte pour identifier les violations significatives."
     },
     {
       "hash": "204a3b3944e354cf",
@@ -4486,7 +4612,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "753a078b9b642f4b",
@@ -4576,7 +4702,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "3a825a052903acfc",
@@ -4705,6 +4831,60 @@
       "ai_summary": "Cette décision concerne l'application de règles de conformité réglementaire pour les services numériques."
     },
     {
+      "hash": "5adae91d4563454f",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "EBA confirms that existing ECAI mappings apply to credit ratings that exclude implicit government support for exposures to institutions. Same rating category, same credit quality step 👉 providing clarity ahead of the end of the transitional period. 🔗",
+      "url": "https://x.com/EBA_News/status/2132512917115240855",
+      "author": "@EBA_News",
+      "published": "2026-12-14T16:27:00",
+      "summary": "EBA confirms that existing ECAI mappings apply to credit ratings that exclude implicit government support for exposures to institutions.Same rating category, same credit quality step 👉 providing clarity ahead of the end of the transitional period.🔗  link.europa.eu/dVxQYK— EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 14, 2026",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "b5fb9e9c7a618442",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "✅ 𝗢𝗻𝗲 𝗺𝗼𝗱𝗲𝗹. 𝗢𝗻𝗲 𝗘𝗨 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗼𝗿. 𝗢𝘃𝗲𝗿 𝟮𝟬𝟬 𝗰𝗼𝘂𝗻𝘁𝗲𝗿𝗽𝗮𝗿𝘁𝗶𝗲𝘀 𝗼𝗻𝗯𝗼𝗮𝗿𝗱𝗲𝗱. The EBA has issued its 𝗳𝗶𝗿𝘀𝘁 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗶𝗼𝗻 𝗱𝗲𝗰𝗶𝘀𝗶𝗼𝗻 for ISDA's Stan...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538260065582071808",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-12-14T15:14:14",
+      "summary": "✅ 𝗢𝗻𝗲 𝗺𝗼𝗱𝗲𝗹. 𝗢𝗻𝗲 𝗘𝗨 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗼𝗿. 𝗢𝘃𝗲𝗿 𝟮𝟬𝟬 𝗰𝗼𝘂𝗻𝘁𝗲𝗿𝗽𝗮𝗿𝘁𝗶𝗲𝘀 𝗼𝗻𝗯𝗼𝗮𝗿𝗱𝗲𝗱.\nThe EBA has issued its 𝗳𝗶𝗿𝘀𝘁 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗶𝗼𝗻 𝗱𝗲𝗰𝗶𝘀𝗶𝗼𝗻 for ISDA's Standard Initial Margin Model (SIMM), marking a major milestone in its role as central validator under the European Market Infrastructure Regulation (EMIR).\n🔎  𝗪𝗵𝗮𝘁 𝗱𝗼𝗲𝘀 𝘁𝗵𝗶𝘀 𝗺𝗲𝗮𝗻 𝗳𝗼𝗿 𝗰𝗼𝘂𝗻𝘁𝗲𝗿𝗽𝗮𝗿𝘁𝗶𝗲𝘀?\n✅ 𝗢𝘃𝗲𝗿 𝟮𝟬𝟬 𝗰𝗼𝘂𝗻𝘁𝗲𝗿𝗽𝗮𝗿𝘁𝗶𝗲𝘀 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗲𝗱, including voluntary applicants. Those required to seek validation who have not yet applied must do so by 31 January 2027.\n⚠️ 𝗖𝗲𝗿𝘁𝗮𝗶𝗻 𝗿𝗶𝘀𝗸",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: regulation | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "99e85e7452ad1509",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "✅ A first for the EBA: validation of ISDA's Standard Initial Margin Model (SIMM) under #EMIR. 📅 Outstanding applications due by 31 January 2027. 📘 New draft standards and Guidelines on model authorisation also published. 🔗",
+      "url": "https://x.com/EBA_News/status/2132494529735602223",
+      "author": "@EBA_News",
+      "published": "2026-12-14T15:14:00",
+      "summary": "✅ A first for the EBA: validation of ISDA's Standard Initial Margin Model (SIMM) under  #EMIR.📅 Outstanding applications due by 31 January 2027.📘 New draft standards and Guidelines on model authorisation also published.🔗  link.europa.eu/ydnDTB— EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 14, 2026",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": "GUIDELINES",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "a5d68bdebfd28a87",
       "source_name": "EBA (X)",
       "source_type": "rss",
@@ -4720,7 +4900,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de l'allègement des obligations de notification réglementaire pour les autorités de contrôle bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la simplification des obligations réglementaires de notification pour les autorités compétentes bancaires."
     },
     {
       "hash": "aabd4d196a3705b5",
@@ -4990,7 +5170,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "7432dfd74ef71cba",
@@ -5008,25 +5188,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "49fe1d0e0bc1720a",
-      "source_name": "Conseil d'État (JURICAF)",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Conseil constitutionnel, 10 décembre 2026, 2026-1239",
-      "url": "http://juricaf.org/arret/FRANCE-CONSEILCONSTITUTIONNEL-20261210-20261239",
-      "author": "",
-      "published": "2026-12-10T12:00:00",
-      "summary": "LE CONSEIL CONSTITUTIONNEL A ÉTÉ SAISI le 13 octobre 2026 par le Conseil d'État décision n° 516954 du 12 octobre 2026, dans les conditions prévues à l'article 61-1 de la Constitution, d'une question prioritaire de constitutionnalité. Cette question a été posée pour M. Xavier M. par la SELAS Froger et Zajdela, avocat au Conseil d'État et à la Cour de cassation. Elle a été enregistrée au secrétariat général du Conseil constitutionnel sous le n° 2026-1239 QPC. Elle est relative à la conformité aux ",
-      "score": 36,
-      "score_breakdown": "+10 mots forts: conformité | +20 Géo FR: france | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "8cf851f3c5674d93",
@@ -5117,6 +5279,42 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Meta a été sanctionnée de 805 millions d'euros pour accès illégal aux données personnelles des utilisateurs, relevant de la conformité réglementaire."
+    },
+    {
+      "hash": "b151a315c44224f4",
+      "source_name": "BFM Business Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Elles \"se traduisent pour l'Europe par une désindustrialisation\": devant le G20, Vladimir Poutine fustige les sanctions occidentales contre la Russie",
+      "url": "https://www.bfmtv.com/economie/elles-se-traduisent-pour-l-europe-par-une-desindustrialisation-devant-le-g20-vladimir-poutine-fustige-les-sanctions-occidentales-contre-la-russie_AD-202612140670.html",
+      "author": "",
+      "published": "2026-12-14T17:08:02",
+      "summary": "Le président russe s'est exprimé par visioconférence depuis sa résidence de Valdaï en Russie.",
+      "score": 34,
+      "score_breakdown": "+20 mots critiques: sanction | +3 Presse | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "7d449acefac65266",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "CNews : l’Arcom prononce de nouvelles sanctions record",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/14/cnews-l-arcom-prononce-de-nouvelles-sanctions-record_6821588_3234.html",
+      "author": "",
+      "published": "2026-12-14T15:42:17",
+      "summary": "L’Autorité de régulation de la communication audiovisuelle et numérique a annoncé, lundi, deux nouvelles amendes contre la chaîne du groupe Bolloré, pour un montant total de 650 000 euros. Un communiqué devra être lu à l’antenne pour un troisième manquement sanctionné par le régulateur.",
+      "score": 34,
+      "score_breakdown": "+20 mots critiques: sanction | +3 Presse | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "d1824e8c89c16b14",
@@ -5353,24 +5551,6 @@
       "ai_summary": "Cet article concerne l'accès aux documents réglementaires, relevant de la transparence et gouvernance des autorités de supervision financière."
     },
     {
-      "hash": "01e3094bb466e15e",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Chess versus checkers: Adani dispute could set precedent for judicial oversight of DOJ",
-      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/chess-versus-checkers-adani-dispute-could-set-precedent-judicial-oversight-of-doj",
-      "author": "Estelle Atkinson",
-      "published": "2026-12-10T19:37:00",
-      "summary": "The ongoing tussle between a US federal judge and a top DOJ official over dropping the fraud case reveals a strained relationship between the respective branches, lawyers told GIR.",
-      "score": 31,
-      "score_breakdown": "+20 mots critiques: fraud | +3 Presse | +3 Géo Intl: doj | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "f183b5cd21cae3b1",
       "source_name": "Money Laundering News",
       "source_type": "press",
@@ -5441,6 +5621,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Le Listing Act vise à simplifier l'accès aux marchés de capitaux en harmonisant les règles, ce qui relève de la conformité financière réglementaire."
+    },
+    {
+      "hash": "49fe1d0e0bc1720a",
+      "source_name": "Conseil d'État (JURICAF)",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil constitutionnel, 10 décembre 2026, 2026-1239",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILCONSTITUTIONNEL-20261210-20261239",
+      "author": "",
+      "published": "2026-12-10T12:00:00",
+      "summary": "LE CONSEIL CONSTITUTIONNEL A ÉTÉ SAISI le 13 octobre 2026 par le Conseil d'État décision n° 516954 du 12 octobre 2026, dans les conditions prévues à l'article 61-1 de la Constitution, d'une question prioritaire de constitutionnalité. Cette question a été posée pour M. Xavier M. par la SELAS Froger et Zajdela, avocat au Conseil d'État et à la Cour de cassation. Elle a été enregistrée au secrétariat général du Conseil constitutionnel sous le n° 2026-1239 QPC. Elle est relative à la conformité aux ",
+      "score": 30,
+      "score_breakdown": "+10 mots forts: conformité | +20 Géo FR: france | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "cd9295e44797fbaf",
@@ -5767,6 +5965,24 @@
       "ai_summary": "Cet article traite de la nouvelle loi anticorruption chinoise et son impact sur les programmes de conformité des entreprises multinationales."
     },
     {
+      "hash": "01e3094bb466e15e",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Chess versus checkers: Adani dispute could set precedent for judicial oversight of DOJ",
+      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/chess-versus-checkers-adani-dispute-could-set-precedent-judicial-oversight-of-doj",
+      "author": "Estelle Atkinson",
+      "published": "2026-12-10T19:37:00",
+      "summary": "The ongoing tussle between a US federal judge and a top DOJ official over dropping the fraud case reveals a strained relationship between the respective branches, lawyers told GIR.",
+      "score": 26,
+      "score_breakdown": "+20 mots critiques: fraud | +3 Presse | +3 Géo Intl: doj | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "c8ee752ab7a7c449",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -5800,7 +6016,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "413eb9c93a2c723c",
@@ -5857,24 +6073,6 @@
       "ai_summary": "La conformité financière concerne la gestion des risques, la gouvernance et la cybersécurité bancaire selon les priorités de supervision 2027-29."
     },
     {
-      "hash": "14ee1b5be4907c02",
-      "source_name": "EBA - European Banking Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "EBA E-mail alert 27 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20308",
-      "author": "Anonymous",
-      "published": "2026-11-27T16:00:03",
-      "summary": "EBA E-mail alert 27 November, 2026\n\n  \n    Date\n          27/11/2026\n\n      \n\nAnonymous (not verified)\n\nFri, 11/27/2026 - 17:00\n\n\n            \n\n      \n  \n    Procurement\n          Call for expression of interest – Donation of IT equipment\n      ",
-      "score": 21,
-      "score_breakdown": "+10 mots forts: eba | +15 Source EU | +10 Géo EU: eba | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "e5cdacdb6faf5726",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -5908,7 +6106,25 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
+    },
+    {
+      "hash": "3ac288729e5de443",
+      "source_name": "Cass. - Bancaire",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Cour d'appel de Nîmes, 4ème chambre commerciale, 04 décembre 2026, 25/02186",
+      "url": "http://juricaf.org/arret/FRANCE-COURDAPPELDENIMES-20261204-2502186",
+      "author": "4ème chambre commerciale",
+      "published": "2026-12-04T12:00:00",
+      "summary": "RÉPUBLIQUE FRANÇAISE    AU NOM DU PEUPLE FRANÇAIS              N° RG 25/02186 - N° Portalis DBVH-V-B7J-JULG     EB    JUGE DE L'EXECUTION D'Localité 1  26 juin 2025 RG :25/01306    Organisme FONDS DE GARANTIE DES VICTIMES D'ACTES DE TERRORIS ME ET D'AUTRES INFRACTIONS    C/    D                                                    COUR D'APPEL DE NÎMES    CHAMBRE CIVILE  4ème chambre commerciale    ARRÊT DU 04 DECEMBRE 2026      Décision déférée à la cour : Jugement du Juge de l'exécution d'Locali",
+      "score": 20,
+      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france, français, française | ×0.8 (14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -5944,6 +6160,24 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "82729b039a5ccad7",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Facing the hurdles in concurrent monitorships",
+      "url": "https://globalinvestigationsreview.com/guide/the-guide-monitorships/fifth-edition/article/facing-the-hurdles-in-concurrent-monitorships",
+      "author": "Nicole Sliger,Pei Li Wong,Shirin Bauerlein,Meghan Fiore",
+      "published": "2026-12-14T09:00:00",
+      "summary": "Concurrent monitorships are becoming a critical feature of complex, cross-border enforcement, even as US policy favours more targeted oversight. Overlapping mandates can create legal, operational and cultural challenges, making coordination, proportionality and clear communication essential to effective remediation and sustainable compliance.",
+      "score": 19,
+      "score_breakdown": "+10 mots forts: compliance | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
       "ai_summary": null
     },
     {
@@ -5962,7 +6196,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il analyse les risques de bulle spéculative et la volatilité des cryptomonnaies, enjeux de régulation prudentielle."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des risques de bulle spéculative et de volatilité des cryptomonnaies, enjeux de régulation financière."
     },
     {
       "hash": "e44fb10b38fa097b",
@@ -6178,7 +6412,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "75dc00fe08832afe",
@@ -6196,7 +6430,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article aborde la compétitivité européenne et les priorités de DG FISMA, relevant de la réglementation financière et de la conformité bancaire."
     },
     {
       "hash": "fc778e44d772c37f",
@@ -6250,7 +6484,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de violations FCPA (Foreign Corrupt Practices Act), poursuites pénales et obligations de conformité anticorruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites FCPA contre un trader de Vitol et de décisions de justice relatives à des cas de corruption et de blanchiment d'argent."
     },
     {
       "hash": "9a915fe1a9ef555f",
@@ -6268,7 +6502,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "22582c6d19a6f4ce",
@@ -6304,7 +6538,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "bfd179297cb4eed7",
@@ -6340,7 +6574,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "71b12bf2ffbc1cc8",
@@ -6541,6 +6775,24 @@
       "ai_summary": "La politique macroprudentielle encadre la stabilité financière, composante clé de la conformité réglementaire bancaire."
     },
     {
+      "hash": "2a69af9ffa892458",
+      "source_name": "OFAC - Recent Actions",
+      "source_type": "rss",
+      "category": "autorite_intl",
+      "title": "Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post | Office of Foreign Assets Control",
+      "url": "https://ofac.treasury.gov/recent-actions/20261214",
+      "author": "Office of Foreign Assets Control | U.S. Department of the Treasury",
+      "published": "2026-12-14T12:00:00",
+      "summary": "",
+      "score": 12,
+      "score_breakdown": "+5 Source Intl | +3 Géo Intl: ofac | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "0ddfd4f2ff8ebbc3",
       "source_name": "BIS - Speeches",
       "source_type": "rss",
@@ -6642,6 +6894,24 @@
       "summary": "Synapse Founder&#8217;s New Startup Can&#8217;t Make Payroll After CEO Took $4.6M Loan For Luxury House, CNBC Reports",
       "score": 10,
       "score_breakdown": "+10 mots forts: crypto | +5 mots moyens: bank | +3 Presse | ×0.6 (>14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "d8d8e5a3908af07e",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Vitol bribery scheme middleman avoids prison",
+      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/vitol-bribery-scheme-middleman-avoids-prison",
+      "author": "Gaspard Le Dem",
+      "published": "2026-12-14T21:04:05",
+      "summary": "Four years after striking a cooperation deal with the DOJ, Dutch accountant Lionel Hanst has been spared jail time for laundering $21 million in bribes through two Curaçao shell companies on behalf of commodities trading company Vitol.",
+      "score": 9,
+      "score_breakdown": "+3 Presse | +3 Géo Intl: doj | ×1.5 (<24h)",
       "doc_type": null,
       "action_class": "info",
       "status": "new",
@@ -6970,7 +7240,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des cadres de gouvernance nécessaires pour mettre en œuvre les mesures macroprudentielles de régulation bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des cadres de gouvernance nécessaires à la mise en œuvre des exigences prudentielles macroéconomiques."
     },
     {
       "hash": "c69d61fe5dffe1c4",
@@ -7186,7 +7456,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et de financement illégal de campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et de détournement de fonds à des fins électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -7333,7 +7603,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-14T14:38:34.433887+00:00",
+  "last_update": "2026-12-14T23:56:01.754995+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
