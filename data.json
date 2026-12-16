@@ -565,6 +565,24 @@
   ],
   "items": [
     {
+      "hash": "146c0eff890561ac",
+      "source_name": "AMF - Actualités",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "L'ACPR, l'AMF et la Banque de France publient leur rapport concluant le premier test de résistance à l'échelle du système financier (« system-wide stress test ») français",
+      "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lacpr-lamf-et-la-banque-de-france-publient-leur-rapport-concluant-le-premier-test-de-resistance?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+      "author": "",
+      "published": "2026-12-16T13:00:24",
+      "summary": "Communiqué AMF                  Stress-tests              Marchés              Crise financière              Gestion d&#039;actifs                    L&#039;ACPR, l&#039;AMF et la Banque de France publient leur rapport concluant le premier test de résistance à l&#039;échelle du système financier (« system-wide stress test ») français",
+      "score": 100,
+      "score_breakdown": "+20 mots forts: acpr, amf | +5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, français, acpr | ×1.5 (<24h)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Ce rapport de stress-test évalue la résilience du système financier français face aux chocs, essentiel pour la conformité prudentielle et la stabilité financière."
+    },
+    {
       "hash": "d4a4b1b345de21b4",
       "source_name": "Tracfin",
       "source_type": "rss",
@@ -760,7 +778,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cette décision sanctionne une société pour non-conformité réglementaire, relevant de la conformité financière et du respect des obligations légales imposées aux opérateurs audiovisuels."
+      "ai_summary": "Cette décision sanctionne la SESI pour non-conformité réglementaire, relevant de la conformité financière et administrative des services audiovisuels."
     },
     {
       "hash": "aecc06d107f2cdba",
@@ -958,7 +976,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté fixe la rémunération de La Banque Postale pour ses obligations légales liées au livret A, relevant de la conformité financière et réglementaire."
+      "ai_summary": "Cet arrêté fixe la rémunération de La Banque Postale pour ses obligations légales de distribution du livret A, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "be4d0124592d9554",
@@ -1447,24 +1465,6 @@
       "ai_summary": "Cet arrêté applique les dispositions du code monétaire et financier sur le gel des avoirs et les sanctions financières contre les personnes désignées."
     },
     {
-      "hash": "690bffa0a76632e8",
-      "source_name": "ACPR",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Préserver la confiance et la souveraineté monétaire à l’ère des paiements numériques - Banque de France",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWk51WngyT1dNTlMyZm1tamFReG5hZ1Flc2FJU1dndDBUekVha1NMcmg1QXRpcTVQdGwyUEVINVZfZ0pNeWVEbkhPZmc0bVpwTHk4dmZCRC1pYnJzaVpQbjR2U1dZY056cG92UzdvTTFaX1k2ZGxiOVpOODY1U25qVWJud2JvdGkyS3V4Rk0zdXppSGpvRnRwLVZjTmVoWXpwSjRTTG1rcXdZd1NKWVpBU05xSzhqUG8tTVJmbFU4Wmg0ZnRwa3pzMmJFSmxfZnZuV3NYQzdhU0o?oc=5",
-      "author": "",
-      "published": "2026-11-16T15:55:34",
-      "summary": "Préserver la confiance et la souveraineté monétaire à l’ère des paiements numériques&nbsp;&nbsp;Banque de France",
-      "score": 82,
-      "score_breakdown": "+10 mots moyens: paiement, banque | +25 Source FR | +20 Géo FR: france, banque de france | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de la souveraineté monétaire et de la confiance dans les paiements numériques, enjeux clés de la conformité financière."
-    },
-    {
       "hash": "fc04d37b995beaab",
       "source_name": "EBA - News",
       "source_type": "rss",
@@ -1516,7 +1516,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des risques de blanchiment de capitaux et de financement du terrorisme via les paiements in-app sur les réseaux sociaux."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des risques de blanchiment de capitaux et de financement illicite via les paiements in-app sur les réseaux sociaux."
     },
     {
       "hash": "e9d21a1897334073",
@@ -1735,6 +1735,42 @@
       "ai_summary": "L'ACPR impose la vigilance sur les dispositifs de bonification des fonds en euros et la publication des taux de participation aux bénéfices."
     },
     {
+      "hash": "645d3afed1e68251",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Commission decides to refer Spain to the Court of Justice of the European Union for failing to fully implement the Directive on administrative cooperation in the field of taxation of sales on digital platforms (DAC7)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2842",
+      "author": "",
+      "published": "2026-12-15T23:00:00",
+      "summary": "European Commission Press release Brussels, 16 Dec 2026 Today, the European Commission decided to refer Spain (INFR(2023)0016) to the Court of Justice of the European Union with a request to impose financial sanctions for failing to communicate all measures required to implement Council Directive (EU) 2021/514 (DAC7).",
+      "score": 75,
+      "score_breakdown": "+20 mots critiques: sanction | +5 mots moyens: directive | +15 Source EU | +10 Géo EU: european union, european commission, spain | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "3da375ee31eac51f",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Commission decides to refer Greece, Croatia, Cyprus, Poland and Slovenia to the Court of Justice of the European Union for failing to transpose EU rules on the deployment of Intelligent Transport Systems",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2628",
+      "author": "",
+      "published": "2026-12-15T23:00:00",
+      "summary": "European Commission Press release Brussels, 16 Dec 2026 Today, the European Commission decided to refer Greece (INFR(2026)0054), Croatia (INFR(2026)0074), Cyprus (INFR(2026)0025), Poland (INFR(2026)0116) and Slovenia (INFR(2026)0142) to the Court of Justice of the European Union, with a request to impose financial sanctions, for failing to transpose the amended legal framework on the deployment of the Intelligent Transport Systems (ITS) (Directive (EU) 2023/2661",
+      "score": 75,
+      "score_breakdown": "+20 mots critiques: sanction | +5 mots moyens: directive | +15 Source EU | +10 Géo EU: european union, european commission, poland | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "4e5e25e3f169cfed",
       "source_name": "Parlement EU - ECON",
       "source_type": "rss",
@@ -1750,7 +1786,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les nouvelles règles européennes de paiement imposent des obligations réglementaires concernant la fraude, les frais cachés et la protection des données."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles européennes de paiement visant à protéger contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2056,7 +2092,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté établit une commission disciplinaire pour les agents des douanes réservistes, relevant de la conformité réglementaire et de la gouvernance administrative des douanes."
+      "ai_summary": "Cet arrêté concerne la conformité financière car il établit une procédure disciplinaire pour les agents des douanes, garants du respect des réglementations douanières et fiscales."
     },
     {
       "hash": "6699ed268b544c1d",
@@ -2131,22 +2167,40 @@
       "ai_summary": "Cet article concerne la conformité car le financement participatif est soumis à des obligations de lutte anti-blanchiment et de régulation financière."
     },
     {
-      "hash": "b3c99e6076805c41",
-      "source_name": "AMF - Actualités",
+      "hash": "9a10c722705ccfab",
+      "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Séance publique de la commission des sanctions - 29 janvier 2027",
-      "url": "https://www.amf-france.org/fr/sanctions-transactions/seances-de-la-commission-des-sanctions/seance-publique-de-la-commission-des-sanctions-29-janvier-2027#xts=607212&at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
-      "author": "",
-      "published": "2026-11-16T14:00:23",
-      "summary": "Séance Commission des sanctions                  Sanctions &amp; transactions",
+      "category": "autorite_eu",
+      "title": "EBA E-mail alert 16 December, 2026",
+      "url": "https://www.eba.europa.eu/node/20372",
+      "author": "Anonymous",
+      "published": "2026-12-16T16:00:02",
+      "summary": "EBA E-mail alert 16 December, 2026\n\n  \n    Date\n          16/12/2026\n\n      \n\nAnonymous (not verified)\n\nWed, 12/16/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action\n          EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process\n      ",
       "score": 67,
-      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
+      "score_breakdown": "+20 mots forts: dora, eba, esma | +15 Source EU | +10 Géo EU: eba, esma, dora | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA définit des normes et règlementations que les autorités bancaires doivent respecter."
+    },
+    {
+      "hash": "69282dfd84f74789",
+      "source_name": "CSSF Luxembourg (AML/CFT)",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "AMLA Call for interest: AMLA webinar of 13 January 2027 dedicated to blockchain analytics",
+      "url": "https://www.cssf.lu/en/Document/amla-call-for-interest-amla-webinar-of-13-january-2027-dedicated-to-blockchain-analytics/",
+      "author": "",
+      "published": "2026-12-16T07:04:01",
+      "summary": "",
+      "score": 67,
+      "score_breakdown": "+20 mots forts: aml, amla | +15 Source EU | +10 Géo EU: amla | ×1.5 (<24h)",
+      "doc_type": "CONSULTATION",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions et transactions financières prononcées par l'AMF en matière de conformité réglementaire."
+      "ai_summary": null
     },
     {
       "hash": "1acf1bf80c903396",
@@ -2182,7 +2236,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il clarifie l'application des mappings de notation de crédit pour la conformité réglementaire bancaire EBA."
+      "ai_summary": "L'article concerne la conformité financière car il clarifie les règles de notation de crédit et de classification des risques pour les institutions bancaires."
     },
     {
       "hash": "c1140ee54c3e0cbd",
@@ -2200,7 +2254,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'un nouveau cadre de sanctions de l'UE contre la criminalité organisée, impactant les obligations de conformité des institutions financières."
+      "ai_summary": "Cet article concerne la conformité financière car il traite du nouveau cadre de sanctions de l'UE contre la criminalité organisée, impactant les obligations de conformité bancaire et de lutte anti-blanchiment."
     },
     {
       "hash": "ce423da674ecd01a",
@@ -2488,7 +2542,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fc104a22d7ad54f2",
@@ -2506,7 +2560,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre la Russie et du contrôle des flux commerciaux illicites."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire de conformité."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2581,6 +2635,60 @@
       "ai_summary": "Cet article concerne la conformité financière car les sanctions sont un domaine clé du respect des réglementations financières internationales."
     },
     {
+      "hash": "03d99dae5b8ec93f",
+      "source_name": "Ministère de la Justice (CJIP)",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Transposition de la directive Insolvabilité III",
+      "url": "https://www.justice.gouv.fr/actualites/actualite/transposition-directive-insolvabilite-iii",
+      "author": "BERTEREAU Virginie",
+      "published": "2026-12-16T11:21:24",
+      "summary": "Transposition de la directive Insolvabilité III\n\n            Contribuez aux travaux de transposition de la directive européenne sur l’insolvabilité du 30 mars 2026 (dite&nbsp;«&nbsp;Insolvabilité III&nbsp;») en participant à la consultation publique jusqu’au 28 février 2027. \n\n      BERTEREAU Virginie\nmer 16/12/2026 - 12:21\n\n      \n\n  \n\n\n  \n        Adoptée le 30 mars 2026, la directive (UE) 2026/799 du Parlement européen et du Conseil vise à harmoniser certains aspects du droit de l’insolvabilit",
+      "score": 60,
+      "score_breakdown": "+5 mots moyens: directive | +25 Source FR | +10 Géo EU: parlement européen, directive européenne | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "ddee7aa3901a36e2",
+      "source_name": "EBA - News",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+      "author": "Jana Jaklic",
+      "published": "2026-12-16T09:25:51",
+      "summary": "As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it. This would support a more holistic approach to public sector action and improve its efficiency across the 27 EU Member States.",
+      "score": 60,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +15 Source EU | +10 Géo EU: eba, member state | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "977529cc16c54290",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Commission adopts new State aid General Block Exemption Regulation",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2829",
+      "author": "",
+      "published": "2026-12-15T23:00:00",
+      "summary": "European Commission Press release Brussels, 16 Dec 2026 The European Commission has adopted a new General Block Exemption Regulation (GBER) today. These new rules are simpler, updated and streamlined and give Member States more flexibility to grant State aid faster and with less administrative burden.",
+      "score": 60,
+      "score_breakdown": "+10 mots forts: aml | +5 mots moyens: regulation | +15 Source EU | +10 Géo EU: european commission, member state | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "5c3c93f1aa0046e2",
       "source_name": "EBA - News",
       "source_type": "rss",
@@ -2596,7 +2704,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des normes réglementaires bancaires relatives aux exigences de fonds propres et aux méthodologies de calcul."
+      "ai_summary": "Cet article concerne les amendements aux normes techniques de régulation sur le calcul des exigences de fonds propres et tampons réglementaires pour les établissements bancaires."
     },
     {
       "hash": "6ed069634fd758ae",
@@ -2848,25 +2956,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des risques de change et de la concentration bancaire par les autorités prudentielles."
-    },
-    {
-      "hash": "6f92e7c0254b4bd9",
-      "source_name": "EBA - European Banking Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "EBA E-mail alert 16 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20197",
-      "author": "Anonymous",
-      "published": "2026-11-16T16:00:02",
-      "summary": "EBA E-mail alert 16 November, 2026\n\n  \n    Date\n          16/11/2026\n\n      \n\nAnonymous (not verified)\n\nMon, 11/16/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          EBA supports further progress on the Banking Union, including on deposit insurance\n      ",
-      "score": 60,
-      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA définit les normes prudentielles et de conformité bancaire en Europe."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des banques étrangères et de la gestion des risques de change par l'EBA."
     },
     {
       "hash": "98bbb49f871508b1",
@@ -3013,24 +3103,6 @@
       "ai_summary": "Aellia aide les entreprises pétrolières et gazières à respecter les normes environnementales de réduction des émissions de méthane."
     },
     {
-      "hash": "eed627ceccf4ceeb",
-      "source_name": "Corporate Compliance Insights",
-      "source_type": "press",
-      "category": "presse",
-      "title": "A Ship by Any Other Name: How Russia’s Shadow Fleet Outruns Sanctions",
-      "url": "https://www.corporatecomplianceinsights.com/ship-by-any-other-name-how-russia-shadow-fleet-outruns-sanctions/",
-      "author": "Vincent Gaudel",
-      "published": "2026-11-16T12:00:07",
-      "summary": "Western regimes keep separate lists updated at their own pace\nThe post A Ship by Any Other Name: How Russia’s Shadow Fleet Outruns Sanctions appeared first on Corporate Compliance Insights.",
-      "score": 57,
-      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: compliance | +5 mots moyens: ppe | +3 Presse | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions contre la Russie et des mécanismes contournement utilisés pour les éviter."
-    },
-    {
       "hash": "fba8eca6d0047bd0",
       "source_name": "JORF - Sanctions",
       "source_type": "rss",
@@ -3046,7 +3118,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "56432be56bbea4a1",
@@ -3100,7 +3172,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "d34bf9faf99b9a7f",
@@ -3262,7 +3334,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA consulte sur les amendements aux règles techniques relatives aux exigences de capital (MREL) pour les banques."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "35e8495f3939d53c",
@@ -3391,6 +3463,24 @@
       "ai_summary": "Cet article concerne la conformité fiscale et la réduction des écarts de collecte d'impôts au niveau européen."
     },
     {
+      "hash": "1bfb35d5849e8fff",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🔔 2026 list of critical ICT third-party providers under #DORA The EBA, EIOPA and ESMA have designated 19 providers as critical to the EU financial sector. The list includes two changes from 2025. The EBA is Lead Overseer. Full list 👇",
+      "url": "https://x.com/EBA_News/status/2133158293849911543",
+      "author": "@EBA_News",
+      "published": "2026-12-16T11:12:00",
+      "summary": "🔔 2026 list of critical ICT third-party providers under  #DORAThe EBA, EIOPA and ESMA have designated 19 providers as critical to the EU financial sector. The list includes two changes from 2025. The EBA is Lead Overseer.Full list 👇 link.europa.eu/9drfc4  — EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 16, 2026",
+      "score": 52,
+      "score_breakdown": "+20 mots forts: dora, eba, esma | +5 mots moyens: bank | +10 Géo EU: eba, esma, dora | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "bdb45df96ee8e7d7",
       "source_name": "AMF France (X)",
       "source_type": "rss",
@@ -3424,7 +3514,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les autorités financières européennes centralisent 354 initiatives d'éducation financière pour renforcer la littératie des consommateurs et leur conformité réglementaire."
+      "ai_summary": "Les autorités financières européennes centralisent 354 initiatives d'éducation financière pour renforcer la littératie financière des citoyens et consommateurs."
     },
     {
       "hash": "5c09bc6801e8a516",
@@ -3766,7 +3856,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cette affaire concerne la conformité financière car elle révèle un contrôle américain sur des prêts bancaires potentiellement liés à des entités sanctionnées."
     },
     {
       "hash": "59df6cb77a6ab4ee",
@@ -3784,7 +3874,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des modifications réglementaires d'une taxe de sortie italienne affectant les obligations fiscales des contribuables expatriés."
+      "ai_summary": "Cet article concerne la conformité fiscale : il traite de la modification d'une taxe de sortie italienne sur le patrimoine des contribuables quittant le pays."
     },
     {
       "hash": "c8dc49d37af6d120",
@@ -3877,60 +3967,6 @@
       "ai_summary": "Binance se retire d'Europe faute de conformité réglementaire MiCA, illustrant l'importance du respect des normes de licences financières."
     },
     {
-      "hash": "725ce317ca8bdd10",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Revolut faces Milan court scrutiny over alleged Mafia-linked money laundering",
-      "url": "https://globalinvestigationsreview.com/article/revolut-faces-milan-court-scrutiny-over-alleged-mafia-linked-money-laundering",
-      "author": "Grace Propheta",
-      "published": "2026-11-16T17:02:08",
-      "summary": "The UK bank’s European branch has been placed under court supervision to address insufficient internal controls that allegedly allowed organised criminals to launder tens of millions of euros.",
-      "score": 49,
-      "score_breakdown": "+20 mots critiques: money laundering | +10 mots moyens: internal control, bank | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Revolut fait face à des enquêtes judiciaires à Milan pour blanchiment d'argent lié à la mafia, révélant des défaillances en matière de conformité."
-    },
-    {
-      "hash": "c166345857ac98df",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Revolut Italie placée sous administration judiciaire pour des contrôles antiblanchiment insuffisants",
-      "url": "https://www.lemonde.fr/international/article/2026/11/16/revolut-italie-placee-sous-administration-judiciaire-pour-des-controles-antiblanchiment-insuffisants_6812166_3210.html",
-      "author": "",
-      "published": "2026-11-16T16:05:11",
-      "summary": "Le tribunal de Milan a estimé que les défaillances observées dans la filiale italienne de Revolut relevaient, non pas d’incidents isolés, mais d’une « inadéquation organisationnelle » ayant permis de faciliter les activités illicites de certains clients.",
-      "score": 49,
-      "score_breakdown": "+20 mots critiques: blanchiment | +3 Presse | +10 Géo EU: italie | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des défaillances en matière de contrôles antiblanchiment chez Revolut Italie."
-    },
-    {
-      "hash": "bb1acdb6c3a67da0",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Elle est surnommée la \"Jeff Bezos russe\": l'Union européenne va sanctionner la femme la plus riche de Russie",
-      "url": "https://www.bfmtv.com/economie/international/elle-est-surnommee-la-jeff-bezos-russe-l-union-europeenne-va-sanctionner-la-femme-la-plus-riche-de-russie_AD-202611160524.html",
-      "author": "",
-      "published": "2026-11-16T13:23:39",
-      "summary": "Les États membres de l'UE ont décidé de sanctionner la patronne de Wildberries, principal site de e-commerce en Russie. ",
-      "score": 49,
-      "score_breakdown": "+20 mots critiques: sanction | +3 Presse | +10 Géo EU: union européenne | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions de l'UE contre une oligarque russe, relevant de la conformité aux régimes de sanctions financières internationales."
-    },
-    {
       "hash": "45770bc74bf36a4d",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -4018,7 +4054,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ffe3d3b2232bde3b",
@@ -4039,24 +4075,6 @@
       "ai_summary": "Cet article concerne le blanchiment d'argent, un élément clé de la conformité financière et de la lutte anti-blanchiment."
     },
     {
-      "hash": "0579ec116b779b9b",
-      "source_name": "AMLA - Anti-Money Laundering Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "AMLA Executive Board Member Derville Rowland speaks at AFME’s European AML Conference",
-      "url": "https://www.amla.europa.eu/news-media/news-articles/amla-executive-board-member-derville-rowland-speaks-afmes-european-aml-conference_en",
-      "author": "",
-      "published": "2026-11-16T15:37:47",
-      "summary": "AMLA Executive Board Member Derville Rowland delivered a keynote address at AFME’s European AML Conference 2026 in Frankfurt on 4 November, setting out how AMLA is moving from ambition to delivery.",
-      "score": 45,
-      "score_breakdown": "+20 mots forts: aml, amla | +15 Source EU | +10 Géo EU: amla | ×1.0 (7d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'article concerne la lutte anti-blanchiment d'argent, un élément clé de la conformité financière et réglementaire."
-    },
-    {
       "hash": "d93fbf2d6f0181fa",
       "source_name": "BIS - Speeches",
       "source_type": "rss",
@@ -4073,6 +4091,60 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la résilience bancaire face aux risques émergents liés à l'IA et la cryptographie, enjeux majeurs de conformité financière."
+    },
+    {
+      "hash": "a3c9488e3294fda4",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "𝟮𝟬𝟮𝟲 𝗹𝗶𝘀𝘁 𝗼𝗳 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗜𝗖𝗧 𝘁𝗵𝗶𝗿𝗱-𝗽𝗮𝗿𝘁𝘆 𝗽𝗿𝗼𝘃𝗶𝗱𝗲𝗿𝘀: 𝟭𝟵 𝗱𝗲𝘀𝗶𝗴𝗻𝗮𝘁𝗲𝗱 𝘂𝗻𝗱𝗲𝗿 𝗗𝗢𝗥𝗔 Cloud, data centres, telecoms, market data: some technol...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538968081377710080",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-12-16T14:07:38",
+      "summary": "𝟮𝟬𝟮𝟲 𝗹𝗶𝘀𝘁 𝗼𝗳 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗜𝗖𝗧 𝘁𝗵𝗶𝗿𝗱-𝗽𝗮𝗿𝘁𝘆 𝗽𝗿𝗼𝘃𝗶𝗱𝗲𝗿𝘀: 𝟭𝟵 𝗱𝗲𝘀𝗶𝗴𝗻𝗮𝘁𝗲𝗱 𝘂𝗻𝗱𝗲𝗿 𝗗𝗢𝗥𝗔\nCloud, data centres, telecoms, market data: some technology providers are now so central to EU finance that they fall under EU-level oversight. 🌐\n\nToday, the EBA, EIOPA and ESMA published their 2026 list of critical ICT third-party service providers (CTPPs) under the Digital Operational Resilience Act (#DORA). This is the second annual designation.\n𝗪𝗵𝗮𝘁'𝘀 𝗻𝗲𝘄\n🔹 𝟭𝟵 𝗽𝗿𝗼𝘃𝗶𝗱𝗲𝗿𝘀 are designated as critical. They will be subject ",
+      "score": 45,
+      "score_breakdown": "+20 mots forts: dora, eba, esma | +10 Géo EU: eba, esma, dora | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "2292008daaf79f9f",
+      "source_name": "Tracfin (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "Dans le cadre de l'opération nationale « OLYMPUS » (👇), coordonnée par le Parquet de Paris - Procureure, Laure Beccuau et l'Office...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538906133542051840",
+      "author": "Tracfin",
+      "published": "2026-12-16T10:01:28",
+      "summary": "Dans le cadre de l'opération nationale « OLYMPUS » (👇), coordonnée par le Parquet de Paris - Procureure, Laure Beccuau et l'Office des mineurs (OFMIN), 7 des 14 personnes interpellées ont été détectées et signalées à l’autorité judiciaire par Tracfin.\n \nTracfin salue la mobilisation de l'ensemble des acteurs engagés dans cette opération.\n\nRetrouvez le communiqué de presse complet ci-dessous ⬇️",
+      "score": 45,
+      "score_breakdown": "+10 mots forts: tracfin | +20 Géo FR: tracfin | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "381b814104e2b6c7",
+      "source_name": "Commission EU Finance (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🇪🇺 Did you know that your business can access free support with EU sanctions compliance? Join the EU Sanctions Helpdesk’s free 30-minute introductory webinar for SMEs. 📅 21 January | 10:30–11:00 CET 🔗 Register now:",
+      "url": "https://x.com/EU_Finance/status/2133136341105865014",
+      "author": "@EU_Finance",
+      "published": "2026-12-16T09:45:00",
+      "summary": "🇪🇺 Did you know that your business can access free support with EU sanctions compliance?Join the EU Sanctions Helpdesk’s free 30-minute introductory webinar for SMEs.📅 21 January | 10:30–11:00 CET🔗 Register now:  eu-sanctions-compliance-help…— EU Finance 🇪🇺 (@EU_Finance) Dec 16, 2026",
+      "score": 45,
+      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: compliance | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "c310386815e36d10",
@@ -4108,7 +4180,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne l'égalité d'accès à l'investissement, domaine relevant de la conformité réglementaire et de la protection des consommateurs financiers."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f58f57df714ae850",
@@ -4486,7 +4558,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": "L'EBA clarifie l'application des mappings de notations de crédit, relevant de la conformité réglementaire bancaire."
     },
     {
       "hash": "19235e6627222bb6",
@@ -4507,6 +4579,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite des exigences MREL, un élément clé de la réglementation prudentielle bancaire européenne."
     },
     {
+      "hash": "e8b1172033ae5316",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
+      "author": "",
+      "published": "2026-12-16T11:30:05",
+      "summary": "Une instance consultative rattachée à Bercy a rendu un avis défavorable à la banque, qui l’avait saisie après une rectification fiscale à plus de 200 millions d’euros. Cette affaire de fraude à l’impôt sur les dividendes coûte à l’Etat plusieurs milliards d’euros chaque année.",
+      "score": 42,
+      "score_breakdown": "+20 mots critiques: fraude, fraud | +5 mots moyens: banque | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "f77460219426fb8d",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -4522,7 +4612,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Les impôts rétroactifs sur les ruptures conventionnelles et l'appel aux fraudeurs fiscaux relèvent directement de la conformité fiscale et financière."
     },
     {
       "hash": "35402eb32a1ab7e7",
@@ -4867,24 +4957,6 @@
       "ai_summary": "Cet arrêt concerne la conformité financière car il interprète les obligations légales des prestataires de services de paiement."
     },
     {
-      "hash": "1f6209099a40a262",
-      "source_name": "Parlement EU - ECON",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Hearings - ECON - LIBE joint exchange of views - 03-11-2026 - Committee on Economic and Monetary Affairs - Committee on Civil Liberties, Justice and Home Affairs",
-      "url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261116CHE14505",
-      "author": "",
-      "published": "2026-11-16T10:11:10",
-      "summary": "The ECON and LIBE Committees held a joint exchange of views on 3 November 2026 from 14:30 to 16:00 to examine the risks associated with the misuse of informal value transfer services (IVTS), stablecoins and crypto-assets for money laundering and terrorist financing purposes.The discussion focused on the adequacy of the EU regulatory framework, possible policy and enforcement responses, preventive measures to bring IVTS operators into the regulated financial sector, asset recovery, and enhanced c",
-      "score": 40,
-      "score_breakdown": "+20 mots critiques: money laundering | +10 mots forts: crypto | +5 mots moyens: risk | +15 Source EU | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la lutte contre le blanchiment d'argent et le financement du terrorisme via les services de transfert informels et crypto-actifs."
-    },
-    {
       "hash": "945ab1434296b2d1",
       "source_name": "BIS - Speeches",
       "source_type": "rss",
@@ -4903,22 +4975,22 @@
       "ai_summary": "Hors périmètre compliance"
     },
     {
-      "hash": "96c0ddcdc3f050d1",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "𝐍𝐞𝐰 𝐄𝐔 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 𝐛𝐫𝐢𝐧𝐠𝐬 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝟑𝟓𝟒 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐢𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐚𝐜𝐫𝐨𝐬𝐬 𝐄𝐮𝐫𝐨𝐩𝐞 📚 𝟑𝟓𝟒 financial education initiatives. 𝟐𝟗...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536432257213898752",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-12-09T14:11:10",
-      "summary": "𝐍𝐞𝐰 𝐄𝐔 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 𝐛𝐫𝐢𝐧𝐠𝐬 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝟑𝟓𝟒 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐢𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐚𝐜𝐫𝐨𝐬𝐬 𝐄𝐮𝐫𝐨𝐩𝐞 📚\n𝟑𝟓𝟒 financial education initiatives. 𝟐𝟗 countries. 𝐎𝐧𝐞 place to find them all.\n\nTogether with European Insurance and Occupational Pensions Authority (EIOPA) and European Securities and Markets Authority (ESMA), the EBA has launched a new EU-wide repository of financial education initiatives run by national financial supervisory authorities across the EU and EEA.\n\nCovering banking, investment, insurance and",
-      "score": 40,
-      "score_breakdown": "+20 mots forts: eba, esma | +10 mots moyens: supervisory, bank | +10 Géo EU: eba, esma | ×1.0 (7d)",
+      "hash": "d7eaf0c32d1da12b",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "SFO launches first known failure to prevent fraud probe",
+      "url": "https://globalinvestigationsreview.com/article/sfo-launches-first-known-failure-prevent-fraud-probe",
+      "author": "Malavika Devaya",
+      "published": "2026-12-16T16:30:04",
+      "summary": "A little over a year after the corporate offence came into force, the Serious Fraud Office is investigating whether US-owned courier business Evri failed to prevent its staff from defrauding self-employed delivery drivers.",
+      "score": 39,
+      "score_breakdown": "+20 mots critiques: fraud | +3 Presse | +3 Géo Intl: sfo | ×1.5 (<24h)",
       "doc_type": null,
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "3a825a052903acfc",
@@ -5047,6 +5119,24 @@
       "ai_summary": "Cette décision concerne l'application de règles de conformité réglementaire pour les services numériques."
     },
     {
+      "hash": "ed02620799fb9791",
+      "source_name": "ECB - Banking Supervision",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "ECB publishes supervisory banking statistics on significant institutions for the third quarter of 2026",
+      "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html",
+      "author": "",
+      "published": "2026-12-16T09:00:00",
+      "summary": "",
+      "score": 37,
+      "score_breakdown": "+10 mots moyens: supervisory, bank | +15 Source EU | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
       "hash": "a75f0b2325ac347c",
       "source_name": "Parlement EU - ECON",
       "source_type": "rss",
@@ -5063,6 +5153,60 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il analyse les mécanismes de responsabilité et de surveillance bancaire au sein de l'Union bancaire européenne."
+    },
+    {
+      "hash": "9dd7f30e392036a7",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "𝗠𝗼𝗿𝗲 𝗲𝗳𝗳𝗶𝗰𝗶𝗲𝗻𝘁 𝗰𝗼𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻 𝗯𝗲𝘁𝘄𝗲𝗲𝗻 𝗘𝗨 𝗮𝘂𝘁𝗵𝗼𝗿𝗶𝘁𝗶𝗲𝘀: 𝗳𝗶𝘃𝗲 𝗽𝗿𝗼𝗽𝗼𝘀𝗮𝗹𝘀 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗘𝗕𝗔 🏦 Microprudential, macroprudential and resolution a...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538981321772244992",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-12-16T15:00:15",
+      "summary": "𝗠𝗼𝗿𝗲 𝗲𝗳𝗳𝗶𝗰𝗶𝗲𝗻𝘁 𝗰𝗼𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻 𝗯𝗲𝘁𝘄𝗲𝗲𝗻 𝗘𝗨 𝗮𝘂𝘁𝗵𝗼𝗿𝗶𝘁𝗶𝗲𝘀: 𝗳𝗶𝘃𝗲 𝗽𝗿𝗼𝗽𝗼𝘀𝗮𝗹𝘀 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗘𝗕𝗔\n🏦 Microprudential, macroprudential and resolution authorities all act on the same banks. How well they work together shapes how efficient, and how clear, EU public action is.\nAs part of its simplification and efficiency work, the EBA reviewed how these authorities cooperate across the 27 EU Member States. Cooperation is already extensive, so the EBA proposes light-touch, flexible changes that each authority can adapt ",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba, member state | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "68f1f016e044b972",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🏛️ Stronger cooperation between EU authorities The EBA proposes targeted enhancements to how micro-, macroprudential and resolution authorities work together, incl. a consolidated calendar and better-coordinated planning and data requests. 👉",
+      "url": "https://x.com/EBA_News/status/2133202383064977408",
+      "author": "@EBA_News",
+      "published": "2026-12-16T14:07:00",
+      "summary": "🏛️ Stronger cooperation between EU authoritiesThe EBA proposes targeted enhancements to how micro-, macroprudential and resolution authorities work together, incl. a consolidated calendar and better-coordinated planning and data requests.👉  link.europa.eu/Nh9dr4— EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 16, 2026",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "f7daf7665ca76114",
+      "source_name": "ESMA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "👁️ How is #ESMA making supervision across the EU more focused, efficient & proportionate? We're helping supervisors prioritise key risks to investors, markets and #financial stability as part of our SBR agenda. Our approach to risk-based #supervision →",
+      "url": "https://x.com/ESMAComms/status/2133125582674071987",
+      "author": "@ESMAComms",
+      "published": "2026-12-16T09:02:00",
+      "summary": "👁️ How is  #ESMA making supervision across the EU more focused, efficient & proportionate?We're helping supervisors prioritise key risks to investors, markets and  #financial stability as part of our SBR agenda.Our approach to risk-based  #supervision →  link.europa.eu/NMNvXq— ESMA - EU Securities Markets Regulator 🇪🇺 (@ESMAComms) Dec 16, 2026",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: esma | +5 mots moyens: risk | +10 Géo EU: esma | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "bb47960f46e582df",
@@ -5098,7 +5242,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il clarifie l'application des mappings de notation de crédit selon les normes réglementaires bancaires de l'EBA."
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA clarifie l'application des mappings de ratings de crédit dans le cadre réglementaire bancaire."
     },
     {
       "hash": "b5fb9e9c7a618442",
@@ -5152,7 +5296,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA propose de simplifier les obligations de notification réglementaire pour allléger la charge administrative des autorités compétentes."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la simplification des obligations de notification réglementaires pour les autorités de surveillance bancaire."
     },
     {
       "hash": "aabd4d196a3705b5",
@@ -5389,24 +5533,6 @@
       "ai_summary": "Cet article concerne les directives de conformité sur les suppléments de prospectus réglementaires applicables à partir de janvier 2027."
     },
     {
-      "hash": "cf87193b9e16392e",
-      "source_name": "ESMA (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "⚖️ We welcomed Niamh Moloney, Professor of Financial Markets Law at the LSE, to explore how could #MISP reshape #ESMA’s powers and role. We covered key legal questions on ESMA’s evolving mandate, including acts of general application, no-action letters & supervisory convergence.",
-      "url": "https://x.com/ESMAComms/status/2122346815035220046",
-      "author": "@ESMAComms",
-      "published": "2026-11-16T15:11:00",
-      "summary": "⚖️ We welcomed Niamh Moloney, Professor of Financial Markets Law at the LSE, to explore how could  #MISP reshape  #ESMA’s powers and role.We covered key legal questions on ESMA’s evolving mandate, including acts of general application, no-action letters & supervisory convergence.— ESMA - EU Securities Markets Regulator 🇪🇺 (@ESMAComms) Nov 16, 2026",
-      "score": 37,
-      "score_breakdown": "+10 mots forts: esma | +5 mots moyens: supervisory | +10 Géo EU: esma | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne l'évolution du cadre juridique et des pouvoirs de régulation financière de l'ESMA suite à la directive MISP."
-    },
-    {
       "hash": "f246973e51538aa1",
       "source_name": "JORF - Lois",
       "source_type": "rss",
@@ -5422,7 +5548,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "8cf851f3c5674d93",
@@ -5515,6 +5641,24 @@
       "ai_summary": "Meta a été sanctionnée de 805 millions d'euros pour accès illégal aux données personnelles des utilisateurs, relevant de la conformité réglementaire."
     },
     {
+      "hash": "d06429bab923af38",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html",
+      "author": "",
+      "published": "2026-12-16T19:00:53",
+      "summary": "L’homme d’affaires français, dont le procès s’achèvera jeudi, est accusé d’avoir obtenu des concessions du port de Lomé, entre 2009 et 2011, en échange de la prise en charge de prestations de communication politique fournies au président, Faure Gnassingbé.",
+      "score": 34,
+      "score_breakdown": "+3 Presse | +20 Géo FR: français | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "bcd6fcf15046b335",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -5530,7 +5674,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la régularisation fiscale et de la réduction des pénalités pour les fraudeurs repentants."
     },
     {
       "hash": "e1f5bdaf8239b6d7",
@@ -5548,7 +5692,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure de régularisation fiscale permettant aux contribuables non-conformes de se mettre en règle."
     },
     {
       "hash": "d1824e8c89c16b14",
@@ -5782,7 +5926,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0a32ef19777041e6",
@@ -5801,6 +5945,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne l'accès aux documents réglementaires, relevant de la transparence et gouvernance des autorités de supervision financière."
+    },
+    {
+      "hash": "96c0ddcdc3f050d1",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "𝐍𝐞𝐰 𝐄𝐔 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 𝐛𝐫𝐢𝐧𝐠𝐬 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝟑𝟓𝟒 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐢𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐚𝐜𝐫𝐨𝐬𝐬 𝐄𝐮𝐫𝐨𝐩𝐞 📚 𝟑𝟓𝟒 financial education initiatives. 𝟐𝟗...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536432257213898752",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-12-09T14:11:10",
+      "summary": "𝐍𝐞𝐰 𝐄𝐔 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 𝐛𝐫𝐢𝐧𝐠𝐬 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝟑𝟓𝟒 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐢𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐚𝐜𝐫𝐨𝐬𝐬 𝐄𝐮𝐫𝐨𝐩𝐞 📚\n𝟑𝟓𝟒 financial education initiatives. 𝟐𝟗 countries. 𝐎𝐧𝐞 place to find them all.\n\nTogether with European Insurance and Occupational Pensions Authority (EIOPA) and European Securities and Markets Authority (ESMA), the EBA has launched a new EU-wide repository of financial education initiatives run by national financial supervisory authorities across the EU and EEA.\n\nCovering banking, investment, insurance and",
+      "score": 32,
+      "score_breakdown": "+20 mots forts: eba, esma | +10 mots moyens: supervisory, bank | +10 Géo EU: eba, esma | ×0.8 (14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -5911,22 +6073,22 @@
       "ai_summary": "La BCE maintient stable les exigences de capital pour 2027 tout en renforçant la résilience financière et opérationnelle des banques."
     },
     {
-      "hash": "7af54441b5f51bab",
-      "source_name": "Conseil d'État (JURICAF)",
+      "hash": "41479a14f58ba3b1",
+      "source_name": "BIS - Speeches",
       "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Cour administrative d'appel de MARSEILLE, 6ème chambre - formation à 3, 16 novembre 2026, 26MA00018",
-      "url": "http://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDEMARSEILLE-20261116-26MA00018",
-      "author": "6ème chambre - formation à 3",
-      "published": "2026-11-16T12:00:00",
-      "summary": "Procédure devant la cour :    Par une requête enregistrée le 5 janvier 2026, M. E..., représenté par Me Candon, demande à la cour :    1° d’annuler ce jugement en tant qu’il rejette le surplus de sa demande de première instance ;    2° d’annuler les autres dispositions de l’arrêté du préfet des Bouches-du-Rhône du 16 décembre 2025 ;    3° d’enjoindre au préfet des Bouches-du-Rhône de lui délivrer une autorisation provisoire de séjour dans un délai de deux mois à compter de la notification du pré",
+      "category": "autorite_intl",
+      "title": "Strengthening investor confidence - foreign exchange reform and Papua New Guinea’s Response to FATF grey-listing",
+      "url": "https://www.bis.org/speeches/20261216-strengthening-investor-confidence-foreign-exchange-reform-and-papua-new-guineas-response-fatf-grey-listing",
+      "author": "Elizabeth Genia",
+      "published": "2026-12-16T00:00:00",
+      "summary": "Speech by Ms Elizabeth Genia, Governor of the Bank of Papua New Guinea, at the Papua New Guinea Investment Week, Port Moresby, 3 December 2026.",
       "score": 30,
-      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france | ×1.2 (<3d)",
+      "score_breakdown": "+10 mots forts: fatf | +5 mots moyens: bank | +5 Source Intl | ×1.5 (<24h)",
       "doc_type": null,
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne le contrôle administratif d'un arrêté préfectoral mais ne relève pas de la conformité financière."
+      "ai_summary": "Cet article concerne la conformité financière car il aborde les réformes de change de la Papouasie-Nouvelle-Guinée en réponse au classement gris du FATF."
     },
     {
       "hash": "3e3af0de8326703a",
@@ -6088,7 +6250,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "b73af0615e85639b",
@@ -6106,7 +6268,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite des examens de la SEC en 2027, notamment la supervision, les conflits d'intérêts et l'encadrement de l'IA par les firmes."
+      "ai_summary": "Les examens de conformité de la SEC en 2027 porteront sur la supervision, les conflits d'intérêts et la gouvernance de l'IA."
     },
     {
       "hash": "f1c25a13182572c1",
@@ -6268,7 +6430,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "a3bc050652671bac",
@@ -6286,7 +6448,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "c8ee752ab7a7c449",
@@ -6379,24 +6541,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de corruption et de pots-de-vin impliquant des contrats publics et militaires."
     },
     {
-      "hash": "850f2c6df56c4155",
-      "source_name": "EBA (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "Back at Sciences Po for the 2nd year in a row 🇪🇺 On 12 Nov, @EBA_News and @ESMAComms joined European Careers Day in Paris to present EU careers and the role of EU agencies to students. Starting your EU career? Explore our Young Talent programmes 👇",
-      "url": "https://x.com/EBA_News/status/2122286959301406909",
-      "author": "@EBA_News",
-      "published": "2026-11-16T11:13:00",
-      "summary": "Back at Sciences Po for the 2nd year in a row 🇪🇺On 12 Nov,  @EBA_News and  @ESMAComms joined European Careers Day in Paris to present EU careers and the role of EU agencies to students.Starting your EU career? Explore our Young Talent programmes 👇 link.europa.eu/VNdKQv— EU Banking Authority - EBA 🇪🇺 (@EBA_News) Nov 16, 2026",
-      "score": 21,
-      "score_breakdown": "+20 mots forts: eba, esma | +5 mots moyens: bank | +10 Géo EU: eba, esma | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": null
-    },
-    {
       "hash": "3ac288729e5de443",
       "source_name": "Cass. - Bancaire",
       "source_type": "rss",
@@ -6412,7 +6556,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -6431,24 +6575,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende imposée par l'autorité de protection des données pour violations du RGPD."
-    },
-    {
-      "hash": "3c692d79f23a86e7",
-      "source_name": "EBA (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "That's a wrap! Thank you to all speakers and guests. All details on the event including the recording can be found at:",
-      "url": "https://x.com/EBA_News/status/2128095324552171979",
-      "author": "@EBA_News",
-      "published": "2026-12-02T11:53:00",
-      "summary": "That's a wrap! Thank you to all speakers and guests. All details on the event including the recording can be found at:  link.europa.eu/TXyxYg— EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 2, 2026",
-      "score": 20,
-      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "82729b039a5ccad7",
@@ -6700,7 +6826,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "a4ee597f40be8dbe",
@@ -6718,7 +6844,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il évoque les risques de sanctions russes affectant les opérations commerciales d'une entreprise allemande."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "75dc00fe08832afe",
@@ -6739,24 +6865,6 @@
       "ai_summary": "Cet article aborde la compétitivité européenne et les priorités de DG FISMA, relevant de la réglementation financière et de la conformité bancaire."
     },
     {
-      "hash": "fc778e44d772c37f",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "𝗪𝗵𝗮𝘁 𝗱𝗼𝗲𝘀 𝗶𝘁 𝘁𝗮𝗸𝗲 𝘁𝗼 𝗯𝘂𝗶𝗹𝗱 𝗮 𝗰𝗮𝗿𝗲𝗲𝗿 𝗶𝗻 𝗘𝘂𝗿𝗼𝗽𝗲, 𝗮𝗻𝗱 𝗵𝗼𝘄 𝗱𝗼 𝗘𝗨 𝗶𝗻𝘀𝘁𝗶𝘁𝘂𝘁𝗶𝗼𝗻𝘀 𝗮𝗻𝗱 𝗮𝗴𝗲𝗻𝗰𝗶𝗲𝘀 𝗿𝗲𝗮𝗹𝗹𝘆 𝘄𝗼𝗿𝗸? 🇪🇺 On 12 November, the EBA and...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528051380603830273",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-16T11:08:34",
-      "summary": "𝗪𝗵𝗮𝘁 𝗱𝗼𝗲𝘀 𝗶𝘁 𝘁𝗮𝗸𝗲 𝘁𝗼 𝗯𝘂𝗶𝗹𝗱 𝗮 𝗰𝗮𝗿𝗲𝗲𝗿 𝗶𝗻 𝗘𝘂𝗿𝗼𝗽𝗲, 𝗮𝗻𝗱 𝗵𝗼𝘄 𝗱𝗼 𝗘𝗨 𝗶𝗻𝘀𝘁𝗶𝘁𝘂𝘁𝗶𝗼𝗻𝘀 𝗮𝗻𝗱 𝗮𝗴𝗲𝗻𝗰𝗶𝗲𝘀 𝗿𝗲𝗮𝗹𝗹𝘆 𝘄𝗼𝗿𝗸? 🇪🇺\nOn 12 November, the EBA and European Securities and Markets Authority (ESMA) returned to Sciences Po in Paris for the European Careers Day (Journée des carrières européennes). This was our second year in a row.\nThe day brought together students from the Master in European Affairs and the wider Sciences Po community. It combined presentations with open discussions focused on:\n🎯 𝗖𝗮𝗿𝗲𝗲𝗿 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁",
-      "score": 18,
-      "score_breakdown": "+20 mots forts: eba, esma | +10 Géo EU: eba, esma | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'EBA intervient en tant que régulateur financier européen dans la conformité bancaire et les standards prudentiels."
-    },
-    {
       "hash": "96da23b4428d5717",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -6772,7 +6880,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une violation de la loi FCPA sur la corruption transnationale."
     },
     {
       "hash": "69d74908f25059a0",
@@ -6790,7 +6898,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ea914c15c10ffe37",
@@ -6844,7 +6952,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "22582c6d19a6f4ce",
@@ -6880,7 +6988,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "bfd179297cb4eed7",
@@ -6916,7 +7024,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "71b12bf2ffbc1cc8",
@@ -7043,6 +7151,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "L'article traite de la conformité financière en abordant l'utilisation sûre de l'IA et des données dans le secteur bancaire européen."
+    },
+    {
+      "hash": "3c692d79f23a86e7",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "That's a wrap! Thank you to all speakers and guests. All details on the event including the recording can be found at:",
+      "url": "https://x.com/EBA_News/status/2128095324552171979",
+      "author": "@EBA_News",
+      "published": "2026-12-02T11:53:00",
+      "summary": "That's a wrap! Thank you to all speakers and guests. All details on the event including the recording can be found at:  link.europa.eu/TXyxYg— EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 2, 2026",
+      "score": 15,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×0.6 (>14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7187,6 +7313,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la politique macroprudentielle de la BCE pour assurer la stabilité financière et la conformité réglementaire."
+    },
+    {
+      "hash": "659ada5212fde3a3",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+      "author": "",
+      "published": "2026-12-16T15:09:50",
+      "summary": "La plateforme de réservation de nuitée touristique est condamnée pour plusieurs manquements dont l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021.",
+      "score": 12,
+      "score_breakdown": "+5 mots moyens: ppe | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "aef6edff5112c58a",
@@ -7459,22 +7603,22 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une enquête FCPA impliquant des poursuites pénales et la gestion des preuves."
     },
     {
-      "hash": "007107f6734db437",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "SEC enforcement drops to new low&nbsp;",
-      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/sec-enforcement-drops-new-low",
-      "author": "Dan Novak",
-      "published": "2026-11-16T17:19:51",
-      "summary": "The agency is approaching two consecutive calendar years without FCPA enforcement for the first time since 1998-1999.",
-      "score": 9,
-      "score_breakdown": "+3 Presse | +3 Géo Intl: fcpa | ×1.5 (<24h)",
+      "hash": "1ec7d4d9e342e7e4",
+      "source_name": "OFAC - Recent Actions",
+      "source_type": "rss",
+      "category": "autorite_intl",
+      "title": "Counter Narcotics Trafficking Designations; Counter Narcotics and North Korea Designations Removals | Office of Foreign Assets Control",
+      "url": "https://ofac.treasury.gov/recent-actions/20261216",
+      "author": "Office of Foreign Assets Control | U.S. Department of the Treasury",
+      "published": "2026-12-16T12:00:00",
+      "summary": "",
+      "score": 7,
+      "score_breakdown": "+5 Source Intl | ×1.5 (<24h)",
       "doc_type": null,
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la baisse des actions d'exécution de la SEC en matière de loi FCPA."
+      "ai_summary": null
     },
     {
       "hash": "6f90b733ea672f1b",
@@ -7600,7 +7744,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il examine les cadres de gouvernance pour l'application des mesures macroprudentielles de régulation bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des cadres de gouvernance nécessaires pour mettre en œuvre les mesures macroprudentielles de régulation bancaire."
     },
     {
       "hash": "c69d61fe5dffe1c4",
@@ -7816,7 +7960,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "3ae55e5414aace25",
@@ -7834,7 +7978,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger et d'abus de confiance, violations majeures des normes de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des normes anti-corruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7852,7 +7996,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'un système de facturation opaque utilisé pour dissimuler le financement de campagnes électorales, violant les règles de transparence financière."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et des paiements suspects pour des campagnes électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -7999,7 +8143,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-16T08:44:33.070604+00:00",
+  "last_update": "2026-12-16T20:39:12.290197+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
