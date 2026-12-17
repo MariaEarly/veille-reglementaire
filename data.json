@@ -580,7 +580,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les autorités de régulation testent la résilience du système bancaire face aux crises pour assurer sa stabilité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des stress-tests du système financier français menés par les régulateurs pour évaluer la résilience des institutions."
     },
     {
       "hash": "d4a4b1b345de21b4",
@@ -707,24 +707,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Sanction de l'AMF à Auris Gestion pour manquements aux obligations professionnelles des prestataires de services financiers et de ses dirigeants."
-    },
-    {
-      "hash": "39c44e53567a04c9",
-      "source_name": "AMF - Actualités",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "L'AMF alerte les professionnels sur une campagne de mails frauduleux en cours",
-      "url": "https://www.amf-france.org/fr/actualites-publications/actualites/lamf-alerte-les-professionnels-sur-une-campagne-de-mails-frauduleux-en-cours-0#xts=607212&at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
-      "author": "",
-      "published": "2026-11-17T11:06:00",
-      "summary": "Actualité                  Usurpation              Mise en garde                    L&#039;AMF alerte les professionnels sur une campagne de mails frauduleux en cours",
-      "score": 100,
-      "score_breakdown": "+20 mots critiques: fraud | +10 mots forts: amf | +25 Source FR | +20 Géo FR: amf | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'AMF met en garde contre des mails frauduleux visant les professionnels, relevant de la conformité et de la lutte contre la fraude."
     },
     {
       "hash": "c65187829903068d",
@@ -1087,6 +1069,24 @@
       "ai_summary": "Tracfin organise un forum sur la lutte contre le blanchiment de capitaux et le financement du terrorisme, enjeux majeurs de conformité financière."
     },
     {
+      "hash": "a78bdea357e282d9",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+      "author": "",
+      "published": "2026-12-17T09:56:23",
+      "summary": "Selon l’Autorité des marchés financiers, LCL a privilégié des fonds plus coûteux pour ses clients, malgré l’existence d’options moins onéreuses, et n’a pas reversé certaines rétrocessions.",
+      "score": 87,
+      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: amf | +5 mots moyens: banque | +3 Presse | +20 Géo FR: amf, autorité des marchés financiers | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "a699574d8cf0e5e5",
       "source_name": "Parlement EU - ECON",
       "source_type": "rss",
@@ -1120,7 +1120,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet arrêté désigne les organismes autorisés à gérer la dette publique des États européens, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "d873372563a9e286",
@@ -1138,7 +1138,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet arrêté applique les obligations de lutte contre le financement du terrorisme et du blanchiment d'argent du code monétaire et financier."
     },
     {
       "hash": "6897fd0cfc1da09f",
@@ -1534,7 +1534,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les risques de blanchiment de capitaux via les paiements in-app sur réseaux sociaux, sujet clé de conformité financière et lutte anti-blanchiment."
+      "ai_summary": "Cet article concerne la lutte anti-blanchiment de capitaux, risques de paiements in-app et réseaux sociaux identifiés par Tracfin."
     },
     {
       "hash": "e9d21a1897334073",
@@ -1753,6 +1753,24 @@
       "ai_summary": "L'ACPR impose la vigilance sur les dispositifs de bonification des fonds en euros et la publication des taux de participation aux bénéfices."
     },
     {
+      "hash": "61f1eec35af56598",
+      "source_name": "EBA - News",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+      "author": "Jana Jaklic",
+      "published": "2026-12-17T09:00:00",
+      "summary": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilities of default (PDs) and limited and less consistent evidence on realised defaults. Since the evidence does not establish consistent risk differentials across risk factors and asset classes, the EBA doe",
+      "score": 75,
+      "score_breakdown": "+10 mots forts: eba | +15 mots moyens: risk, supervisory, bank | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "645d3afed1e68251",
       "source_name": "Commission EU - Press",
       "source_type": "rss",
@@ -1804,7 +1822,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles de paiement de l'UE visant à protéger les consommateurs contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne les nouvelles règles de paiement de l'UE visant à protéger les consommateurs contre la fraude, les frais cachés et les violations de données."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -1969,24 +1987,6 @@
       "ai_summary": "L'AMF sanctionne Auris Gestion et ses dirigeants pour manquements professionnels, illustrant l'application de la conformité réglementaire financière."
     },
     {
-      "hash": "202822567391fb06",
-      "source_name": "AMF France (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "[Mise en garde] ⚠️ L’AMF alerte le public sur une campagne de mails frauduleux en cours usurpant son identité. Si vous recevez le type de mails ci-dessous, ne donnez pas suite ! ⬇️ #Usurpation #Arnaque",
-      "url": "https://x.com/AMF_actu/status/2122650166058766723",
-      "author": "@AMF_actu",
-      "published": "2026-11-17T11:16:00",
-      "summary": "[Mise en garde] ⚠️ L’AMF alerte le public sur une campagne de mails frauduleux en cours usurpant son identité.Si vous recevez le type de mails ci-dessous, ne donnez pas suite ! ⬇️ #Usurpation  #Arnaque— AMF (@AMF_actu) Nov 17, 2026",
-      "score": 75,
-      "score_breakdown": "+20 mots critiques: fraud | +10 mots forts: amf | +20 Géo FR: amf | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'AMF alerte sur des mails frauduleux usurpant son identité, relevant de la lutte contre la fraude et la protection des investisseurs."
-    },
-    {
       "hash": "314dfde8e30b1c7b",
       "source_name": "JORF - Financier",
       "source_type": "rss",
@@ -2110,7 +2110,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4cd60d8d5e1999ca",
@@ -2128,7 +2128,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e31fe9748c2e91e6",
@@ -2146,7 +2146,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la conformité financière car il établit une commission disciplinaire pour les agents des douanes réservistes, garantissant le respect des obligations légales en matière de gestion administrative."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6699ed268b544c1d",
@@ -2221,6 +2221,42 @@
       "ai_summary": "Cet article concerne la conformité car le financement participatif est soumis à des obligations de lutte anti-blanchiment et de régulation financière."
     },
     {
+      "hash": "ba5050a5aa7e16d2",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Questions and Answers on the 22nd package of sanctions against Russia",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+      "author": "",
+      "published": "2026-12-17T08:34:49",
+      "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES\nWhy have ports and airports in Russia been listed? \nTo further restrict Russia's ability to sustain its war economy, the package introduces more...",
+      "score": 67,
+      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: european commission | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "b945265ce7604b8a",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "EU adopts 22nd package of sanctions against Russia",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
+      "author": "",
+      "published": "2026-12-17T08:28:44",
+      "summary": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.",
+      "score": 67,
+      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: european commission, member state | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "9a10c722705ccfab",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -2290,7 +2326,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il clarifie les règles de classification des expositions bancaires selon les normes prudentielles de l'EBA."
+      "ai_summary": "L'EBA clarifie l'application des mappings de notation pour les expositions aux institutions, assurant la conformité réglementaire bancaire."
     },
     {
       "hash": "c1140ee54c3e0cbd",
@@ -2527,24 +2563,6 @@
       "ai_summary": "La création d'un bureau des sanctions de l'UE concerne la conformité financière car elle renforce le contrôle des mesures restrictives."
     },
     {
-      "hash": "a23ca9d4148abf6c",
-      "source_name": "AMLA - Anti-Money Laundering Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "From vision to reality: AMLA Chair Bruna Szego speaks at 29th Euro Finance Week",
-      "url": "https://www.amla.europa.eu/vision-reality-amla-chair-bruna-szego-speaks-29th-euro-finance-week_en",
-      "author": "",
-      "published": "2026-11-17T11:53:30",
-      "summary": "AMLA Chair Bruna Szego delivered a speech at the 29th Euro Finance Week in Frankfurt on 16 November 2026, reflecting on AMLA’s progress over the past year and the priorities ahead.",
-      "score": 67,
-      "score_breakdown": "+20 mots forts: aml, amla | +15 Source EU | +10 Géo EU: amla | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'article concerne la lutte anti-blanchiment d'argent, un élément clé de la conformité financière réglementaire."
-    },
-    {
       "hash": "bbcf8c2efc76f80a",
       "source_name": "Commission EU Finance (X)",
       "source_type": "rss",
@@ -2563,24 +2581,6 @@
       "ai_summary": "La Commission EU met à jour la liste des pays à haut risque AML/CFT, ajoutant Iraq, Koweït et Papouasie-Nouvelle-Guinée."
     },
     {
-      "hash": "84c81a4985ea74b6",
-      "source_name": "CNIL",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026",
-      "url": "https://www.cnil.fr/fr/38-sanctions-simplifiees",
-      "author": "CNIL",
-      "published": "2026-11-17T12:00:00",
-      "summary": "Cookies, sécurité des données, prospection commerciale, non-coopération&amp;nbsp;: entre juin et octobre 2026, la CNIL a prononcé 38&amp;nbsp;nouvelles sanctions dans le cadre de la procédure simplifiée, dont 23 ont pour origine des plaintes.",
-      "score": 65,
-      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | +20 Géo FR: cnil | ×1.0 (7d)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "La CNIL sanctionne le non-respect des obligations légales en matière de protection des données, relevant de la conformité réglementaire."
-    },
-    {
       "hash": "fc104a22d7ad54f2",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -2596,7 +2596,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre de conformité aux régimes de sanctions."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre de conformité réglementaire et de lutte anti-blanchiment."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2686,7 +2686,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "La directive Insolvabilité III impose des règles de conformité financière et de gouvernance aux entreprises concernant leur gestion des situations d'insolvabilité."
+      "ai_summary": "Cet article concerne la conformité financière car la directive Insolvabilité III impose des obligations réglementaires aux établissements financiers en matière de gestion des risques d'insolvabilité."
     },
     {
       "hash": "ddee7aa3901a36e2",
@@ -2704,7 +2704,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne l'amélioration de la coopération entre autorités bancaires de l'UE pour renforcer l'efficacité de la supervision prudentielle et résolutoire."
+      "ai_summary": "L'article concerne l'amélioration de la coopération entre autorités bancaires de l'UE pour renforcer l'efficacité de la supervision prudentielle et de la résolution."
     },
     {
       "hash": "977529cc16c54290",
@@ -2722,7 +2722,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car la nouvelle régulation harmonise les règles d'aide d'État en Europe pour simplifier la conformité réglementaire."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des règles d'aide d'État européennes."
     },
     {
       "hash": "5c3c93f1aa0046e2",
@@ -2740,7 +2740,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les normes techniques réglementaires sur les exigences de fonds propres et les tampons de capital des banques, éléments clés de la conformité prudentielle."
+      "ai_summary": "Cet article concerne la conformité réglementaire bancaire, spécifiquement les normes techniques sur le calcul des exigences de fonds propres."
     },
     {
       "hash": "6ed069634fd758ae",
@@ -2992,7 +2992,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA surveille les risques de change et la concentration de marché des banques étrangères, éléments clés de la régulation prudentielle."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des risques de change et de la concentration bancaire en EU par l'EBA."
     },
     {
       "hash": "98bbb49f871508b1",
@@ -3154,7 +3154,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "56432be56bbea4a1",
@@ -3208,7 +3208,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "d34bf9faf99b9a7f",
@@ -3334,7 +3334,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne l'échange automatique de renseignements financiers entre autorités pour améliorer la transparence et la conformité fiscale des crypto-actifs et comptes financiers."
     },
     {
       "hash": "e0691b2aa6fcf7aa",
@@ -3352,7 +3352,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4fa0c2c96b7fd96f",
@@ -3532,7 +3532,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il présente la liste DORA des fournisseurs tiers critiques en TIC supervisés par les autorités financières européennes."
+      "ai_summary": "Cet article concerne la conformité financière car il présente la liste DORA des prestataires ICT critiques pour le secteur financier européen."
     },
     {
       "hash": "bdb45df96ee8e7d7",
@@ -3568,7 +3568,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les autorités de surveillance financière européennes publient un répertoire d'initiatives d'éducation financière pour renforcer la littératie des consommateurs et leur conformité réglementaire."
+      "ai_summary": "Les autorités financières européennes centralisent 354 initiatives d'éducation financière pour renforcer la compréhension des consommateurs sur les risques et obligations réglementaires."
     },
     {
       "hash": "5c09bc6801e8a516",
@@ -3895,6 +3895,24 @@
       "ai_summary": "Cet article traite de la conformité en abordant les risques légaux et disciplinaires liés au partage de données client avec l'IA."
     },
     {
+      "hash": "42801ca74dfb24ae",
+      "source_name": "BFM Business Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Une amende de 1,9 milliard d'euros: l'Union européenne sanctionne très lourdement TikTok pour atteinte au \"bien-être\" de ses utilisateurs",
+      "url": "https://www.bfmtv.com/economie/entreprises/une-amende-de-1-9-milliard-d-euros-l-union-europeenne-sanctionne-tres-lourdement-tik-tok-pour-atteinte-au-bien-etre-de-ses-utilisateurs_AD-202612170432.html",
+      "author": "",
+      "published": "2026-12-17T11:14:13",
+      "summary": "L'Union européenne a infligé ce jeudi une amende de 1,9 milliard d'euros à TikTok. Bruxelles reproche au réseau social ses fonctionnalités addictives, qui nuiraient au bien-être de ses utilisateurs.",
+      "score": 49,
+      "score_breakdown": "+20 mots critiques: sanction | +3 Presse | +10 Géo EU: union européenne | ×1.5 (<24h)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "575eda3405bdb6ad",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -3928,7 +3946,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "La modification de la \"taxe de sortie\" italienne concerne la conformité fiscale, notamment les obligations de déclaration patrimoniale et les risques de non-conformité pour les contribuables expatriés."
+      "ai_summary": "La \"taxe de sortie\" italienne est une mesure de conformité fiscale visant à prévenir l'évasion fiscale des hauts patrimoines quittant le territoire."
     },
     {
       "hash": "c8dc49d37af6d120",
@@ -4129,6 +4147,24 @@
       "ai_summary": "Cet article traite de la résilience bancaire face aux risques émergents liés à l'IA et la cryptographie, enjeux majeurs de conformité financière."
     },
     {
+      "hash": "67b62cd232bcd8d8",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "📊 New #EBA report: environmental and social factors do affect credit risk, most clearly through banks' internal ratings. No specific Pillar 1 capital requirements for now. Instead, these risks should be built into risk management and supervision. 🔗",
+      "url": "https://x.com/EBA_News/status/2133494204911194459",
+      "author": "@EBA_News",
+      "published": "2026-12-17T09:27:00",
+      "summary": "📊 New  #EBA report: environmental and social factors do affect credit risk, most clearly through banks' internal ratings.No specific Pillar 1 capital requirements for now. Instead, these risks should be built into risk management and supervision.🔗  link.europa.eu/m9pjmM  — EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 17, 2026",
+      "score": 45,
+      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: risk, bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "a3c9488e3294fda4",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -4144,7 +4180,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les prestataires ICT critiques désignés sous DORA doivent respecter la conformité réglementaire de l'UE en matière de résilience opérationnelle et de gestion des risques numériques."
+      "ai_summary": "La désignation de fournisseurs ICT critiques sous DORA renforce la conformité financière en imposant une surveillance prudentielle des prestataires essentiels aux institutions financières européennes."
     },
     {
       "hash": "2292008daaf79f9f",
@@ -4558,7 +4594,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "688edc97080af0e8",
@@ -4576,7 +4612,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -4630,7 +4666,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une fraude fiscale majeure et de la rectification administrative d'un manquement fiscal grave."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une fraude fiscale, d'une rectification fiscale et du respect des obligations fiscales par une institution financière."
     },
     {
       "hash": "f77460219426fb8d",
@@ -5008,7 +5044,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "d7eaf0c32d1da12b",
@@ -5170,7 +5206,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car la BCE publie des statistiques de supervision bancaire requises pour assurer la conformité réglementaire des institutions."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "a75f0b2325ac347c",
@@ -5191,6 +5227,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il analyse les mécanismes de responsabilité et de surveillance bancaire de l'Union bancaire européenne."
     },
     {
+      "hash": "f1372fb49f7117b8",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🇱🇹 𝗦𝘁𝗿𝗲𝗻𝗴𝘁𝗵𝗲𝗻𝗶𝗻𝗴 𝗰𝗼𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻 𝗮𝗵𝗲𝗮𝗱 𝗼𝗳 𝗟𝗶𝘁𝗵𝘂𝗮𝗻𝗶𝗮’𝘀 𝗘𝗨 𝗖𝗼𝘂𝗻𝗰𝗶𝗹 𝗣𝗿𝗲𝘀𝗶𝗱𝗲𝗻𝗰𝘆 🤝 On his first official visit to Lithuania, EBA Chair Franç...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539261568279162880",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-12-17T09:33:51",
+      "summary": "🇱🇹 𝗦𝘁𝗿𝗲𝗻𝗴𝘁𝗵𝗲𝗻𝗶𝗻𝗴 𝗰𝗼𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻 𝗮𝗵𝗲𝗮𝗱 𝗼𝗳 𝗟𝗶𝘁𝗵𝘂𝗮𝗻𝗶𝗮’𝘀 𝗘𝗨 𝗖𝗼𝘂𝗻𝗰𝗶𝗹 𝗣𝗿𝗲𝘀𝗶𝗱𝗲𝗻𝗰𝘆\n\n🤝 On his first official visit to Lithuania, EBA Chair François-Louis Michaud met with representatives of the Lietuvos bankų asociacija | Lithuanian Banking Association, the Governor and Vice-Minister, and Marius Škoulis, Board Member of the Lietuvos bankas | Bank of Lithuania and member of the EBA Board of Supervisors.\n \n🇪🇺 At the heart of the discussions: shared priorities for Europe's banking sector, including advancing t",
+      "score": 37,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "9dd7f30e392036a7",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -5206,7 +5260,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la coopération entre autorités de supervision bancaire européennes sur la conformité prudentielle et la résolution des défaillances."
+      "ai_summary": "Cet article traite de la coordination entre autorités de surveillance bancaire de l'UE pour améliorer l'efficacité de la régulation prudentielle et financière."
     },
     {
       "hash": "68f1f016e044b972",
@@ -5224,7 +5278,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite de la coordination des autorités prudentielles pour améliorer la supervision bancaire et la conformité réglementaire."
+      "ai_summary": "L'article concerne la conformité financière car il traite de l'amélioration de la coopération entre autorités prudentielles pour renforcer la supervision bancaire."
     },
     {
       "hash": "f7daf7665ca76114",
@@ -5332,7 +5386,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite de l'allègement des obligations de notification réglementaire sans compromettre la surveillance prudentielle des autorités compétentes."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la simplification des obligations de notification réglementaires pour les autorités compétentes bancaires."
     },
     {
       "hash": "aabd4d196a3705b5",
@@ -5584,7 +5638,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f246973e51538aa1",
@@ -5602,7 +5656,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "8cf851f3c5674d93",
@@ -5638,7 +5692,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "1f8f4a4b2eef4230",
@@ -5674,7 +5728,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne un litige administratif sur l'indemnisation d'une perte de chance, sans lien avec la conformité financière ou le blanchiment."
     },
     {
       "hash": "3f6d28601f02c3da",
@@ -5746,7 +5800,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites pénales pour corruption internationale et abus de confiance, violations majeures des normes de conformité."
     },
     {
       "hash": "d06429bab923af38",
@@ -5782,7 +5836,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'un dispositif de régularisation fiscale permettant aux fraudeurs de se mettre en conformité avec réduction de pénalités."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'un dispositif de régularisation fiscale permettant aux fraudeurs de se conformer volontairement à leurs obligations fiscales."
     },
     {
       "hash": "e1f5bdaf8239b6d7",
@@ -5800,7 +5854,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure gouvernementale de régularisation fiscale destinée aux contribuables en situation de non-conformité."
+      "ai_summary": "La cellule de régularisation pour les repentis fiscaux concerne directement la conformité financière en permettant aux contribuables de se régulariser et de lutter contre la fraude."
     },
     {
       "hash": "d1824e8c89c16b14",
@@ -6027,14 +6081,14 @@
       "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261207-505687",
       "author": "5ème et 6ème chambres réunies",
       "published": "2026-12-07T12:00:00",
-      "summary": "Vu la procédure suivante :    M. B... E... a demandé au tribunal administratif  d’annuler pour excès de pouvoir la décision du 15 décembre 2020 par laquelle le directeur du centre hospitalier Pierre Oudot lui a infligé une sanction d’exclusion temporaire de ses fonctions pour une durée de six semaines dont deux assorties du sursis. Par un jugement n° 2100630 du 20 juin 2023, le tribunal administratif  a annulé cette décision.     Par un arrêt n° 23LY02694 du 30 avril 2025, la cour administrative",
+      "summary": "36-07-01-01 FONCTIONNAIRES ET AGENTS PUBLICS. - STATUTS, DROITS, OBLIGATIONS ET GARANTIES. - STATUT GÉNÉRAL DES FONCTIONNAIRES DE L`ÉTAT ET... Vu la procédure suivante :    M. B... E... a demandé au tribunal administratif  d’annuler pour excès de pouvoir la décision du 15 décembre 2020 par laquelle le directeur du centre hospitalier Pierre Oudot lui a infligé une sanction d’exclusion temporaire de ses fonctions pour une durée de six semaines dont deux assorties du sursis. Par un jugement n° 2100",
       "score": 32,
       "score_breakdown": "+20 mots critiques: sanction | +20 Géo FR: france | ×0.8 (14d)",
       "doc_type": null,
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0a32ef19777041e6",
@@ -6070,7 +6124,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6196,7 +6250,43 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la réaction de la Papouasie-Nouvelle-Guinée au classement gris du FATF, impliquant des réformes de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la réaction de la Papouasie-Nouvelle-Guinée au classement gris du FATF."
+    },
+    {
+      "hash": "63e4aa5b2ada5975",
+      "source_name": "Commission EU Finance (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "📈 Another important step towards deeper, more efficient and integrated EU capital markets: #ESMA just authorised the first 🇪🇺 bond consolidated tape.",
+      "url": "https://x.com/EU_Finance/status/2133527073729683757",
+      "author": "@EU_Finance",
+      "published": "2026-12-17T11:37:00",
+      "summary": "📈 Another important step towards deeper, more efficient and integrated EU capital markets:  #ESMA just authorised the first 🇪🇺 bond consolidated tape.ESMA - EU Securities Markets Regulator 🇪🇺 (@ESMAComms)🧊  #ESMA has authorised fairCT to operate as the consolidated tape provider for  #bonds.💡 The consolidated tape will bring together bond  #trading info from different sources into a single, continuous data stream, making market data easier to access.📰  link.europa.eu/rDt8qP—  https://x.com/ESMAC",
+      "score": 30,
+      "score_breakdown": "+10 mots forts: esma | +10 Géo EU: esma | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "27c30737ba5d02b4",
+      "source_name": "FATF/GAFI (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🔎The FATF-@gafilat mutual evaluation of Mexico assessed the effectiveness of the country’s AML/CFT/CPF measures, and compliance with the FATF Recommendations. Learn more in the full report and in the video below👇",
+      "url": "https://x.com/FATFNews/status/2133503288893157483",
+      "author": "@FATFNews",
+      "published": "2026-12-17T10:03:00",
+      "summary": "🔎The FATF- @gafilat mutual evaluation of Mexico assessed the effectiveness of the country’s AML/CFT/CPF measures, and compliance with the FATF Recommendations.Learn more in the full report and in the video below👇 bit.ly/4ApwLe9 Video  — FATF (@FATFNews) Dec 17, 2026",
+      "score": 30,
+      "score_breakdown": "+20 mots forts: aml, cft, compliance | ×1.5 (<24h)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "3e3af0de8326703a",
@@ -6358,7 +6448,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "b73af0615e85639b",
@@ -6538,7 +6628,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance."
     },
     {
       "hash": "a3bc050652671bac",
@@ -6556,7 +6646,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "c8ee752ab7a7c449",
@@ -6664,7 +6754,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -6934,7 +7024,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "a4ee597f40be8dbe",
@@ -6952,7 +7042,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "75dc00fe08832afe",
@@ -7042,7 +7132,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "22582c6d19a6f4ce",
@@ -7078,7 +7168,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "bfd179297cb4eed7",
@@ -7114,25 +7204,25 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
-      "hash": "71b12bf2ffbc1cc8",
-      "source_name": "EDPB - European Data Protection Board",
+      "hash": "094de87a2099da21",
+      "source_name": "BIS - Speeches",
       "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Irish Data Protection Commission fines MTCH EUR 11 million following Inquiry into Tinder users’ personal data requests",
-      "url": "https://www.edpb.europa.eu/news/irish-data-protection-commission-fines-mtch-eur-11-million-following-inquiry-into-tinder-users_en",
-      "author": "EDPB",
-      "published": "2026-11-17T12:00:00",
-      "summary": "Background informationDate of final decision: 13/11/2026National caseController: MTCH Technology Services Limited (“MTCH”)Legal References: Article 15 (Right to access by the data subject)Decision: Administrative fine, Compliance orderKey words: GDPR enforcement, Technology, Accountability, Data subjects rights, FinesSummary of the DecisionOrigin of the caseThe Data Protection Commission (DPC) has today announced its final decision following an Inquiry into MTCH Technology Services Limited (“MTC",
+      "category": "autorite_intl",
+      "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
+      "url": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
+      "author": "Michelle W Bowman",
+      "published": "2026-12-17T00:00:00",
+      "summary": "Introductory remarks (via pre-recorded video) by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Financial Stability Board virtual outreach event on the Consultation Report for Regulatory and Supervisory Modernisation, 15 December 2026.",
       "score": 15,
-      "score_breakdown": "+10 mots forts: compliance | +15 Source EU | ×0.6 (>14d)",
-      "doc_type": null,
+      "score_breakdown": "+5 mots moyens: supervisory | +5 Source Intl | ×1.5 (<24h)",
+      "doc_type": "CONSULTATION",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il décrit une amende administrative de 11 millions d'euros imposée pour non-respect du RGPD."
+      "ai_summary": null
     },
     {
       "hash": "7c3ae9caed8dd87d",
@@ -7258,7 +7348,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7348,7 +7438,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "83543ef91eee9b8b",
@@ -7852,7 +7942,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il examine les cadres de gouvernance nécessaires à la mise en œuvre des mesures macroprudentielles de régulation du capital bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car il examine les cadres de gouvernance nécessaires à la mise en œuvre des mesures macroprudentielles de régulation bancaire."
     },
     {
       "hash": "c69d61fe5dffe1c4",
@@ -8050,7 +8140,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger et d'abus de confiance, violations majeures des règles de conformité anticorruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption et d'abus de confiance dans des transactions commerciales internationales."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -8068,7 +8158,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption, de facturation opaque et de financement illégal de campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et des paiements dissimulés par des filiales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8215,7 +8305,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-17T06:17:50.652529+00:00",
+  "last_update": "2026-12-17T12:07:19.681893+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
