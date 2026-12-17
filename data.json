@@ -580,7 +580,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce rapport de stress-test évalue la résilience du système financier français face aux chocs, essentiel pour la conformité prudentielle et la stabilité financière."
+      "ai_summary": "Cet article concerne la conformité financière car les autorités de régulation testent la résilience du système bancaire face aux crises pour assurer sa stabilité."
     },
     {
       "hash": "d4a4b1b345de21b4",
@@ -976,7 +976,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté fixe la rémunération de La Banque Postale pour ses obligations légales de distribution du livret A, relevant de la conformité réglementaire financière."
+      "ai_summary": "Cet arrêté fixe la rémunération de La Banque Postale pour ses obligations de distribution du livret A, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "be4d0124592d9554",
@@ -1069,24 +1069,6 @@
       "ai_summary": "L'AMF restreint la commercialisation de CFD aux non-professionnels pour protéger les investisseurs, mesure de conformité réglementaire majeure."
     },
     {
-      "hash": "5666aa5260100373",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Décret n° 2026-1052 du 12 novembre 2026 modifiant le décret n° 2015-1854 du 30 décembre 2015 relatif aux modalités de communication par la Banque de France de données relatives à la situation financière des entreprises aux organismes d'assurance et aux sociétés de gestion et aux obligations de déclaration de ces entités",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055094869",
-      "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
-      "published": "2026-11-17T00:00:00",
-      "summary": "A la fin de l'article 1-2 du décret du 30 décembre 2015 susvisé, est ajouté un alinéa ainsi rédigé :« 3° Les demandes formées par l'autorité administrative visée à la section 10 du chapitre IX du titre II du livre II de la partie législative du code de l'environnement en application du deuxième alinéa de l'article L. 144-1 du code monétaire et financier portent sur les informations et données strictement nécessaires à l'évaluation de la capacité financière des entreprises dans le cadre du mécani",
-      "score": 90,
-      "score_breakdown": "+10 mots forts: code monétaire | +5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france, code monétaire | ×1.5 (<24h)",
-      "doc_type": "DÉCRET",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière en régulant l'échange de données financières d'entreprises entre la Banque de France et les assureurs."
-    },
-    {
       "hash": "aeb56e5863569888",
       "source_name": "Tracfin (LinkedIn)",
       "source_type": "rss",
@@ -1121,6 +1103,42 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la supervision AML/CFT des institutions financières en Europe, incluant le rôle de l'AMLA dans la conformité anti-blanchiment."
+    },
+    {
+      "hash": "72e390b7beecd385",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 7 décembre 2026 portant désignation au titre du 6 de l'article L. 440-2 du code monétaire et financier des organismes chargés de la gestion de la dette des Etats parties à l'accord sur l'Espace économique européen",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273047",
+      "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "published": "2026-12-17T00:00:00",
+      "summary": "Sont désignés au titre du 6 de l'article L. 440-2 du code monétaire et financier, lorsque le droit d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen les charge de la gestion de la dette de cet Etat :1° Les organismes publics de cet Etat ;2° Les entreprises contrôlées par cet Etat qui opèrent sous sa garantie.\nLes dispositions du présent arrêté sont applicables en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futun",
+      "score": 82,
+      "score_breakdown": "+10 mots forts: code monétaire | +25 Source FR | +20 Géo FR: français, française, code monétaire | ×1.5 (<24h)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "d873372563a9e286",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 15 décembre 2026 portant application des articles L. 562-2 et suivants du code monétaire et financier",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273075",
+      "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "published": "2026-12-17T00:00:00",
+      "summary": "Par arrêté du ministre de l'intérieur et du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique en date du 15 décembre 2026, vu le code monétaire et financier, notamment ses articles L. 562-2 et suivants, les fonds et ressources économiques qui appartiennent à, sont possédés, détenus ou contrôlés par l'association « Institut Européen des Sciences Humaines (IESH) », déclarée à la sous-préfecture de Château-Chinon (58) le 18 juin 1990 sous le numéro W5",
+      "score": 82,
+      "score_breakdown": "+10 mots forts: code monétaire | +25 Source FR | +20 Géo FR: code monétaire | ×1.5 (<24h)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "6897fd0cfc1da09f",
@@ -1516,7 +1534,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des risques de blanchiment de capitaux et de financement illicite via les paiements in-app sur les réseaux sociaux."
+      "ai_summary": "Cet article concerne les risques de blanchiment de capitaux via les paiements in-app sur réseaux sociaux, sujet clé de conformité financière et lutte anti-blanchiment."
     },
     {
       "hash": "e9d21a1897334073",
@@ -1750,7 +1768,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'Espagne n'a pas correctement transposé la directive DAC7 sur la coopération administrative fiscale concernant les plateformes numériques."
     },
     {
       "hash": "3da375ee31eac51f",
@@ -1768,7 +1786,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "La Commission européenne poursuit cinq États pour non-transposition des règles UE sur les systèmes de transport intelligents."
     },
     {
       "hash": "4e5e25e3f169cfed",
@@ -1786,7 +1804,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles européennes de paiement visant à protéger contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles de paiement de l'UE visant à protéger les consommateurs contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2077,6 +2095,42 @@
       "ai_summary": "Entain conclut un accord avec l'agence australienne AML concernant des clients liés au crime organisé."
     },
     {
+      "hash": "fdae446754f130f4",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Décret n° 2026-1191 du 16 décembre 2026 portant publication de l'accord entre le Gouvernement de la République française et l'Agence spatiale européenne relatif au Centre spatial guyanais et aux prestations associées (période 2023-2035), signé à Paris le 22 mars 2023 (1)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273121",
+      "author": "Ministère de l'Europe et des affaires étrangères",
+      "published": "2026-12-17T00:00:00",
+      "summary": "L'accord entre le Gouvernement de la République française et l'Agence spatiale européenne relatif au Centre spatial guyanais et aux prestations associées (période 2023-2035), signé à Paris le 22 mars 2023, sera publié au Journal officiel de la République française.\nLe Premier ministre et le ministre de l'Europe et des affaires étrangères sont chargés, chacun en ce qui le concerne, de l'exécution du présent décret, qui sera publié au Journal officiel de la République française.\nAnnexe I.2TERRAINS",
+      "score": 67,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.5 (<24h)",
+      "doc_type": "DÉCRET",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "4cd60d8d5e1999ca",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 10 décembre 2026 portant approbation de la modification de la convention constitutive du groupement d'intérêt public « Institut national du cancer »",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273168",
+      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "published": "2026-12-17T00:00:00",
+      "summary": "La modification de la convention constitutive du groupement d'intérêt public « Institut national du cancer » adoptée par l'assemblée générale du 15 octobre 2026 est approuvée.Le texte de cette convention, qui figure en annexe, peut être consulté par toute personne intéressée au siège du groupement, 30, cours de l'Ile-Seguin, 92100 Boulogne-Billancourt (Hauts-de-Seine) ou sur le site  www.cancer.fr.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXECONVENTION CON",
+      "score": 67,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.5 (<24h)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "e31fe9748c2e91e6",
       "source_name": "JORF - Sanctions",
       "source_type": "rss",
@@ -2092,7 +2146,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la conformité financière car il établit une procédure disciplinaire pour les agents des douanes, garants du respect des réglementations douanières et fiscales."
+      "ai_summary": "Cet arrêté concerne la conformité financière car il établit une commission disciplinaire pour les agents des douanes réservistes, garantissant le respect des obligations légales en matière de gestion administrative."
     },
     {
       "hash": "6699ed268b544c1d",
@@ -2200,7 +2254,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il porte sur les outils analytiques blockchain utilisés pour la lutte anti-blanchiment."
     },
     {
       "hash": "1acf1bf80c903396",
@@ -2236,7 +2290,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il clarifie les règles de notation de crédit et de classification des risques pour les institutions bancaires."
+      "ai_summary": "Cet article concerne la conformité financière car il clarifie les règles de classification des expositions bancaires selon les normes prudentielles de l'EBA."
     },
     {
       "hash": "c1140ee54c3e0cbd",
@@ -2254,7 +2308,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite du nouveau cadre de sanctions de l'UE contre la criminalité organisée, impactant les obligations de conformité bancaire et de lutte anti-blanchiment."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions de l'UE contre la criminalité organisée."
     },
     {
       "hash": "ce423da674ecd01a",
@@ -2527,24 +2581,6 @@
       "ai_summary": "La CNIL sanctionne le non-respect des obligations légales en matière de protection des données, relevant de la conformité réglementaire."
     },
     {
-      "hash": "e9793c8d8b030ad5",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Technip Energies France sanctionnée pour homicide involontaire après le suicide d’un salarié, une condamnation rarissime",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/15/technip-energies-france-condamnee-pour-homicide-involontaire-apres-le-suicide-d-un-salarie_6821877_3234.html",
-      "author": "",
-      "published": "2026-12-15T16:20:45",
-      "summary": "L’entreprise s’est vu infliger une amende de 150 000 euros, mardi, par le tribunal judiciaire de Nanterre, était poursuivie après le suicide de trois de ses employés entre 2015 et 2017. Si le tribunal a reconnu la négligence de l’employeur conduisant au décès de l’ingénieur Marcos Galindez, il l’a relaxé concernant les deux autres décès.",
-      "score": 64,
-      "score_breakdown": "+20 mots critiques: sanction | +3 Presse | +20 Géo FR: france | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "fc104a22d7ad54f2",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -2560,7 +2596,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre de conformité aux régimes de sanctions."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2650,7 +2686,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "La directive Insolvabilité III impose des règles de conformité financière et de gouvernance aux entreprises concernant leur gestion des situations d'insolvabilité."
     },
     {
       "hash": "ddee7aa3901a36e2",
@@ -2668,7 +2704,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'article concerne l'amélioration de la coopération entre autorités bancaires de l'UE pour renforcer l'efficacité de la supervision prudentielle et résolutoire."
     },
     {
       "hash": "977529cc16c54290",
@@ -2686,7 +2722,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car la nouvelle régulation harmonise les règles d'aide d'État en Europe pour simplifier la conformité réglementaire."
     },
     {
       "hash": "5c3c93f1aa0046e2",
@@ -2704,7 +2740,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les amendements aux normes techniques de régulation sur le calcul des exigences de fonds propres et tampons réglementaires pour les établissements bancaires."
+      "ai_summary": "Cet article concerne les normes techniques réglementaires sur les exigences de fonds propres et les tampons de capital des banques, éléments clés de la conformité prudentielle."
     },
     {
       "hash": "6ed069634fd758ae",
@@ -2956,7 +2992,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des banques étrangères et de la gestion des risques de change par l'EBA."
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA surveille les risques de change et la concentration de marché des banques étrangères, éléments clés de la régulation prudentielle."
     },
     {
       "hash": "98bbb49f871508b1",
@@ -3118,7 +3154,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "56432be56bbea4a1",
@@ -3172,7 +3208,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "d34bf9faf99b9a7f",
@@ -3283,6 +3319,42 @@
       "ai_summary": "La Deutsche Bank a violé ses obligations de conformité en finançant des activités illicites et en ne détectant pas le blanchiment d'argent."
     },
     {
+      "hash": "fb57bbea77e13a08",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "LOI n° 2026-1183 du 16 décembre 2026 autorisant l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs et l'approbation de l'addendum à l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers (1)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272698",
+      "author": "",
+      "published": "2026-12-17T00:00:00",
+      "summary": "Est autorisée l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, signé à Assomption le 26 novembre 2024, et dont le texte est annexé à la présente loi (2).\nEst autorisée l'approbation de l'addendum à l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers, signé à Assomption le 26 novembre 20",
+      "score": 52,
+      "score_breakdown": "+10 mots forts: crypto | +25 Source FR | ×1.5 (<24h)",
+      "doc_type": "LOI",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "e0691b2aa6fcf7aa",
+      "source_name": "JORF - Crypto/PSAN",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 18 août 2026 modifiant l'arrêté du 18 octobre 2022 portant création d'un traitement de données à caractère personnel dénommé « Répertoire national des identifiants élèves, étudiants et apprentis » (RNIE)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273108",
+      "author": "Ministère de l'éducation nationale",
+      "published": "2026-12-17T00:00:00",
+      "summary": "A la fin de l'article 1er de l'arrêté du 18 octobre 2022 susvisé, est ajouté un alinéa ainsi rédigé :« L'INE peut également être utilisé afin de permettre la réalisation d'études à des fins de recherche scientifique, à condition qu'il ait préalablement fait l'objet d'une opération cryptographique. »\nA la fin de l'article 5 du même arrêté, est ajouté un alinéa ainsi rédigé :« Les organismes de recherche et les chercheurs peuvent également être destinataires de l'INE dans le cadre de la finalité e",
+      "score": 52,
+      "score_breakdown": "+10 mots forts: crypto | +25 Source FR | ×1.5 (<24h)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "4fa0c2c96b7fd96f",
       "source_name": "AMF - Réglementation",
       "source_type": "rss",
@@ -3317,24 +3389,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet arrêté régit la constitution des garanties financières requises pour les exploitations minières, assurant la conformité financière des demandeurs."
-    },
-    {
-      "hash": "688edc97080af0e8",
-      "source_name": "EBA - European Banking Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "EBA E-mail alert 15 December, 2026",
-      "url": "https://www.eba.europa.eu/node/20368",
-      "author": "Anonymous",
-      "published": "2026-12-15T16:00:03",
-      "summary": "EBA E-mail alert 15 December, 2026\n\n  \n    Date\n          15/12/2026\n\n      \n\nAnonymous (not verified)\n\nTue, 12/15/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          The EBA consults on amendments to RTS expanding the scope of the methodology for estimating P2R and CBR in MREL setting \n      \n\n  \n    Consultations\n          Consultation on Regulatory Technical Standards on methodology to estimate P2 and CBR for setting MREL requirements\n      ",
-      "score": 52,
-      "score_breakdown": "+10 mots forts: eba | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "35e8495f3939d53c",
@@ -3478,7 +3532,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il présente la liste DORA des fournisseurs tiers critiques en TIC supervisés par les autorités financières européennes."
     },
     {
       "hash": "bdb45df96ee8e7d7",
@@ -3514,7 +3568,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les autorités financières européennes centralisent 354 initiatives d'éducation financière pour renforcer la littératie financière des citoyens et consommateurs."
+      "ai_summary": "Les autorités de surveillance financière européennes publient un répertoire d'initiatives d'éducation financière pour renforcer la littératie des consommateurs et leur conformité réglementaire."
     },
     {
       "hash": "5c09bc6801e8a516",
@@ -3856,7 +3910,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cette affaire concerne la conformité financière car elle révèle un contrôle américain sur des prêts bancaires potentiellement liés à des entités sanctionnées."
+      "ai_summary": "Cet article concerne la conformité financière car il révèle un contrôle des prêts bancaires impliquant des sanctions."
     },
     {
       "hash": "59df6cb77a6ab4ee",
@@ -3874,7 +3928,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité fiscale : il traite de la modification d'une taxe de sortie italienne sur le patrimoine des contribuables quittant le pays."
+      "ai_summary": "La modification de la \"taxe de sortie\" italienne concerne la conformité fiscale, notamment les obligations de déclaration patrimoniale et les risques de non-conformité pour les contribuables expatriés."
     },
     {
       "hash": "c8dc49d37af6d120",
@@ -4039,24 +4093,6 @@
       "ai_summary": "Ce décret concerne la conformité financière car il porte sur la gestion budgétaire et l'allocation des crédits publics pour 2026."
     },
     {
-      "hash": "9e04f55e5d330b57",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Conférence des présidents",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224227",
-      "author": "",
-      "published": "2026-12-10T00:00:00",
-      "summary": "Assemblée nationaleSession ordinaire 2026-2027Ordre du jour de l'Assemblée nationale(Conférence des présidents du mercredi 9 décembre 2026)DATESMATINAPRÈS-MIDISOIRSemaine \n      \n    du GouvernementDÉCEMBREMERCREDI 9A 14 heures :- Questions au Gouvernement.A 15 heures :- CMP Pt protection des enfants (3558). (1)- CMP Pn mettre fin au devoir conjugal (3538). (1)- Pt Sénat accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajusteme",
-      "score": 45,
-      "score_breakdown": "+10 mots forts: esma | +25 Source FR | +10 Géo EU: esma | ×1.0 (7d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "ffe3d3b2232bde3b",
       "source_name": "Cass. - Blanchiment",
       "source_type": "rss",
@@ -4108,7 +4144,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Les prestataires ICT critiques désignés sous DORA doivent respecter la conformité réglementaire de l'UE en matière de résilience opérationnelle et de gestion des risques numériques."
     },
     {
       "hash": "2292008daaf79f9f",
@@ -4126,7 +4162,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car Tracfin a détecté et signalé des suspects à la justice dans une opération anti-blanchiment."
     },
     {
       "hash": "381b814104e2b6c7",
@@ -4144,7 +4180,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité aux sanctions de l'UE, un aspect clé de la conformité financière réglementaire."
     },
     {
       "hash": "c310386815e36d10",
@@ -4163,24 +4199,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "L'article traite de la conformité financière en exigeant que les prestataires crypto respectent l'autorisation MiCA pour protéger les investisseurs."
-    },
-    {
-      "hash": "9df01f86e112ac36",
-      "source_name": "AMF France (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "Femmes & #investissement : retrouvez les résultats de nos études sur les freins et les leviers de l’investissement des femmes Quels sont nos constats ? Nos réponses ➡️  #Epargne",
-      "url": "https://x.com/AMF_actu/status/2132760264798052757",
-      "author": "@AMF_actu",
-      "published": "2026-12-15T08:50:00",
-      "summary": "Femmes &  #investissement : retrouvez les résultats de nos études sur les freins et les leviers de l’investissement des femmesQuels sont nos constats ? Nos réponses ➡️  cutt.ly/lyKpIhTq #Epargne— AMF (@AMF_actu) Dec 15, 2026",
-      "score": 45,
-      "score_breakdown": "+10 mots forts: amf | +20 Géo FR: amf | ×1.5 (<24h)",
-      "doc_type": "RAPPORT",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f58f57df714ae850",
@@ -4543,6 +4561,24 @@
       "ai_summary": "Hors périmètre compliance"
     },
     {
+      "hash": "688edc97080af0e8",
+      "source_name": "EBA - European Banking Authority",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "EBA E-mail alert 15 December, 2026",
+      "url": "https://www.eba.europa.eu/node/20368",
+      "author": "Anonymous",
+      "published": "2026-12-15T16:00:03",
+      "summary": "EBA E-mail alert 15 December, 2026\n\n  \n    Date\n          15/12/2026\n\n      \n\nAnonymous (not verified)\n\nTue, 12/15/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          The EBA consults on amendments to RTS expanding the scope of the methodology for estimating P2R and CBR in MREL setting \n      \n\n  \n    Consultations\n          Consultation on Regulatory Technical Standards on methodology to estimate P2 and CBR for setting MREL requirements\n      ",
+      "score": 42,
+      "score_breakdown": "+10 mots forts: eba | +15 Source EU | +10 Géo EU: eba | ×1.2 (<3d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
       "hash": "544de3b44c5fee9a",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -4594,7 +4630,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une fraude fiscale majeure et de la rectification administrative d'un manquement fiscal grave."
     },
     {
       "hash": "f77460219426fb8d",
@@ -4972,7 +5008,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "d7eaf0c32d1da12b",
@@ -4990,7 +5026,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une enquête sur le défaut de prévention de la fraude par une entreprise."
     },
     {
       "hash": "3a825a052903acfc",
@@ -5134,7 +5170,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": "Cet article concerne la conformité financière car la BCE publie des statistiques de supervision bancaire requises pour assurer la conformité réglementaire des institutions."
     },
     {
       "hash": "a75f0b2325ac347c",
@@ -5152,7 +5188,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il analyse les mécanismes de responsabilité et de surveillance bancaire au sein de l'Union bancaire européenne."
+      "ai_summary": "Cet article concerne la conformité financière car il analyse les mécanismes de responsabilité et de surveillance bancaire de l'Union bancaire européenne."
     },
     {
       "hash": "9dd7f30e392036a7",
@@ -5170,7 +5206,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'article concerne la coopération entre autorités de supervision bancaire européennes sur la conformité prudentielle et la résolution des défaillances."
     },
     {
       "hash": "68f1f016e044b972",
@@ -5188,7 +5224,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'article concerne la conformité financière car il traite de la coordination des autorités prudentielles pour améliorer la supervision bancaire et la conformité réglementaire."
     },
     {
       "hash": "f7daf7665ca76114",
@@ -5206,7 +5242,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'ESMA renforce la supervision financière en Europe en priorisant les risques pour les investisseurs et la stabilité financière."
     },
     {
       "hash": "bb47960f46e582df",
@@ -5296,7 +5332,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la simplification des obligations de notification réglementaires pour les autorités de surveillance bancaire."
+      "ai_summary": "L'article concerne la conformité financière car il traite de l'allègement des obligations de notification réglementaire sans compromettre la surveillance prudentielle des autorités compétentes."
     },
     {
       "hash": "aabd4d196a3705b5",
@@ -5533,6 +5569,24 @@
       "ai_summary": "Cet article concerne les directives de conformité sur les suppléments de prospectus réglementaires applicables à partir de janvier 2027."
     },
     {
+      "hash": "9e04f55e5d330b57",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Conférence des présidents",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224227",
+      "author": "",
+      "published": "2026-12-10T00:00:00",
+      "summary": "Assemblée nationaleSession ordinaire 2026-2027Ordre du jour de l'Assemblée nationale(Conférence des présidents du mercredi 9 décembre 2026)DATESMATINAPRÈS-MIDISOIRSemaine \n      \n    du GouvernementDÉCEMBREMERCREDI 9A 14 heures :- Questions au Gouvernement.A 15 heures :- CMP Pt protection des enfants (3558). (1)- CMP Pn mettre fin au devoir conjugal (3538). (1)- Pt Sénat accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajusteme",
+      "score": 36,
+      "score_breakdown": "+10 mots forts: esma | +25 Source FR | +10 Géo EU: esma | ×0.8 (14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "f246973e51538aa1",
       "source_name": "JORF - Lois",
       "source_type": "rss",
@@ -5548,7 +5602,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "8cf851f3c5674d93",
@@ -5569,6 +5623,24 @@
       "ai_summary": "Cet article concerne la conformité financière car l'EBA recommande des simplifications réglementaires et de supervision bancaire en Europe."
     },
     {
+      "hash": "9df01f86e112ac36",
+      "source_name": "AMF France (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "Femmes & #investissement : retrouvez les résultats de nos études sur les freins et les leviers de l’investissement des femmes Quels sont nos constats ? Nos réponses ➡️  #Epargne",
+      "url": "https://x.com/AMF_actu/status/2132760264798052757",
+      "author": "@AMF_actu",
+      "published": "2026-12-15T08:50:00",
+      "summary": "Femmes &  #investissement : retrouvez les résultats de nos études sur les freins et les leviers de l’investissement des femmesQuels sont nos constats ? Nos réponses ➡️  cutt.ly/lyKpIhTq #Epargne— AMF (@AMF_actu) Dec 15, 2026",
+      "score": 36,
+      "score_breakdown": "+10 mots forts: amf | +20 Géo FR: amf | ×1.2 (<3d)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "1f8f4a4b2eef4230",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -5585,6 +5657,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la compétitivité bancaire européenne et de l'efficacité opérationnelle, hors du périmètre direct de la conformité financière."
+    },
+    {
+      "hash": "e044e28669113af5",
+      "source_name": "Cass. - Blanchiment",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Cour administrative d'appel de MARSEILLE, 2ème chambre - formation à 3, 11 décembre 2026, 25MA00785",
+      "url": "http://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDEMARSEILLE-20261211-25MA00785",
+      "author": "2ème chambre - formation à 3",
+      "published": "2026-12-11T12:00:00",
+      "summary": "Procédure devant la cour :    Par une requête, enregistrée le 25 mars 2025, M. U..., représenté par Me Belhireche, demande à la cour :    1° de réformer le jugement du tribunal administratif de Nice du 28 janvier 2025 en tant qu’il a fixé à 40 % le taux de perte de chance, écarté l’indemnisation de ses pertes de gains professionnels futurs et de son préjudice d’agrément et limité à la somme de 25 372,85 euros l’indemnisation de ses préjudices ;    2° de fixer à 60 % le taux de perte de chance ; ",
+      "score": 35,
+      "score_breakdown": "+10 mots forts: agrément | +5 mots moyens: ppe | +20 Géo FR: france | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "3f6d28601f02c3da",
@@ -5641,6 +5731,24 @@
       "ai_summary": "Meta a été sanctionnée de 805 millions d'euros pour accès illégal aux données personnelles des utilisateurs, relevant de la conformité réglementaire."
     },
     {
+      "hash": "a085370c5cf2cbe9",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Contre Vincent Bolloré, jugé pour corruption au Togo, la lourde charge du Parquet national financier",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
+      "author": "",
+      "published": "2026-12-17T01:04:44",
+      "summary": "Quatre ans de prison avec sursis et cinq ans d’interdiction de gérer une entreprise ont été requis, mercredi 16 décembre, à l’encontre de l’homme d’affaires, qui comparaît à Paris pour « corruption d’agent public étranger » et « complicité d’abus de confiance ».",
+      "score": 34,
+      "score_breakdown": "+3 Presse | +20 Géo FR: parquet national financier | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "d06429bab923af38",
       "source_name": "Le Monde Économie",
       "source_type": "press",
@@ -5656,7 +5764,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite de corruption, violation majeure des règles de conformité et de gouvernance d'entreprise."
     },
     {
       "hash": "bcd6fcf15046b335",
@@ -5674,7 +5782,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la régularisation fiscale et de la réduction des pénalités pour les fraudeurs repentants."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'un dispositif de régularisation fiscale permettant aux fraudeurs de se mettre en conformité avec réduction de pénalités."
     },
     {
       "hash": "e1f5bdaf8239b6d7",
@@ -5692,7 +5800,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure de régularisation fiscale permettant aux contribuables non-conformes de se mettre en règle."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure gouvernementale de régularisation fiscale destinée aux contribuables en situation de non-conformité."
     },
     {
       "hash": "d1824e8c89c16b14",
@@ -5926,7 +6034,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0a32ef19777041e6",
@@ -5962,7 +6070,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6088,7 +6196,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il aborde les réformes de change de la Papouasie-Nouvelle-Guinée en réponse au classement gris du FATF."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de la réaction de la Papouasie-Nouvelle-Guinée au classement gris du FATF, impliquant des réformes de conformité."
     },
     {
       "hash": "3e3af0de8326703a",
@@ -6250,7 +6358,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "b73af0615e85639b",
@@ -6430,7 +6538,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "a3bc050652671bac",
@@ -6448,7 +6556,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "c8ee752ab7a7c449",
@@ -6556,7 +6664,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "aefbc9fff1892d18",
@@ -6826,7 +6934,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "a4ee597f40be8dbe",
@@ -6844,7 +6952,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "75dc00fe08832afe",
@@ -6881,24 +6989,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une violation de la loi FCPA sur la corruption transnationale."
-    },
-    {
-      "hash": "69d74908f25059a0",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Second Circuit grills DOJ on need to force Adani dismissal",
-      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/second-circuit-grills-doj-need-force-adani-dismissal",
-      "author": "Duncan Randall",
-      "published": "2026-12-15T22:56:47",
-      "summary": "While questioning the deparment's appeal to break a months-long impasse in the bribery case, a three-judge panel urged a lower court not to let proceedings go on “forever”.",
-      "score": 16,
-      "score_breakdown": "+5 mots moyens: ppe | +3 Presse | +3 Géo Intl: doj | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ea914c15c10ffe37",
@@ -6952,7 +7042,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "22582c6d19a6f4ce",
@@ -6988,7 +7078,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "bfd179297cb4eed7",
@@ -7024,7 +7114,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "71b12bf2ffbc1cc8",
@@ -7168,7 +7258,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7241,6 +7331,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Les exigences de capital et les normes prudentielles Pillar 2 concernent directement la conformité réglementaire bancaire."
+    },
+    {
+      "hash": "69d74908f25059a0",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Second Circuit grills DOJ on need to force Adani dismissal",
+      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/second-circuit-grills-doj-need-force-adani-dismissal",
+      "author": "Duncan Randall",
+      "published": "2026-12-15T22:56:47",
+      "summary": "While questioning the deparment's appeal to break a months-long impasse in the bribery case, a three-judge panel urged a lower court not to let proceedings go on “forever”.",
+      "score": 13,
+      "score_breakdown": "+5 mots moyens: ppe | +3 Presse | +3 Géo Intl: doj | ×1.2 (<3d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "83543ef91eee9b8b",
@@ -7330,7 +7438,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Booking a été condamnée pour non-déclaration et non-reversement de la taxe de séjour, violation des obligations fiscales."
     },
     {
       "hash": "aef6edff5112c58a",
@@ -7618,7 +7726,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne les sanctions financières contre le trafic de drogue et la Corée du Nord, relevant de la conformité réglementaire internationale."
     },
     {
       "hash": "6f90b733ea672f1b",
@@ -7744,7 +7852,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des cadres de gouvernance nécessaires pour mettre en œuvre les mesures macroprudentielles de régulation bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car il examine les cadres de gouvernance nécessaires à la mise en œuvre des mesures macroprudentielles de régulation du capital bancaire."
     },
     {
       "hash": "c69d61fe5dffe1c4",
@@ -7909,24 +8017,6 @@
       "ai_summary": "Cet article concerne le risque démographique et ses impacts économiques sur le secteur bancaire, relevant de la conformité réglementaire prudentielle."
     },
     {
-      "hash": "6b712aa3b5ae8d80",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "DOJ charges Honduran diplomat in first-ever foreign extortion case",
-      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/doj-charges-honduran-diplomat-in-first-ever-foreign-extortion-case",
-      "author": "Malavika Devaya",
-      "published": "2026-11-16T22:46:45",
-      "summary": "The indictment of an Atlanta-based consul general marks the first prosecution under the Foreign Extortion Prevention Act, a 2023 law that criminalised the “demand side” of corruption.",
-      "score": 6,
-      "score_breakdown": "+3 Presse | +3 Géo Intl: doj | ×1.0 (7d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte contre la corruption internationale et l'application de lois anti-corruption."
-    },
-    {
       "hash": "81a1a947567b76da",
       "source_name": "OFAC - Recent Actions",
       "source_type": "rss",
@@ -7945,24 +8035,6 @@
       "ai_summary": "Cet article concerne les sanctions financières contre l'Iran et les obligations de conformité des institutions pour respecter les gels d'actifs."
     },
     {
-      "hash": "4be1005e8e9ad7bd",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "IA : Donald Trump veut réguler seul ou avec « les véritables leaders » comme la Chine",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
-      "author": "",
-      "published": "2026-12-16T07:55:42",
-      "summary": "L’administration Trump ne veut pas d’une négociation avec les Européens, Britanniques compris, accusés d’adopter sans cesse des régulations faisant entrave à l’innovation et au commerce des géants américains de la tech.",
-      "score": 4,
-      "score_breakdown": "+3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "3ae55e5414aace25",
       "source_name": "Le Monde Économie",
       "source_type": "press",
@@ -7978,7 +8050,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des normes anti-corruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger et d'abus de confiance, violations majeures des règles de conformité anticorruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7996,7 +8068,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et des paiements suspects pour des campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption, de facturation opaque et de financement illégal de campagnes électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8143,7 +8215,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-16T21:16:58.034707+00:00",
+  "last_update": "2026-12-17T03:56:16.043453+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
