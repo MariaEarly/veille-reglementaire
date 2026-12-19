@@ -565,6 +565,24 @@
   ],
   "items": [
     {
+      "hash": "86e2a1fb3fae2394",
+      "source_name": "JORF - Sanctions",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Délibération n° HAB-2026-003 du 17 décembre 2026 habilitant des agents de la Commission nationale de l'informatique et des libertés à procéder à des missions de vérification",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296743",
+      "author": "Commission nationale de l'informatique et des libertés",
+      "published": "2026-12-19T00:00:00",
+      "summary": "Après avoir entendu les observations de M. Damien Milic, commissaire du Gouvernement ,Décide :\nLes agents de la Commission nationale de l'informatique et des libertés (CNIL) ci-après désignés sont habilités, à raison de leurs fonctions, à effectuer les visites et vérifications mentionnées à l'article 19 de la loi du 6 janvier 1978 :M. Belaïd Aït Hamouda, auditeur des systèmes d'information au service des contrôles - RH, santé et affaires publiques, à la direction des contrôles et des sanctions  ",
+      "score": 100,
+      "score_breakdown": "+20 mots critiques: sanction | +5 mots moyens: audit | +25 Source FR | +20 Géo FR: cnil | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "c09f77e79f4d9a71",
       "source_name": "AMF - Actualités",
       "source_type": "rss",
@@ -814,7 +832,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e8ac3dfd6ca7c53a",
@@ -1012,7 +1030,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il régit la composition de la commission d'immatriculation chargée du registre unique des intermédiaires en assurance, banque et finance."
+      "ai_summary": "Ce décret concerne la conformité financière car il régit la composition et la nomination à la commission d'immatriculation du registre des intermédiaires en assurance, banque et finance, relevant de la supervision réglementaire."
     },
     {
       "hash": "3204d8b8abc15158",
@@ -1210,7 +1228,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté fixe les tarifs des commissaires de justice pour le recouvrement de créances, relevant de la conformité réglementaire et tarifaire en matière commerciale."
+      "ai_summary": "Cet arrêté fixe les tarifs applicables au recouvrement de créances, encadrant ainsi les coûts et garantissant la transparence tarifaire."
     },
     {
       "hash": "6c939672b654d2ad",
@@ -1228,7 +1246,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "72e390b7beecd385",
@@ -1606,7 +1624,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA propose des simplifications des règles de rémunération pour réduire les coûts de conformité bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA propose des simplifications des règles de rémunération pour réduire la complexité réglementaire."
     },
     {
       "hash": "fc04d37b995beaab",
@@ -1930,7 +1948,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les nouvelles règles de paiement imposent des obligations réglementaires de protection contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles de paiement européennes visant à protéger les consommateurs contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2203,6 +2221,24 @@
       "ai_summary": "Entain conclut un accord avec l'agence australienne AML concernant des clients liés au crime organisé."
     },
     {
+      "hash": "b01cc7a38dcbcedd",
+      "source_name": "JORF - Lois",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "LOI n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (rectificatif)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055295782",
+      "author": "",
+      "published": "2026-12-19T00:00:00",
+      "summary": "Rectificatif au Journal officiel du 17 décembre 2026, texte n° 3 :Au 2° du II de l'article 4, au lieu de :« La dixième ligne de la seconde colonne du tableau du second alinéa de l'article L. 5511-4, la quatorzième ligne de la seconde colonne du tableau du second alinéa de l'article L. 5611-3 et la onzième ligne de la seconde colonne du tableau du second alinéa de l'article L. 5711-2 sont ainsi rédigées : »,lire :« La dixième ligne du tableau du second alinéa de l'article L. 5511-4, la quatorzièm",
+      "score": 67,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: journal officiel | ×1.5 (<24h)",
+      "doc_type": "LOI",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "3b7f451253bf02cf",
       "source_name": "JORF - Financier",
       "source_type": "rss",
@@ -2218,7 +2254,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "37d2bd6593242c98",
@@ -2236,7 +2272,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6699ed268b544c1d",
@@ -2344,7 +2380,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions contre la Russie, qui imposent des obligations de conformité aux entités financières et commerciales."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "b945265ce7604b8a",
@@ -2668,7 +2704,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre de conformité réglementaire et de lutte anti-blanchiment."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre de conformité réglementaire et de lutte anti-fraude."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2758,7 +2794,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car Anthropic renforce son équipe de conformité avec un expert FCPA pour gérer les risques de corruption."
     },
     {
       "hash": "f732d22fb263de29",
@@ -3262,7 +3298,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "56432be56bbea4a1",
@@ -3298,7 +3334,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4cd60d8d5e1999ca",
@@ -3316,7 +3352,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "85a0a65740948744",
@@ -3334,7 +3370,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car l'EBA évalue l'impact des facteurs environnementaux et sociaux sur le risque de crédit, relevant de la réglementation bancaire."
+      "ai_summary": "Cet article concerne la conformité financière car l'EBA évalue comment les facteurs environnementaux et sociaux affectent le risque de crédit bancaire."
     },
     {
       "hash": "7baf13c11e8cd2df",
@@ -3676,7 +3712,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les autorités financières européennes centralisent 354 initiatives d'éducation financière pour renforcer la littératie des consommateurs, fondamentale à la conformité réglementaire."
+      "ai_summary": "Les autorités financières européennes créent un référentiel d'initiatives d'éducation financière pour renforcer la sensibilisation des consommateurs à la conformité réglementaire."
     },
     {
       "hash": "5c09bc6801e8a516",
@@ -4180,7 +4216,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "3ac441dca0c9612a",
@@ -4756,7 +4792,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "PANAME évalue la confidentialité des modèles d'IA et les risques de mémorisation de données personnelles, relevant de la conformité RGPD et de la gouvernance des données."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e0691b2aa6fcf7aa",
@@ -4774,7 +4810,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -5206,7 +5242,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il présente les initiatives de formation financière des autorités de surveillance, relevant du respect des obligations réglementaires."
+      "ai_summary": "Cet article concerne la conformité financière car il présente les initiatives d'éducation financière des autorités de surveillance, relevant du cadre réglementaire européen."
     },
     {
       "hash": "753a078b9b642f4b",
@@ -5440,7 +5476,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article traite de la coopération entre autorités de supervision bancaire européennes sur la conformité prudentielle et la résolution, améliorant l'efficacité réglementaire."
+      "ai_summary": "L'article traite de la coopération entre autorités de régulation bancaire européennes sur la supervision microprudentielle et macroprudentielle des établissements financiers."
     },
     {
       "hash": "68f1f016e044b972",
@@ -5458,7 +5494,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite de la coordination des autorités prudentielles pour améliorer la supervision bancaire et la conformité réglementaire."
+      "ai_summary": "L'article concerne la conformité financière car il traite de la coordination entre autorités prudentielles pour améliorer la supervision bancaire et la gestion des risques."
     },
     {
       "hash": "f7daf7665ca76114",
@@ -5566,7 +5602,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'EBA propose de réduire les obligations de notification réglementaires obsolètes pour allèger la charge administrative des autorités tout en préservant la surveillance."
+      "ai_summary": "Cet article concerne la conformité financière en proposant de simplifier les obligations de notification réglementaire pour allèger la charge administrative des autorités compétentes."
     },
     {
       "hash": "aabd4d196a3705b5",
@@ -5764,7 +5800,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f246973e51538aa1",
@@ -5782,7 +5818,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5836,7 +5872,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": "Cet article concerne la conformité financière car il traite des exigences de fonds propres et de capital des banques selon les normes réglementaires de l'EBA."
     },
     {
       "hash": "e044e28669113af5",
@@ -5944,7 +5980,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption et abus de confiance, violations majeures des règles de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption et abus de confiance, violations majeures des règles de conformité anticorruption."
     },
     {
       "hash": "d06429bab923af38",
@@ -5998,7 +6034,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure de régularisation fiscale permettant aux contrevenants de se mettre en conformité avec les obligations fiscales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure gouvernementale de régularisation fiscale pour les contribuables en défaut de conformité."
     },
     {
       "hash": "d1824e8c89c16b14",
@@ -6196,7 +6232,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne le gel des avoirs en application du code monétaire et financier, relevant de la conformité financière et des obligations de gel d'actifs."
+      "ai_summary": "Cet arrêté concerne la lutte contre le blanchiment de capitaux et le financement du terrorisme via le gel des avoirs."
     },
     {
       "hash": "dc80bae68da68e70",
@@ -6214,7 +6250,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0a32ef19777041e6",
@@ -6268,7 +6304,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6358,7 +6394,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative pour manquement aux obligations de notification de violation de données personnelles."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative pour non-respect des obligations de notification de violation de données personnelles."
     },
     {
       "hash": "709a78f1f69e9e76",
@@ -6376,7 +6412,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'amende de l'autorité polonaise de protection des données concerne le respect du RGPD relatif aux obligations de notification de violations de données."
+      "ai_summary": "L'amende concerne le respect du RGPD : notification de violation de données et désignation de DPO, obligations légales de conformité."
     },
     {
       "hash": "15a8d50848d09186",
@@ -6394,7 +6430,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "da2abc001fe540dd",
@@ -6412,7 +6448,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cette affaire concerne le refus d'autorisation administrative préfectorale, relevant du droit administratif général et non de la conformité financière."
     },
     {
       "hash": "f70dba427d825291",
@@ -6430,7 +6466,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ed02620799fb9791",
@@ -6448,7 +6484,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il rapporte la publication par la BCE de statistiques de supervision bancaire sur les établissements significatifs."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "cd9295e44797fbaf",
@@ -6934,7 +6970,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4f7c505bee4ba125",
@@ -6952,7 +6988,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "6b11e059d2a0148c",
@@ -6970,7 +7006,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "68449aa4da3c5846",
@@ -7312,7 +7348,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "75dc00fe08832afe",
@@ -7387,24 +7423,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites FCPA contre un trader de Vitol pour corruption internationale."
     },
     {
-      "hash": "22582c6d19a6f4ce",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "DOJ leadership greenlit Berko case after FCPA revamp",
-      "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/doj-leadership-greenlit-berko-case-after-fcpa-revamp",
-      "author": "Duncan Randall",
-      "published": "2026-11-18T22:03:49",
-      "summary": "Federal prosecutors have pushed back against an ex-Goldman banker’s claims of uneven enforcement, revealing that senior DOJ officials cleared the Ghanaian bribery case to proceed under revised FCPA guidelines.",
-      "score": 16,
-      "score_breakdown": "+5 mots moyens: bank | +3 Presse | +3 Géo Intl: doj, fcpa | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité FCPA et les révisions des directives d'application par le DOJ."
-    },
-    {
       "hash": "1f534964226f619d",
       "source_name": "Eurojust",
       "source_type": "rss",
@@ -7420,7 +7438,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "094de87a2099da21",
@@ -7564,7 +7582,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7654,7 +7672,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "83543ef91eee9b8b",
@@ -7780,7 +7798,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -8032,7 +8050,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales et des obligations de conformité en matière de lutte contre le financement du terrorisme et de la criminalité transnational."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales et des obligations de conformité en matière de lutte contre le financement du terrorisme."
     },
     {
       "hash": "1ec7d4d9e342e7e4",
@@ -8323,42 +8341,6 @@
       "ai_summary": "Cet article concerne le risque démographique et ses impacts économiques sur le secteur bancaire, relevant de la conformité réglementaire prudentielle."
     },
     {
-      "hash": "3358e81c78ba4d90",
-      "source_name": "Interpol",
-      "source_type": "rss",
-      "category": "autorite_intl",
-      "title": "INTERPOL General Assembly supports new tools and processes to tackle global crime - Interpol",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWVuSmh2MkRrTlcyQ3RHQnd5enF3NUdGQnpmLUhabzIzNWxjYUFXTFRFMHZFTUtVcGJMYW9jM3dhaXlBZ2tSZm0tWXBmYkxwc1VwRXl2WTVVVjBaa3NCdGlTSHdpY2h2c0FtMVJZV2JGSEpUMURGMS1uVjNMbG1oZWh5WVZpdFJqX3c?oc=5",
-      "author": "",
-      "published": "2026-12-06T01:22:08",
-      "summary": "INTERPOL General Assembly supports new tools and processes to tackle global crime&nbsp;&nbsp;Interpol",
-      "score": 4,
-      "score_breakdown": "+5 Source Intl | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "f722134a6590419a",
-      "source_name": "Interpol",
-      "source_type": "rss",
-      "category": "autorite_intl",
-      "title": "New INTERPOL-Brazil agreement steps up the fight against organized crime in South America - Interpol",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNS1EclFJOFV0RmVCN2U5V1M2UGg3amNWbnExYjEySjlDVjAyV0V5U1pMeFBrbVVfTnNUb29iT3BGTlpFeVdzODJaM1prSkl1eGNfQnNQU3lDS3RWcFh3TC1VRUlRZGNWQktqNU1GSnA4djRONTBTcUVzUk5QMVhWaGJiS2k2MGM4aFE?oc=5",
-      "author": "",
-      "published": "2026-12-05T01:33:20",
-      "summary": "New INTERPOL-Brazil agreement steps up the fight against organized crime in South America&nbsp;&nbsp;Interpol",
-      "score": 4,
-      "score_breakdown": "+5 Source Intl | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "81a1a947567b76da",
       "source_name": "OFAC - Recent Actions",
       "source_type": "rss",
@@ -8392,7 +8374,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption et d'abus de confiance, violations majeures des règles de conformité anticorruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public et d'abus de confiance liés au financement de campagnes électorales."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -8410,7 +8392,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'un système de facturation opaque utilisé pour dissimuler le financement de campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et détournement de fonds."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8518,7 +8500,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car INTERPOL poursuit les criminels en fuite impliqués dans des infractions financières et de blanchiment."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e904a7fd0b2a96d0",
@@ -8557,7 +8539,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-18T22:15:32.312161+00:00",
+  "last_update": "2026-12-19T03:06:24.185665+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
