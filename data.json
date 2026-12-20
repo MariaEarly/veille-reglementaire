@@ -976,7 +976,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il régit la composition de la commission d'immatriculation chargée du registre des intermédiaires en assurance, banque et finance."
+      "ai_summary": "Ce décret concerne la conformité financière car il régit la nomination à la commission d'immatriculation du registre unique des intermédiaires en assurance, banque et finance."
     },
     {
       "hash": "3204d8b8abc15158",
@@ -1555,24 +1555,6 @@
       "ai_summary": "L'EBA analyse la conformité des stablecoins et EMTs en finance décentralisée selon la régulation MiCA."
     },
     {
-      "hash": "8b57da2551a4b2b9",
-      "source_name": "AMLA - Anti-Money Laundering Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Delivering a more consistent and risk-based approach to AML/CFT across Europe: Rikke-Louise Ørum Petersen speaks at AMLP Forum",
-      "url": "https://www.amla.europa.eu/news-media/news-articles/delivering-more-consistent-and-risk-based-approach-amlcft-across-europe-rikke-louise-orum-petersen_en",
-      "author": "",
-      "published": "2026-11-20T15:07:23",
-      "summary": "At the AMLP Forum in London, AMLA Executive Board Member Rikke-Louise Ørum Petersen outlined AMLA’s work towards a more consistent and effective European AML/CFT framework, highlighting the development of the Single Rulebook, supervisory convergence and stakeholder cooperation.",
-      "score": 82,
-      "score_breakdown": "+20 mots forts: aml, cft, amla | +10 mots moyens: risk, supervisory | +15 Source EU | +10 Géo EU: amla | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la lutte anti-blanchiment et contre le financement du terrorisme en Europe."
-    },
-    {
       "hash": "0c46931ed4b63a17",
       "source_name": "Tracfin (LinkedIn)",
       "source_type": "rss",
@@ -1660,7 +1642,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "63ba874df52398ac",
@@ -1679,6 +1661,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la conformité financière en analysant les risques de tiers et la réglementation DORA applicable aux établissements financiers."
+    },
+    {
+      "hash": "278133dfed469cd4",
+      "source_name": "AMF - Actualités",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations professionnelles",
+      "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-inflige-une-sanction-de-7-millions-deuros-assortie-dun-blame-la?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+      "author": "",
+      "published": "2026-12-17T07:20:32",
+      "summary": "Communiqué Commission sanctions                  Sanctions &amp; transactions              Obligations professionnelles              Services d&#039;investissement                    La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations...",
+      "score": 75,
+      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: amf | +25 Source FR | +20 Géo FR: amf | ×1.0 (7d)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "L'AMF sanctionne Crédit Lyonnais pour non-respect de ses obligations professionnelles en matière de services d'investissement."
     },
     {
       "hash": "db701e776d6874c9",
@@ -1876,7 +1876,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles de paiement de l'UE visant à protéger les consommateurs contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne la conformité financière car les nouvelles règles de paiement imposent des obligations de protection contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2488,7 +2488,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fc104a22d7ad54f2",
@@ -2506,7 +2506,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire de conformité aux régimes de sanctions."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie en pétrole, relevant du cadre de conformité aux régimes de sanctions."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -3082,7 +3082,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "37d2bd6593242c98",
@@ -3100,7 +3100,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "85a0a65740948744",
@@ -3119,24 +3119,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne comment les facteurs environnementaux et sociaux affectent le risque crédit, relevant de la conformité réglementaire bancaire."
-    },
-    {
-      "hash": "ba5050a5aa7e16d2",
-      "source_name": "Commission EU - Press",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Questions and Answers on the 22nd package of sanctions against Russia",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
-      "author": "",
-      "published": "2026-12-17T08:34:49",
-      "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES\nWhy have ports and airports in Russia been listed? \nTo further restrict Russia's ability to sustain its war economy, the package introduces more...",
-      "score": 54,
-      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: european commission | ×1.2 (<3d)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "7baf13c11e8cd2df",
@@ -3478,7 +3460,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Les autorités financières européennes centralisent 354 initiatives d'éducation financière pour renforcer la connaissance des consommateurs et leur conformité réglementaire."
+      "ai_summary": "Les autorités financières européennes créent un répertoire d'initiatives d'éducation financière pour renforcer la connaissance des consommateurs en matière de conformité réglementaire."
     },
     {
       "hash": "5c09bc6801e8a516",
@@ -3715,6 +3697,24 @@
       "ai_summary": "Cet article concerne les sanctions contre la Russie, incluant des interdictions de visa liées à la conformité des mesures restrictives de l'UE."
     },
     {
+      "hash": "272e0364fd9668bc",
+      "source_name": "AMF France (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "[#Sanctions] La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations professionnelles Pour en savoir plus ➡️",
+      "url": "https://x.com/AMF_actu/status/2133464565438611798",
+      "author": "@AMF_actu",
+      "published": "2026-12-17T07:29:00",
+      "summary": "[ #Sanctions] La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations professionnellesPour en savoir plus ➡️  cutt.ly/RyKGvKmV— AMF (@AMF_actu) Dec 17, 2026",
+      "score": 50,
+      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: amf | +20 Géo FR: amf | ×1.0 (7d)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "08c173d98c200811",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -3949,6 +3949,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions, du blanchiment et de la conformité bancaire internationale."
     },
     {
+      "hash": "fcf657356744050a",
+      "source_name": "AMF - Actualités",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Décision de la Commission des sanctions du 14 décembre 2026 à l'égard de la société Crédit Lyonnais",
+      "url": "https://www.amf-france.org/fr/sanctions-transactions/decisions-de-la-commission-des-sanctions/san-2026-10?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+      "author": "",
+      "published": "2026-12-17T07:08:49",
+      "summary": "Décision Commission des sanctions              SAN-2026-10 - Décision de la Commission des sanctions du 14 décembre 2026 à l&#039;égard de la société Crédit Lyonnais",
+      "score": 45,
+      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | ×1.0 (7d)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Cet article concerne la conformité financière car il rapporte une décision de sanction de l'AMF contre une institution financière."
+    },
+    {
       "hash": "fdae446754f130f4",
       "source_name": "JORF - Financier",
       "source_type": "rss",
@@ -3964,7 +3982,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4cd60d8d5e1999ca",
@@ -3982,7 +4000,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e31fe9748c2e91e6",
@@ -4000,7 +4018,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la conformité financière car il établit une procédure disciplinaire pour les agents des douanes, garants du respect des réglementations douanières et fiscales."
+      "ai_summary": "Cet article établit une procédure disciplinaire pour les agents réservistes des douanes, relevant de la conformité réglementaire et administrative."
     },
     {
       "hash": "3ac441dca0c9612a",
@@ -4037,6 +4055,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Ce décret concerne la conformité financière car il porte sur la gestion budgétaire et l'allocation des crédits publics pour 2026."
+    },
+    {
+      "hash": "ba5050a5aa7e16d2",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Questions and Answers on the 22nd package of sanctions against Russia",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+      "author": "",
+      "published": "2026-12-17T08:34:49",
+      "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES\nWhy have ports and airports in Russia been listed? \nTo further restrict Russia's ability to sustain its war economy, the package introduces more...",
+      "score": 45,
+      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | +10 Géo EU: european commission | ×1.0 (7d)",
+      "doc_type": "SANCTION",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "ffe3d3b2232bde3b",
@@ -4972,25 +5008,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il présente les initiatives d'éducation financière des autorités de supervision pour renforcer la protection des consommateurs."
-    },
-    {
-      "hash": "753a078b9b642f4b",
-      "source_name": "EBA - European Banking Authority",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "EBA E-mail alert 20 November, 2026",
-      "url": "https://www.eba.europa.eu/node/20221",
-      "author": "Anonymous",
-      "published": "2026-11-20T16:00:02",
-      "summary": "EBA E-mail alert 20 November, 2026\n\n  \n    Date\n          20/11/2026\n\n      \n\nAnonymous (not verified)\n\nFri, 11/20/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          EU/EEA banks continue to display resilience amid sovereign debt pressures, borrower vulnerabilities and rising cyber threats\n          The EBA publishes updated information on third-country groups and branches operating in the EU/EEA\n      \n\n  \n    Careers\n          Call for expression of interest for trainees - P",
-      "score": 40,
-      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +15 Source EU | +10 Géo EU: eba | ×1.0 (7d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'article traite de la résilience bancaire face aux pressions de dette souveraine et aux risques cyber, relevant de la conformité prudentielle."
+      "ai_summary": "Cet article concerne la conformité financière car il présente les initiatives de formation financière des autorités de surveillance, essentielles pour la protection des consommateurs et la stabilité financière."
     },
     {
       "hash": "d7eaf0c32d1da12b",
@@ -5497,24 +5515,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la surveillance réglementaire des actifs bancaires et des risques de change dans l'UE."
     },
     {
-      "hash": "1b8e82abb15d2a5c",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "🏦 The European Banking Authority (EBA) has published its 2026 update on third-country groups and branches operating in the EU/EEA....",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529528123499917313",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-20T12:56:37",
-      "summary": "🏦 The European Banking Authority (EBA) has published its 2026 update on third-country groups and branches operating in the EU/EEA.\n\n📊 The publication provides an overview of the presence, ownership structures and organisational arrangements of third-country banking groups active across the European banking sector.\n\n🔎 The key figures from the 2026 update:\n▪️ 441 third-country banking groups from 51 non-EU/EEA jurisdictions operate in the EU/EEA.\n▪️ 9 groups have established an intermediate EU par",
-      "score": 37,
-      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision réglementaire des banques étrangères opérant dans l'UE/EEA par l'EBA."
-    },
-    {
       "hash": "9e04f55e5d330b57",
       "source_name": "JORF - Crypto/PSAN",
       "source_type": "rss",
@@ -5530,7 +5530,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5584,7 +5584,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "688edc97080af0e8",
@@ -5659,24 +5659,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il porte sur la régulation des services de paiement dans l'UE."
     },
     {
-      "hash": "dd9ca0b3e6df1afe",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie: lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
-      "url": "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html",
-      "author": "",
-      "published": "2026-12-19T14:44:20",
-      "summary": "Alors qu'il dominait le classement des plus grandes fortunes italiennes du magazine Forbes depuis des années, Giovanni Ferrero cède la première place à Giancarlo Devasini, fondateur de la cryptomonnaie Tether.",
-      "score": 34,
-      "score_breakdown": "+10 mots forts: crypto | +3 Presse | +10 Géo EU: italie | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "dc7d91dd9f8f64e9",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -5728,7 +5710,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites pénales pour corruption, violation de règles anti-corruption et abus de confiance."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites pénales pour corruption d'agent public étranger et abus de confiance."
     },
     {
       "hash": "d06429bab923af38",
@@ -5782,7 +5764,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une mesure gouvernementale de régularisation fiscale destinée aux contribuables non conformes."
+      "ai_summary": "Cet article concerne la conformité fiscale : le gouvernement crée une cellule pour permettre aux contrevenants de se régulariser volontairement."
     },
     {
       "hash": "d1824e8c89c16b14",
@@ -5980,7 +5962,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0a32ef19777041e6",
@@ -6034,7 +6016,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6124,7 +6106,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ee7d88ff2900412f",
@@ -6142,7 +6124,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "24f231ca90ddc93e",
@@ -6160,7 +6142,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative imposée pour non-respect des obligations de notification de violation de données personnelles."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative imposée pour non-respect des obligations de notification de violation de données."
     },
     {
       "hash": "709a78f1f69e9e76",
@@ -6196,7 +6178,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "060b18d45f394d25",
@@ -6448,6 +6430,24 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "dd9ca0b3e6df1afe",
+      "source_name": "BFM Business Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie: lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
+      "url": "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html",
+      "author": "",
+      "published": "2026-12-19T14:44:20",
+      "summary": "Alors qu'il dominait le classement des plus grandes fortunes italiennes du magazine Forbes depuis des années, Giovanni Ferrero cède la première place à Giancarlo Devasini, fondateur de la cryptomonnaie Tether.",
+      "score": 27,
+      "score_breakdown": "+10 mots forts: crypto | +3 Presse | +10 Géo EU: italie | ×1.2 (<3d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
       "ai_summary": null
     },
     {
@@ -6613,24 +6613,6 @@
       "ai_summary": "Cet article concerne la compliance car il traite du devoir de vigilance bancaire face à des transactions suspectes."
     },
     {
-      "hash": "b54aa3e83c657c56",
-      "source_name": "Corporate Compliance Insights",
-      "source_type": "press",
-      "category": "presse",
-      "title": "GRC Business Roundup: Casepoint, Strike Graph, Avetta",
-      "url": "https://www.corporatecomplianceinsights.com/grc-business-roundup-casepoint-strike-graph-avetta/",
-      "author": "Corporate Compliance Insights",
-      "published": "2026-11-20T12:00:29",
-      "summary": "The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products &#38; platforms Casepoint, a government and legal technology provider, launched Casepoint Investigations, a workflow management solution that lets inspector general and law enforcement [&#8230;]\nThe post GRC Business Roundup: Casepoint, Strike Graph, Avetta appeared first on C",
-      "score": 27,
-      "score_breakdown": "+10 mots forts: compliance | +5 mots moyens: ppe | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de l'évolution du secteur GRC et des nouvelles solutions technologiques de conformité dans les entreprises."
-    },
-    {
       "hash": "01e3094bb466e15e",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -6682,7 +6664,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0af249764a96a6ae",
@@ -6700,7 +6682,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "68449aa4da3c5846",
@@ -6973,24 +6955,6 @@
       "ai_summary": "La taxe Zucman vise à renforcer la conformité fiscale en alignant la législation avec le principe d'égalité devant l'impôt."
     },
     {
-      "hash": "26b66ab2fe8aaeb0",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Gibson Dunn secures $6.5b freezing order for Binance in Abu Dhabi court after crypto heist",
-      "url": "https://globalinvestigationsreview.com/article/gibson-dunn-secures-65b-freezing-order-binance-in-abu-dhabi-court-after-crypto-heist",
-      "author": "Dario Sabaghi",
-      "published": "2026-11-20T11:35:28",
-      "summary": "The order is among the first legal steps taken after the record-setting theft of crypto assets from Binance.",
-      "score": 19,
-      "score_breakdown": "+10 mots forts: crypto | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des mesures légales de gel d'actifs suite à un vol de cryptoactifs chez Binance."
-    },
-    {
       "hash": "a4ee597f40be8dbe",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -7006,7 +6970,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "75dc00fe08832afe",
@@ -7079,24 +7043,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites FCPA contre un trader de Vitol pour corruption internationale."
-    },
-    {
-      "hash": "1f534964226f619d",
-      "source_name": "Eurojust",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Eurojust gathers experts to exchange knowledge and strengthen cooperation on battlefield evidence",
-      "url": "https://www.eurojust.europa.eu/news/eurojust-gathers-experts-exchange-knowledge-and-strengthen-cooperation-battlefield-evidence",
-      "author": "",
-      "published": "2026-11-20T12:00:00",
-      "summary": "The collection and use of battlefield evidence is fast becoming a cornerstone of efforts to hold perpetrators of the most serious international crimes to account. On 18-19 November, Eurojust, in cooperation with the Genocide Prosecution Network, brought together terrorism and core international crimes practitioners from 34 countries to share expertise on how this evidence can be accessed, preserved, and successfully presented in court. Together they also explored the impact of new technologies, ",
-      "score": 15,
-      "score_breakdown": "+15 Source EU | +10 Géo EU: eurojust | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": null
     },
     {
       "hash": "094de87a2099da21",
@@ -7240,7 +7186,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7259,24 +7205,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la supervision bancaire et la conformité réglementaire par la présentation de la BCE au Parlement européen."
-    },
-    {
-      "hash": "83543ef91eee9b8b",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Gibson Dunn secures $6.5bn freezing order for Binance in Abu Dhabi court after crypto heist",
-      "url": "https://globalinvestigationsreview.com/article/gibson-dunn-secures-65bn-freezing-order-binance-in-abu-dhabi-court-after-crypto-heist",
-      "author": "Dario Sabaghi",
-      "published": "2026-11-20T11:35:28",
-      "summary": "The order is among the first legal steps taken after the record-setting theft of crypto assets from Binance.",
-      "score": 13,
-      "score_breakdown": "+10 mots forts: crypto | +3 Presse | ×1.0 (7d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des mesures légales contre le vol de cryptoactifs et du gel d'actifs par les tribunaux."
     },
     {
       "hash": "453f955c78e28b11",
@@ -7384,7 +7312,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7438,7 +7366,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "cb214e0014b0c84a",
@@ -7729,24 +7657,6 @@
       "ai_summary": "Cet article concerne les mises à jour de listes de sanctions OFAC, relevant directement de la conformité aux sanctions financières internationales."
     },
     {
-      "hash": "380087d17e9849e0",
-      "source_name": "OFAC - Recent Actions",
-      "source_type": "rss",
-      "category": "autorite_intl",
-      "title": "Iran Designations; Issuance of Cuba Frequently Asked Questions | Office of Foreign Assets Control",
-      "url": "https://ofac.treasury.gov/recent-actions/20261120",
-      "author": "Office of Foreign Assets Control | U.S. Department of the Treasury",
-      "published": "2026-11-20T12:00:00",
-      "summary": "",
-      "score": 7,
-      "score_breakdown": "+5 Source Intl | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions financières imposées par les États-Unis à l'Iran et à Cuba, relevant de la conformité réglementaire internationale."
-    },
-    {
       "hash": "d200fd1725a900a1",
       "source_name": "BCE/ECB (X)",
       "source_type": "rss",
@@ -7924,7 +7834,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des règles de conformité anticorruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger, violation majeure des normes de conformité anti-corruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7942,7 +7852,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et détournement de fonds pour financer des campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et de détournement de fonds à des fins électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8071,7 +7981,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-20T12:43:02.700348+00:00",
+  "last_update": "2026-12-20T16:33:06.197282+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
