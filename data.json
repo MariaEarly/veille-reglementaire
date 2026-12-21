@@ -1141,6 +1141,24 @@
       "ai_summary": "Cet article concerne la supervision AML/CFT des institutions financières en Europe, incluant le rôle de l'AMLA dans la conformité anti-blanchiment."
     },
     {
+      "hash": "d91b3dee7eaa4b63",
+      "source_name": "CNIL",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+      "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+      "author": "CNIL",
+      "published": "2026-12-21T12:00:00",
+      "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+      "score": 82,
+      "score_breakdown": "+10 mots forts: conformité | +25 Source FR | +20 Géo FR: cnil | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Cet article concerne la conformité financière car la certification RGPD des sous-traitants est une exigence de conformité réglementaire affectant les risques et obligations légales des organisations."
+    },
+    {
       "hash": "5f9e18d03df6a1ec",
       "source_name": "AMF - Actualités",
       "source_type": "rss",
@@ -1609,40 +1627,22 @@
       "ai_summary": "L'ANR 2026 évalue les risques de blanchiment de capitaux et de financement du terrorisme en France, éléments clés de la conformité LCBFT."
     },
     {
-      "hash": "df911e4989a7bd7e",
-      "source_name": "CNIL",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Revoir le webinaire - La procédure de sanction simplifiée",
-      "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
-      "author": "CNIL",
-      "published": "2026-12-18T12:00:00",
-      "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&amp;nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
-      "score": 78,
-      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | +20 Géo FR: cnil | ×1.2 (<3d)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
+      "hash": "19c9a6c8d20d04e4",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Le chèque est-il un moyen de paiement en voie de disparition ?",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html",
+      "author": "",
+      "published": "2026-12-21T05:00:52",
+      "summary": "Longtemps incontournable dans le quotidien des Français, le chéquier est aujourd’hui concurrencé par la carte bancaire et délaissé par les banques. Entre coûts de gestion, fraudes et recul des usages, sa disparition semble inéluctable.",
+      "score": 79,
+      "score_breakdown": "+20 mots critiques: fraude, fraud | +10 mots moyens: paiement, banque | +3 Presse | +20 Géo FR: français | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "63132b741183872e",
-      "source_name": "JORF - Sanctions",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Décret n° 2026-1207 du 17 décembre 2026 relatif à la mise en œuvre des principes du code mondial antidopage applicable en 2027 et à la rationalisation des dispositions en matière de prévention et de lutte contre le dopage humain",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280429",
-      "author": "Ministère des sports, de la jeunesse et de la vie associative",
-      "published": "2026-12-18T00:00:00",
-      "summary": "Au dernier alinéa de l'article R. 232-67-25, les mots : « Secrétaire général » sont remplacés par le mot : « président ».\nAprès l'article R. 232-98-1 est inséré un article R. 232-98-1-1 ainsi rédigé :« Art. R. 232-98-1-1. - Toute personne qui souhaite solliciter la réduction mentionnée à l'article L. 232-23-3-13 en fait la demande par écrit à l'Agence française de lutte contre le dopage.« Après instruction de la demande et sous la réserve que la décision lui infligeant cette sanction n'ait pas f",
-      "score": 78,
-      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | +20 Géo FR: français, française | ×1.2 (<3d)",
-      "doc_type": "DÉCRET",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "63ba874df52398ac",
@@ -1876,7 +1876,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de nouvelles règles de paiement visant à protéger les consommateurs contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne la conformité financière car les nouvelles règles de paiement de l'UE imposent des obligations réglementaires de lutte contre la fraude et les pratiques déloyales."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2093,6 +2093,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "L'ACPR évalue la résilience financière des assureurs-vie face aux risques climatiques via des stress tests conformément aux normes prudentielles."
+    },
+    {
+      "hash": "97ec4dadd37ef713",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Australia: the fundamentals of global investigations in Australia and beyond",
+      "url": "https://globalinvestigationsreview.com/review/the-asia-pacific-investigations-review/2027/article/australia-the-fundamentals-of-global-investigations-in-australia-and-beyond",
+      "author": "Dennis Miralis,Jack Dennis,Kartia Zappavigna,Henry Yu",
+      "published": "2026-12-21T09:00:00",
+      "summary": "Australia’s fight against transnational crime increasingly depends on global partnerships, shared intelligence and coordinated enforcement. From ransomware disruption and sanctions investigations to automated exchanges of tax and cryptocurrency data, agencies are expanding their cross-border reach. Reforms to anti-money laundering rules, sanctions laws and criminal intelligence powers are reshapin...",
+      "score": 69,
+      "score_breakdown": "+20 mots critiques: sanction, money laundering | +20 mots forts: crypto, anti-money | +3 Presse | +3 Géo Intl: australia | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "a2eb0a0e5c46999d",
@@ -2473,22 +2491,40 @@
       "ai_summary": "La Commission EU met à jour la liste des pays à haut risque AML/CFT, ajoutant Iraq, Koweït et Papouasie-Nouvelle-Guinée."
     },
     {
-      "hash": "6c939672b654d2ad",
-      "source_name": "JORF - Bancaire",
+      "hash": "df911e4989a7bd7e",
+      "source_name": "CNIL",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Arrêté du 20 novembre 2026 relatif à l'habilitation nationale d'organismes accueillant des personnes condamnées à une peine de travail d'intérêt général",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279489",
-      "author": "Ministère de la justice",
-      "published": "2026-12-18T00:00:00",
-      "summary": "Sont habilitées à mettre en œuvre des travaux d'intérêt général les associations suivantes, exerçant ou ayant vocation à exercer leurs activités sur l'ensemble du territoire national :- les Restaurants du Cœur - Les Relais du Cœur, dénommée les Restaurants du Cœur, dont le siège social est situé au 42, rue de Clichy, 75009 Paris, et les associations départementales des Restaurants du Cœur régulièrement déclarées qui lui sont rattachées par contrat d'agrément ;- Emmaüs France, dont le siège socia",
-      "score": 66,
-      "score_breakdown": "+10 mots forts: agrément | +25 Source FR | +20 Géo FR: france | ×1.2 (<3d)",
-      "doc_type": "ARRÊTÉ",
+      "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+      "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+      "author": "CNIL",
+      "published": "2026-12-18T12:00:00",
+      "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&amp;nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+      "score": 65,
+      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | +20 Géo FR: cnil | ×1.0 (7d)",
+      "doc_type": "SANCTION",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
       "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "63132b741183872e",
+      "source_name": "JORF - Sanctions",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Décret n° 2026-1207 du 17 décembre 2026 relatif à la mise en œuvre des principes du code mondial antidopage applicable en 2027 et à la rationalisation des dispositions en matière de prévention et de lutte contre le dopage humain",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280429",
+      "author": "Ministère des sports, de la jeunesse et de la vie associative",
+      "published": "2026-12-18T00:00:00",
+      "summary": "Au dernier alinéa de l'article R. 232-67-25, les mots : « Secrétaire général » sont remplacés par le mot : « président ».\nAprès l'article R. 232-98-1 est inséré un article R. 232-98-1-1 ainsi rédigé :« Art. R. 232-98-1-1. - Toute personne qui souhaite solliciter la réduction mentionnée à l'article L. 232-23-3-13 en fait la demande par écrit à l'Agence française de lutte contre le dopage.« Après instruction de la demande et sous la réserve que la décision lui infligeant cette sanction n'ait pas f",
+      "score": 65,
+      "score_breakdown": "+20 mots critiques: sanction | +25 Source FR | +20 Géo FR: français, française | ×1.0 (7d)",
+      "doc_type": "DÉCRET",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "fc104a22d7ad54f2",
@@ -2506,7 +2542,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire de conformité aux régimes de sanctions."
+      "ai_summary": "Cet article concerne les sanctions financières contre les navires ravitaillant la Russie en pétrole, relevant de la conformité aux régimes restrictifs internationaux."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -3067,40 +3103,22 @@
       "ai_summary": "Aellia aide les entreprises pétrolières et gazières à respecter les normes environnementales de réduction des émissions de méthane."
     },
     {
-      "hash": "3b7f451253bf02cf",
-      "source_name": "JORF - Financier",
+      "hash": "6c939672b654d2ad",
+      "source_name": "JORF - Bancaire",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Avis de vacance d'emplois de directeur d'établissements sanitaires, sociaux et médico-sociaux",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055281275",
-      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "title": "Arrêté du 20 novembre 2026 relatif à l'habilitation nationale d'organismes accueillant des personnes condamnées à une peine de travail d'intérêt général",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279489",
+      "author": "Ministère de la justice",
       "published": "2026-12-18T00:00:00",
-      "summary": "L'avis de vacance d'emplois de directeur d'établissements sanitaires, sociaux et médico-sociaux publié au Journal officiel de la République française du 28 novembre 2026, texte 95 sur 110 (SFHN2632019V), est modifié comme suit :Dans le paragraphe II :Il convient d'ajouter l'emploi suivant :- EHPAD « Résidence du parc » à Audincourt (Doubs), (cf. fiche de poste en annexe I-1)(Le reste est sans changement.)\nANNEXE 1FICHE DE POSTEEmploi de directeur ou de directrice de l'EHPAD « Résidence du parc »",
-      "score": 54,
-      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.2 (<3d)",
-      "doc_type": "AVIS",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "37d2bd6593242c98",
-      "source_name": "JORF - Sanctions",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Arrêté du 17 décembre 2026 fixant la composition du dossier à fournir aux commissions d'autorisation d'exercice compétentes pour l'examen des demandes présentées par les ressortissants des Etats membres de l'Union européenne ou partie à l'accord sur l'Espace économique européen en vue de l'exercice en France des professions de conseiller en génétique, infirmier, masseur-kinésithérapeute, pédicure-podologue, ergothérapeute, manipulateur en électroradiologie médicale, diététicien, psychomotricien, orthophoniste, orthoptiste, audioprothésiste et opticien-lunetier",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280046",
-      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
-      "published": "2026-12-18T00:00:00",
-      "summary": "Pour l'application des articles L. 1132-3, L. 4311-4, L. 4321-4, L. 4322-4, L. 4331-4, L. 4332-4, L. 4341-4, L. 4342-4, L. 4351-4, L. 4361-4, L. 4362-3 et L. 4371-4 du code de la santé publique, les commissions d'autorisation d'exercice se prononcent après examen du dossier constitué par les candidats.\nPour la constitution de leur dossier, les candidats à l'autorisation d'exercice doivent fournir les pièces justificatives suivantes :I. - Pour tous les candidats :a) Une photocopie lisible d'une p",
-      "score": 54,
-      "score_breakdown": "+25 Source FR | +20 Géo FR: france | ×1.2 (<3d)",
+      "summary": "Sont habilitées à mettre en œuvre des travaux d'intérêt général les associations suivantes, exerçant ou ayant vocation à exercer leurs activités sur l'ensemble du territoire national :- les Restaurants du Cœur - Les Relais du Cœur, dénommée les Restaurants du Cœur, dont le siège social est situé au 42, rue de Clichy, 75009 Paris, et les associations départementales des Restaurants du Cœur régulièrement déclarées qui lui sont rattachées par contrat d'agrément ;- Emmaüs France, dont le siège socia",
+      "score": 55,
+      "score_breakdown": "+10 mots forts: agrément | +25 Source FR | +20 Géo FR: france | ×1.0 (7d)",
       "doc_type": "ARRÊTÉ",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "85a0a65740948744",
@@ -3931,6 +3949,42 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions, du blanchiment et de la conformité bancaire internationale."
     },
     {
+      "hash": "3b7f451253bf02cf",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Avis de vacance d'emplois de directeur d'établissements sanitaires, sociaux et médico-sociaux",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055281275",
+      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "published": "2026-12-18T00:00:00",
+      "summary": "L'avis de vacance d'emplois de directeur d'établissements sanitaires, sociaux et médico-sociaux publié au Journal officiel de la République française du 28 novembre 2026, texte 95 sur 110 (SFHN2632019V), est modifié comme suit :Dans le paragraphe II :Il convient d'ajouter l'emploi suivant :- EHPAD « Résidence du parc » à Audincourt (Doubs), (cf. fiche de poste en annexe I-1)(Le reste est sans changement.)\nANNEXE 1FICHE DE POSTEEmploi de directeur ou de directrice de l'EHPAD « Résidence du parc »",
+      "score": 45,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.0 (7d)",
+      "doc_type": "AVIS",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "37d2bd6593242c98",
+      "source_name": "JORF - Sanctions",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 17 décembre 2026 fixant la composition du dossier à fournir aux commissions d'autorisation d'exercice compétentes pour l'examen des demandes présentées par les ressortissants des Etats membres de l'Union européenne ou partie à l'accord sur l'Espace économique européen en vue de l'exercice en France des professions de conseiller en génétique, infirmier, masseur-kinésithérapeute, pédicure-podologue, ergothérapeute, manipulateur en électroradiologie médicale, diététicien, psychomotricien, orthophoniste, orthoptiste, audioprothésiste et opticien-lunetier",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280046",
+      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
+      "published": "2026-12-18T00:00:00",
+      "summary": "Pour l'application des articles L. 1132-3, L. 4311-4, L. 4321-4, L. 4322-4, L. 4331-4, L. 4332-4, L. 4341-4, L. 4342-4, L. 4351-4, L. 4361-4, L. 4362-3 et L. 4371-4 du code de la santé publique, les commissions d'autorisation d'exercice se prononcent après examen du dossier constitué par les candidats.\nPour la constitution de leur dossier, les candidats à l'autorisation d'exercice doivent fournir les pièces justificatives suivantes :I. - Pour tous les candidats :a) Une photocopie lisible d'une p",
+      "score": 45,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: france | ×1.0 (7d)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "fcf657356744050a",
       "source_name": "AMF - Actualités",
       "source_type": "rss",
@@ -3964,7 +4018,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4cd60d8d5e1999ca",
@@ -3982,7 +4036,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e31fe9748c2e91e6",
@@ -4054,7 +4108,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car les sanctions contre la Russie imposent des obligations de conformité aux entreprises et institutions financières."
     },
     {
       "hash": "ffe3d3b2232bde3b",
@@ -4543,24 +4597,6 @@
       "ai_summary": "La parité dans les instances de gouvernance relève de la conformité réglementaire en matière de gouvernement d'entreprise."
     },
     {
-      "hash": "695f235aa633e24e",
-      "source_name": "CNIL",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "url": "https://www.cnil.fr/fr/paname",
-      "author": "CNIL",
-      "published": "2026-12-08T12:00:00",
-      "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&amp;nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
-      "score": 44,
-      "score_breakdown": "+10 mots moyens: risque, audit | +25 Source FR | +20 Géo FR: cnil | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "544de3b44c5fee9a",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -4595,6 +4631,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite des exigences MREL, un élément clé de la réglementation prudentielle bancaire européenne."
+    },
+    {
+      "hash": "7b0d342612943cda",
+      "source_name": "Fintech Business Weekly",
+      "source_type": "press",
+      "category": "presse",
+      "title": "“Debanking” Circus Continues with New Department of Justice Report",
+      "url": "https://fintechbusinessweekly.substack.com/p/debanking-circus-continues-with-new",
+      "author": "Jason Mikula",
+      "published": "2026-12-20T14:01:48",
+      "summary": "Evolve&#8217;s Incompetent Handling of Russian Ransomware Hack Detailed In $1.1 Million NY AG Settlement",
+      "score": 42,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +3 Presse | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "1e963bd473ef1294",
@@ -4939,24 +4993,6 @@
       "ai_summary": "Les cyberattaques compromettent la sécurité des données financières et exposent les banques à des risques de fraude, relevant de la conformité."
     },
     {
-      "hash": "5de0eb1257dec777",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Black Friday: comment distinguer les arnaques des bonnes affaires?",
-      "url": "https://www.bfmtv.com/economie/video-black-friday-comment-distinguer-les-arnaques-des-bonnes-affaires_VN-202611210154.html",
-      "author": "",
-      "published": "2026-11-21T05:33:29",
-      "summary": "La prudence est de mise à l'approche du Black Friday. Lors de l'édition 2025, Visa a enregistré en Europe une hausse de 140 % des opérations frauduleuses interceptées par rapport à l'année précédente. Mais les pièges tendus aux consommateurs ne se limitent pas à l'étape du règlement.",
-      "score": 42,
-      "score_breakdown": "+20 mots critiques: fraud | +5 mots moyens: règlement | +3 Presse | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il aborde la fraude aux paiements et la protection des consommateurs lors des transactions."
-    },
-    {
       "hash": "40ffcceac2c45f5b",
       "source_name": "ACPR",
       "source_type": "rss",
@@ -5206,7 +5242,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la coopération entre autorités de régulation bancaire européennes sur la conformité microprudentielle, macroprudentielle et la résolution."
+      "ai_summary": "Cet article concerne la coordination entre autorités de surveillance bancaire pour assurer une conformité financière efficace au niveau européen."
     },
     {
       "hash": "68f1f016e044b972",
@@ -5512,7 +5548,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5566,7 +5602,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "688edc97080af0e8",
@@ -5584,7 +5620,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e044e28669113af5",
@@ -5656,7 +5692,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la compliance financière car il traite de fraude, blanchiment d'argent et cybercriminalité affectant une institution financière majeure."
     },
     {
       "hash": "dc7d91dd9f8f64e9",
@@ -5962,7 +5998,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0a32ef19777041e6",
@@ -6016,7 +6052,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6091,40 +6127,22 @@
       "ai_summary": "Le Listing Act vise à simplifier l'accès aux marchés de capitaux en harmonisant les règles, ce qui relève de la conformité financière réglementaire."
     },
     {
-      "hash": "188ab3ad91c034d0",
-      "source_name": "Conseil d'État (JURICAF)",
+      "hash": "268e78be5565a289",
+      "source_name": "ECB - Press Releases",
       "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Cour administrative d'appel de NANCY, 2ème chambre - formation à 3, 18 décembre 2026, 26NC01197",
-      "url": "http://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDENANCY-20261218-26NC01197",
-      "author": "2ème chambre - formation à 3",
-      "published": "2026-12-18T12:00:00",
-      "summary": "Procédure devant la cour :    Par une requête enregistrée le 27 mai 2026, M. W..., représenté par Me Moumen, demande à la cour :    1° d’annuler ce jugement ;    2° d’annuler l’arrêté attaqué ;    3° d’enjoindre au préfet du Haut-Rhin de lui restituer sa carte de résident ou une autorisation provisoire de séjour, de prendre toutes mesures utiles pour permettre son retour en France et de réexaminer sa situation dans un délai de quinze jours à compter de l’arrêt à intervenir ;    4° de mettre à la",
+      "category": "autorite_eu",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "author": "",
+      "published": "2026-12-21T11:00:00",
+      "summary": "",
       "score": 30,
-      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france | ×1.2 (<3d)",
+      "score_breakdown": "+5 mots moyens: bank | +15 Source EU | ×1.5 (<24h)",
       "doc_type": null,
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "ee7d88ff2900412f",
-      "source_name": "Cass. - Bancaire",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Cour administrative d'appel de PARIS, 6ème chambre, 18 décembre 2026, 26PA00859",
-      "url": "http://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDEPARIS-20261218-26PA00859",
-      "author": "6ème chambre",
-      "published": "2026-12-18T12:00:00",
-      "summary": "Procédure devant la cour :    Par une requête et un mémoire, enregistrés les 11 février 2026 et 20 novembre 2026, M. N..., représenté par Me Ganem, demande à la cour :    1° d’annuler le jugement du tribunal administratif de Paris du 22 janvier 2026 ;    2° d’annuler l’arrêté du préfet de police du 10 juillet 2025 ;    3° d’enjoindre au préfet de police de lui délivrer un titre de séjour mention « vie privée et familiale » ou « salarié » dans un délai d’un mois et une autorisation provisoire de ",
-      "score": 30,
-      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": "La BCE met à jour sa stratégie macroprudentielle pour renforcer les exigences de fonds propres des banques."
     },
     {
       "hash": "24f231ca90ddc93e",
@@ -6142,7 +6160,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il décrit une amende administrative imposée pour non-respect des obligations de notification de violation de données personnelles."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative pour non-respect des obligations légales de notification de violation de données personnelles."
     },
     {
       "hash": "709a78f1f69e9e76",
@@ -6412,7 +6430,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "dd9ca0b3e6df1afe",
@@ -6430,7 +6448,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "09dd1be0ce2a02d5",
@@ -6613,6 +6631,42 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une affaire de fraude impliquant la justice américaine et les autorités."
     },
     {
+      "hash": "188ab3ad91c034d0",
+      "source_name": "Conseil d'État (JURICAF)",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Cour administrative d'appel de NANCY, 2ème chambre - formation à 3, 18 décembre 2026, 26NC01197",
+      "url": "http://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDENANCY-20261218-26NC01197",
+      "author": "2ème chambre - formation à 3",
+      "published": "2026-12-18T12:00:00",
+      "summary": "Procédure devant la cour :    Par une requête enregistrée le 27 mai 2026, M. W..., représenté par Me Moumen, demande à la cour :    1° d’annuler ce jugement ;    2° d’annuler l’arrêté attaqué ;    3° d’enjoindre au préfet du Haut-Rhin de lui restituer sa carte de résident ou une autorisation provisoire de séjour, de prendre toutes mesures utiles pour permettre son retour en France et de réexaminer sa situation dans un délai de quinze jours à compter de l’arrêt à intervenir ;    4° de mettre à la",
+      "score": 25,
+      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "ee7d88ff2900412f",
+      "source_name": "Cass. - Bancaire",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Cour administrative d'appel de PARIS, 6ème chambre, 18 décembre 2026, 26PA00859",
+      "url": "http://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDEPARIS-20261218-26PA00859",
+      "author": "6ème chambre",
+      "published": "2026-12-18T12:00:00",
+      "summary": "Procédure devant la cour :    Par une requête et un mémoire, enregistrés les 11 février 2026 et 20 novembre 2026, M. N..., représenté par Me Ganem, demande à la cour :    1° d’annuler le jugement du tribunal administratif de Paris du 22 janvier 2026 ;    2° d’annuler l’arrêté du préfet de police du 10 juillet 2025 ;    3° d’enjoindre au préfet de police de lui délivrer un titre de séjour mention « vie privée et familiale » ou « salarié » dans un délai d’un mois et une autorisation provisoire de ",
+      "score": 25,
+      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "15a8d50848d09186",
       "source_name": "EDPB - European Data Protection Board",
       "source_type": "rss",
@@ -6628,7 +6682,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ed02620799fb9791",
@@ -6703,6 +6757,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la confiscation de cryptomonnaies issues de fonds illicites et du blanchiment d'argent."
     },
     {
+      "hash": "4f8c53212079693b",
+      "source_name": "ECB - Banking Supervision",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261221~7e49db3370.en.html",
+      "author": "",
+      "published": "2026-12-21T11:00:00",
+      "summary": "",
+      "score": 22,
+      "score_breakdown": "+15 Source EU | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Cet article concerne la conformité réglementaire bancaire via les propositions de réforme du cadre prudentiel européen."
+    },
+    {
       "hash": "413eb9c93a2c723c",
       "source_name": "BCE/ECB (X)",
       "source_type": "rss",
@@ -6754,7 +6826,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "82729b039a5ccad7",
@@ -6952,7 +7024,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "75dc00fe08832afe",
@@ -7081,6 +7153,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la modernisation de la supervision bancaire et des normes de conformité réglementaire."
     },
     {
+      "hash": "e8bd9ea223ad3721",
+      "source_name": "BCE/ECB (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "The banking sector must be prepared for cyberattacks on a whole new scale, says Supervisory Board member Anneli Tuominen. Banks need to fix vulnerabilities, invest more in cybersecurity and adjust their encryption standards as quickly as possible",
+      "url": "https://x.com/ecb/status/2134999407560970487",
+      "author": "@ecb",
+      "published": "2026-12-21T13:08:00",
+      "summary": "The banking sector must be prepared for cyberattacks on a whole new scale, says Supervisory Board member Anneli Tuominen. Banks need to fix vulnerabilities, invest more in cybersecurity and adjust their encryption standards as quickly as possible  bankingsupervision.europa.eu…— European Central Bank (@ecb) Dec 21, 2026",
+      "score": 15,
+      "score_breakdown": "+10 mots moyens: supervisory, bank | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "97679438517a2d16",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -7168,7 +7258,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7294,7 +7384,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7348,7 +7438,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "cb214e0014b0c84a",
@@ -7816,7 +7906,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite d'accusations de corruption d'agents publics et d'abus de confiance, violations majeures des normes de conformité."
+      "ai_summary": "Cet article concerne la compliance car il traite de poursuites judiciaires pour corruption d'agent public étranger, violation majeure des normes de conformité financière et anticorruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7834,7 +7924,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et détournement de fonds pour financer des campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et de détournement de fonds à des fins électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -7963,7 +8053,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-21T05:59:30.843984+00:00",
+  "last_update": "2026-12-21T13:50:53.102869+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
