@@ -1156,7 +1156,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car la certification RGPD des sous-traitants est une exigence de conformité réglementaire affectant les risques et obligations légales des organisations."
+      "ai_summary": "Cet article concerne la conformité réglementaire (RGPD) et de gouvernance de données, non la conformité financière stricto sensu.\n\nHors périmètre compliance"
     },
     {
       "hash": "5f9e18d03df6a1ec",
@@ -1642,7 +1642,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "63ba874df52398ac",
@@ -1876,7 +1876,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les nouvelles règles de paiement de l'UE imposent des obligations réglementaires de lutte contre la fraude et les pratiques déloyales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles de paiement de l'UE visant à protéger les consommateurs contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2110,7 +2110,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions et de l'échange automatisé de données fiscales et de cryptomonnaies."
     },
     {
       "hash": "a2eb0a0e5c46999d",
@@ -2183,6 +2183,42 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il modifie le code de commerce pour renforcer la régulation économique et la concurrence outre-mer."
+    },
+    {
+      "hash": "cb574d9f670c56d8",
+      "source_name": "CSSF Luxembourg (AML/CFT)",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Circular CSSF 26/921",
+      "url": "https://www.cssf.lu/en/Document/circular-cssf-26-921/",
+      "author": "",
+      "published": "2026-12-21T13:44:37",
+      "summary": "Repeal of Circular CSSF 24/854 relating to Guidelines for the collective investment sector on the AML/CFT Summary Report RC (“SRRC”)",
+      "score": 67,
+      "score_breakdown": "+20 mots forts: aml, cft | +15 Source EU | +10 Géo EU: cssf | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "7254ba1d7e297794",
+      "source_name": "EBA - News",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "EU/EEA banks maintain strong profitability as lending growth continues at pace and capital ratios show some decline",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eueea-banks-maintain-strong-profitability-lending-growth-continues-pace-and-capital-ratios-show-some",
+      "author": "Jana Jaklic",
+      "published": "2026-12-21T12:59:50",
+      "summary": "The European Banking Authority (EBA) today published its Risk Dashboard1 for the third quarter of 2026. The latest data show that: \n- Profitability remains high, supported by effective cost control.\n- Capital and liquidity ratios declined modestly, but remained at comfortable levels\n- Lending to households and non-financial corporations continued to grow at a strong pace\n- Asset quality remained broadly stable, with increases in non-performing loans (NPL) concentrated in specific portfolios.",
+      "score": 67,
+      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: risk, bank | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "7fecf3c7ef2ae954",
@@ -2524,7 +2560,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fc104a22d7ad54f2",
@@ -2542,7 +2578,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions financières contre les navires ravitaillant la Russie en pétrole, relevant de la conformité aux régimes restrictifs internationaux."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre la Russie, un enjeu majeur de conformité pour les institutions financières."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2669,6 +2705,42 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car la directive Insolvabilité III impose des règles de gestion des défaillances d'entreprises."
+    },
+    {
+      "hash": "b76989a6ff4a1311",
+      "source_name": "EBA - European Banking Authority",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "EBA E-mail alert 21 December, 2026",
+      "url": "https://www.eba.europa.eu/node/20383",
+      "author": "Anonymous",
+      "published": "2026-12-21T16:00:03",
+      "summary": "EBA E-mail alert 21 December, 2026\n\n  \n    Date\n          21/12/2026\n\n      \n\nAnonymous (not verified)\n\nMon, 12/21/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          The EBA implements an efficient, transparent and comparable Pillar 3 disclosure framework, especially for SNCIs\n          EU/EEA banks maintain strong profitability as lending growth continues at pace and capital ratios show some decline\n          ​​The EBA publishes a no-action letter on the transitional treatmen",
+      "score": 60,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Cet article concerne la conformité financière car il traite du cadre de divulgation Pillar 3 de l'EBA pour les institutions de crédit."
+    },
+    {
+      "hash": "7c649710849a414e",
+      "source_name": "EBA - News",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "​​The EBA publishes a no-action letter on the transitional treatment of sovereign exposures issued in non-domestic currencies",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-transitional-treatment-sovereign-exposures-issued-non-domestic",
+      "author": "Jana Jaklic",
+      "published": "2026-12-21T15:33:43",
+      "summary": "​The European Banking Authority (EBA) today published a no-action letter addressing the expiry, on 31 December 2026, of the current transitional treatment of exposures to central governments and central banks of EU Member States denominated and funded in the currency of another Member State. This is particularly relevant for euro-denominated government bonds issued by EU Member States outside the euro area.",
+      "score": 60,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +15 Source EU | +10 Géo EU: eba, member state | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "ddee7aa3901a36e2",
@@ -3118,7 +3190,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "85a0a65740948744",
@@ -3733,6 +3805,24 @@
       "ai_summary": "Cet article traite de la conformité en abordant les risques légaux et disciplinaires liés au partage de données client avec l'IA."
     },
     {
+      "hash": "9a877c3c26d33c6e",
+      "source_name": "Le Monde Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html",
+      "author": "",
+      "published": "2026-12-21T14:00:02",
+      "summary": "L’Autorité des marchés financiers a publié une enquête à grande échelle pour mieux comprendre les rapports qu’entretiennent les Français avec les cryptoactifs.",
+      "score": 49,
+      "score_breakdown": "+10 mots forts: crypto | +3 Presse | +20 Géo FR: français, autorité des marchés financiers | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "34cfa9b2774759c5",
       "source_name": "BFM Business Économie",
       "source_type": "press",
@@ -3964,7 +4054,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "37d2bd6593242c98",
@@ -3982,7 +4072,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fcf657356744050a",
@@ -4018,7 +4108,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4cd60d8d5e1999ca",
@@ -4036,7 +4126,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e31fe9748c2e91e6",
@@ -4108,7 +4198,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les sanctions contre la Russie imposent des obligations de conformité aux entreprises et institutions financières."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ffe3d3b2232bde3b",
@@ -4145,6 +4235,60 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la résilience bancaire face aux risques émergents liés à l'IA et la cryptographie, enjeux majeurs de conformité financière."
+    },
+    {
+      "hash": "1ff0ec99c3fda249",
+      "source_name": "AMF France (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "Et si la personnalité que vous voyez dans une pub n'avait jamais prononcé les mots que vous entendez ? Témoignages, expérience, décryptage, découvrez les coulisses des #arnaques aux deepfakes grâce à une enquête de Popcorn ➡️",
+      "url": "https://x.com/AMF_actu/status/2135042764614009036",
+      "author": "@AMF_actu",
+      "published": "2026-12-21T16:00:00",
+      "summary": "Et si la personnalité que vous voyez dans une pub n'avait jamais prononcé les mots que vous entendez ? Témoignages, expérience, décryptage, découvrez les coulisses des  #arnaques aux deepfakes grâce à une enquête de Popcorn ➡️  cutt.ly/UyLXk3pZ— AMF (@AMF_actu) Dec 21, 2026",
+      "score": 45,
+      "score_breakdown": "+10 mots forts: amf | +20 Géo FR: amf | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "1db68d9ef05ce5af",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "📊 EU/EEA banks' profitability remains high in Q3 2026, with return on equity stable at 11.3% and lending growing at a strong pace. CET1 ratio edges down to 15.9%, liquidity stays comfortable and the NPL ratio is stable at 1.8%. EBA Risk Dashboard 👉",
+      "url": "https://x.com/EBA_News/status/2135041242304000297",
+      "author": "@EBA_News",
+      "published": "2026-12-21T15:54:00",
+      "summary": "📊 EU/EEA banks' profitability remains high in Q3 2026, with return on equity stable at 11.3% and lending growing at a strong pace.CET1 ratio edges down to 15.9%, liquidity stays comfortable and the NPL ratio is stable at 1.8%.EBA Risk Dashboard 👉  link.europa.eu/yvM6RM  — EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 21, 2026",
+      "score": 45,
+      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: risk, bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "952a8f644df3a4e5",
+      "source_name": "EBA (LinkedIn)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🏦 𝗟𝗲𝘀𝘀 𝗯𝘂𝗿𝗱𝗲𝗻, 𝗺𝗼𝗿𝗲 𝘁𝗿𝗮𝗻𝘀𝗽𝗮𝗿𝗲𝗻𝗰𝘆: 𝘁𝗵𝗲 𝗘𝗕𝗔 𝘀𝗶𝗺𝗽𝗹𝗶𝗳𝗶𝗲𝘀 𝗣𝗶𝗹𝗹𝗮𝗿 𝟯 𝗱𝗶𝘀𝗰𝗹𝗼𝘀𝘂𝗿𝗲𝘀 📢 𝗠𝗮𝗸𝗶𝗻𝗴 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗼𝗿𝘆 𝗿𝗲𝗾𝘂𝗶𝗿𝗲𝗺𝗲𝗻𝘁𝘀 𝘀𝗶𝗺𝗽𝗹𝗲𝗿 𝗮𝗻𝗱 𝗺𝗼𝗿𝗲 𝗲𝗳𝗳𝗶𝗰𝗶...",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540779861833863168",
+      "author": "European Banking Authority (EBA)",
+      "published": "2026-12-21T14:07:00",
+      "summary": "🏦 𝗟𝗲𝘀𝘀 𝗯𝘂𝗿𝗱𝗲𝗻, 𝗺𝗼𝗿𝗲 𝘁𝗿𝗮𝗻𝘀𝗽𝗮𝗿𝗲𝗻𝗰𝘆: 𝘁𝗵𝗲 𝗘𝗕𝗔 𝘀𝗶𝗺𝗽𝗹𝗶𝗳𝗶𝗲𝘀 𝗣𝗶𝗹𝗹𝗮𝗿 𝟯 𝗱𝗶𝘀𝗰𝗹𝗼𝘀𝘂𝗿𝗲𝘀\n📢 𝗠𝗮𝗸𝗶𝗻𝗴 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗼𝗿𝘆 𝗿𝗲𝗾𝘂𝗶𝗿𝗲𝗺𝗲𝗻𝘁𝘀 𝘀𝗶𝗺𝗽𝗹𝗲𝗿 𝗮𝗻𝗱 𝗺𝗼𝗿𝗲 𝗲𝗳𝗳𝗶𝗰𝗶𝗲𝗻𝘁. Today, we are taking two further steps to reduce the reporting and disclosure burden on banks while maintaining transparency and comparability.\n🔎 𝗪𝗵𝗮𝘁'𝘀 𝗰𝗵𝗮𝗻𝗴𝗶𝗻𝗴?\n🏦 𝗦𝗶𝗺𝗽𝗹𝗲𝗿 𝗱𝗶𝘀𝗰𝗹𝗼𝘀𝘂𝗿𝗲𝘀 𝗳𝗼𝗿 𝘀𝗺𝗮𝗹𝗹𝗲𝗿 𝗯𝗮𝗻𝗸𝘀 The EBA will prepare and publish Pillar 3 disclosures on behalf of small and non-complex institutions (SNCIs), using supervisory data they already report. This me",
+      "score": 45,
+      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: supervisory, bank | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "e5bde86db98a1626",
@@ -4648,7 +4792,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des manquements aux obligations de conformité d'une fintech face aux autorités."
     },
     {
       "hash": "1e963bd473ef1294",
@@ -5548,7 +5692,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5602,7 +5746,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "688edc97080af0e8",
@@ -5692,7 +5836,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la compliance financière car il traite de fraude, blanchiment d'argent et cybercriminalité affectant une institution financière majeure."
+      "ai_summary": "Cet article concerne la conformité financière car il rapporte une cyberattaque majeure avec blanchiment d'argent et fraude financière."
     },
     {
       "hash": "dc7d91dd9f8f64e9",
@@ -5983,24 +6127,6 @@
       "ai_summary": "Cet arrêté concerne la lutte contre le blanchiment de capitaux et le financement du terrorisme via le gel des avoirs."
     },
     {
-      "hash": "dc80bae68da68e70",
-      "source_name": "Cass. - Corruption",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Conseil d'État, 5ème et 6ème chambres réunies, 07 décembre 2026, 505687",
-      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261207-505687",
-      "author": "5ème et 6ème chambres réunies",
-      "published": "2026-12-07T12:00:00",
-      "summary": "36-07-01-01 FONCTIONNAIRES ET AGENTS PUBLICS. - STATUTS, DROITS, OBLIGATIONS ET GARANTIES. - STATUT GÉNÉRAL DES FONCTIONNAIRES DE L`ÉTAT ET... Vu la procédure suivante :    M. B... E... a demandé au tribunal administratif  d’annuler pour excès de pouvoir la décision du 15 décembre 2020 par laquelle le directeur du centre hospitalier Pierre Oudot lui a infligé une sanction d’exclusion temporaire de ses fonctions pour une durée de six semaines dont deux assorties du sursis. Par un jugement n° 2100",
-      "score": 32,
-      "score_breakdown": "+20 mots critiques: sanction | +20 Géo FR: france | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "0a32ef19777041e6",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -6052,7 +6178,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6160,7 +6286,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative pour non-respect des obligations légales de notification de violation de données personnelles."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative pour non-respect des obligations de notification de violation de données personnelles."
     },
     {
       "hash": "709a78f1f69e9e76",
@@ -6430,24 +6556,6 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
-    },
-    {
-      "hash": "dd9ca0b3e6df1afe",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie: lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
-      "url": "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html",
-      "author": "",
-      "published": "2026-12-19T14:44:20",
-      "summary": "Alors qu'il dominait le classement des plus grandes fortunes italiennes du magazine Forbes depuis des années, Giovanni Ferrero cède la première place à Giancarlo Devasini, fondateur de la cryptomonnaie Tether.",
-      "score": 27,
-      "score_breakdown": "+10 mots forts: crypto | +3 Presse | +10 Géo EU: italie | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
       "ai_summary": "Hors périmètre compliance"
     },
     {
@@ -6646,7 +6754,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ee7d88ff2900412f",
@@ -6664,7 +6772,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "15a8d50848d09186",
@@ -6682,7 +6790,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ed02620799fb9791",
@@ -6719,6 +6827,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une action en responsabilité contre la Société Générale portant sur le blanchiment."
+    },
+    {
+      "hash": "dc80bae68da68e70",
+      "source_name": "Cass. - Corruption",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil d'État, 5ème et 6ème chambres réunies, 07 décembre 2026, 505687",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261207-505687",
+      "author": "5ème et 6ème chambres réunies",
+      "published": "2026-12-07T12:00:00",
+      "summary": "36-07-01-01 FONCTIONNAIRES ET AGENTS PUBLICS. - STATUTS, DROITS, OBLIGATIONS ET GARANTIES. - STATUT GÉNÉRAL DES FONCTIONNAIRES DE L`ÉTAT ET... Vu la procédure suivante :    M. B... E... a demandé au tribunal administratif  d’annuler pour excès de pouvoir la décision du 15 décembre 2020 par laquelle le directeur du centre hospitalier Pierre Oudot lui a infligé une sanction d’exclusion temporaire de ses fonctions pour une durée de six semaines dont deux assorties du sursis. Par un jugement n° 2100",
+      "score": 24,
+      "score_breakdown": "+20 mots critiques: sanction | +20 Géo FR: france | ×0.6 (>14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "68449aa4da3c5846",
@@ -6826,7 +6952,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "82729b039a5ccad7",
@@ -7024,7 +7150,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "75dc00fe08832afe",
@@ -7168,7 +7294,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "La cybersécurité bancaire relève de la conformité car elle protège l'intégrité des données financières et la stabilité du secteur réglementé."
     },
     {
       "hash": "97679438517a2d16",
@@ -7258,7 +7384,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7384,7 +7510,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7438,7 +7564,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "cb214e0014b0c84a",
@@ -7906,7 +8032,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la compliance car il traite de poursuites judiciaires pour corruption d'agent public étranger, violation majeure des normes de conformité financière et anticorruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption et d'abus de confiance, violations majeures des normes de conformité anti-corruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7924,7 +8050,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et de détournement de fonds à des fins électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et des paiements détournés pour financer des campagnes électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8053,7 +8179,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-21T15:54:58.909288+00:00",
+  "last_update": "2026-12-21T23:57:44.431510+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
