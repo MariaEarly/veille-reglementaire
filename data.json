@@ -1156,7 +1156,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les recommandations sur la tokenisation visent à encadrer réglementairement cette nouvelle forme de finance."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des recommandations réglementaires pour encadrer la tokenisation des actifs financiers en Europe."
     },
     {
       "hash": "84a7c75a1ba97fef",
@@ -1210,7 +1210,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car la certification RGPD est un élément de conformité réglementaire affectant la gestion des risques et la confiance des clients."
+      "ai_summary": "Cet article concerne la conformité financière car la certification RGPD des sous-traitants garantit le respect des obligations légales de protection des données, réduisant les risques de sanctions financières."
     },
     {
       "hash": "5f9e18d03df6a1ec",
@@ -1591,6 +1591,24 @@
       "ai_summary": "L'AMF analyse les risques de gestion d'actifs et la conformité des stratégies de fonds face aux variations du marché obligataire."
     },
     {
+      "hash": "1549cd15d97c4c75",
+      "source_name": "EBA - European Banking Authority",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "EBA E-mail alert 22 December, 2026",
+      "url": "https://www.eba.europa.eu/node/20394",
+      "author": "Anonymous",
+      "published": "2026-12-22T16:00:03",
+      "summary": "EBA E-mail alert 22 December, 2026\n\n  \n    Date\n          22/12/2026\n\n      \n\nAnonymous (not verified)\n\nTue, 12/22/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          ​The EBA consults on streamlining the prior permission process for reducing own funds and eligible liabilities and recommends further changes to simplify the regulatory framework\n          ​The EBA publishes amended Guidelines on limits on exposures to shadow banking entities  \n          Joint Board of Appeal dism",
+      "score": 82,
+      "score_breakdown": "+20 mots forts: aml, eba | +10 mots moyens: bank, ppe | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "L'EBA consulte sur la simplification du processus d'autorisation préalable pour réduire les fonds propres et passifs éligibles."
+    },
+    {
       "hash": "21186adc441c0801",
       "source_name": "EBA - News",
       "source_type": "rss",
@@ -1606,7 +1624,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité réglementaire bancaire en matière de fonds propres et passifs éligibles."
     },
     {
       "hash": "bde8f78f7d80e3ed",
@@ -1699,24 +1717,6 @@
       "ai_summary": "L'ANR 2026 évalue les risques de blanchiment de capitaux et de financement du terrorisme en France, éléments clés de la conformité LCBFT."
     },
     {
-      "hash": "19c9a6c8d20d04e4",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Le chèque est-il un moyen de paiement en voie de disparition ?",
-      "url": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html",
-      "author": "",
-      "published": "2026-12-21T05:00:52",
-      "summary": "Longtemps incontournable dans le quotidien des Français, le chéquier est aujourd’hui concurrencé par la carte bancaire et délaissé par les banques. Entre coûts de gestion, fraudes et recul des usages, sa disparition semble inéluctable.",
-      "score": 79,
-      "score_breakdown": "+20 mots critiques: fraude, fraud | +10 mots moyens: paiement, banque | +3 Presse | +20 Géo FR: français | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance."
-    },
-    {
       "hash": "63ba874df52398ac",
       "source_name": "ACPR",
       "source_type": "rss",
@@ -1733,6 +1733,42 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la conformité financière en analysant les risques de tiers et la réglementation DORA applicable aux établissements financiers."
+    },
+    {
+      "hash": "77a70a87d8fb370c",
+      "source_name": "Money Laundering News",
+      "source_type": "press",
+      "category": "presse",
+      "title": "FinCEN Issues Updated Marijuana-Banking Guidance",
+      "url": "https://www.moneylaunderingnews.com/2026/12/fincen-issues-updated-marijuana-banking-guidance/",
+      "author": "Terence M. Grugan and Kaley Schafer",
+      "published": "2026-12-22T15:22:31",
+      "summary": "\n\t\t\tOn December 10, 2026, the Financial Crimes Enforcement Network (FinCEN) released updated guidance clarifying Bank Secrecy Act (BSA)/Anti-Money Laundering (AML) obligations for financial institutions serving marijuana businesses and businesses associated with marijuana-related activities. FinCEN has not released marijuana banking guidance since 2014 (the &ldquo;2014 Guidance&rdquo;) and the updated guidance was issued in light of changes to the treatment of marijuana at both the state and fed",
+      "score": 76,
+      "score_breakdown": "+20 mots critiques: money laundering | +20 mots forts: aml, anti-money | +5 mots moyens: bank | +3 Presse | +3 Géo Intl: fincen, bank secrecy act | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "695b685b7d1b6afb",
+      "source_name": "ACPR",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Enseignements de l’enquête portant sur les contrats d’assurance obsèques - Banque de France",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNakRROGR1eTYta3dZUFNNb2VhOG5Xa2otUU0xMnlRNmVtaEI0VnJaUkhETEZFUVdVMjl3SUF0UE0zdk5xbHllMkMyOHZtMFY0OHc2d2xaSlVfSk1ERnBfREJNMHRHSkZVWEZoM0g5cVpiVkxSZlhVSERydFdnZ3FBc3pzb0FGZEl2eDlieXgtRjQ3clpra3ZJTks2T1hzaE5xQWMwT055NU04V0lKRnktZTBIMTU?oc=5",
+      "author": "",
+      "published": "2026-12-22T17:02:30",
+      "summary": "Enseignements de l’enquête portant sur les contrats d’assurance obsèques&nbsp;&nbsp;Banque de France",
+      "score": 75,
+      "score_breakdown": "+5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "278133dfed469cd4",
@@ -1948,7 +1984,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les nouvelles règles de paiement de l'UE imposent des obligations réglementaires de protection contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de nouvelles règles de paiement visant à protéger les consommateurs contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2182,7 +2218,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, des échanges de données fiscales et des crypto-monnaies."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des investigations transfrontalières, des sanctions, des échanges de données fiscales et de conformité anti-blanchiment."
     },
     {
       "hash": "a2eb0a0e5c46999d",
@@ -2272,7 +2308,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite des directives réglementaires de l'EBA sur la gestion des risques liés aux expositions aux entités de shadow banking."
     },
     {
       "hash": "cb574d9f670c56d8",
@@ -2290,7 +2326,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de l'abrogation de directives relatives à la lutte contre le blanchiment de capitaux et le financement du terrorisme."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de l'abrogation de directives sur la lutte anti-blanchiment et contre le financement du terrorisme pour le secteur des investissements collectifs."
     },
     {
       "hash": "7254ba1d7e297794",
@@ -2617,6 +2653,24 @@
       "ai_summary": "La Commission EU met à jour la liste des pays à haut risque AML/CFT, ajoutant Iraq, Koweït et Papouasie-Nouvelle-Guinée."
     },
     {
+      "hash": "594866dadaf626f4",
+      "source_name": "Ministère de la Justice (CJIP)",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 21décembre 2026 pris pour l'application de l'article L. 465-3-8 du code monétaire et financier portant désignation des enquêteurs de l'Autorité des marchés financiers habilités à effectuer des enquêtes judiciaires sur réquisition du procureur de",
+      "url": "https://www.justice.gouv.fr/documentation/bulletin-officiel/arrete-du-21decembre-2026-pris-lapplication-larticle-465-3-8-du-code-monetaire",
+      "author": "DELIBIE Martine",
+      "published": "2026-12-21T09:50:31",
+      "summary": "Arrêté du 21décembre 2026 pris pour l'application de l'article L. 465-3-8 du code monétaire et financier portant désignation des enquêteurs de l'Autorité des marchés financiers habilités à effectuer des enquêtes judiciaires sur réquisition du procureur de\nDELIBIE Martine\nlun 21/12/2026 - 10:50\n",
+      "score": 66,
+      "score_breakdown": "+10 mots forts: code monétaire | +25 Source FR | +20 Géo FR: code monétaire, autorité des marchés financiers | ×1.2 (<3d)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "df911e4989a7bd7e",
       "source_name": "CNIL",
       "source_type": "rss",
@@ -2650,7 +2704,25 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
+    },
+    {
+      "hash": "d48d62feb7085d00",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "Indonesia: money laundering offences and compliance obligations",
+      "url": "https://globalinvestigationsreview.com/guide/the-guide-anti-money-laundering/fourth-edition/article/indonesia-money-laundering-offences-and-compliance-obligations",
+      "author": "Hendarman Soepandji,Inka Kirana,Rahdityanto Regowo,Rizki Imral Rakhim",
+      "published": "2026-12-22T09:00:00",
+      "summary": "Indonesia’s AML laws, primarily Law No.8/2010 and the New Criminal Code, criminalise money laundering linked to predicate offences, including foreign crimes and tax offences. Enforcement involves PPATK, police, prosecutors and KPK. AML compliance mandates KYC, reporting suspicious transactions and beneficial ownership disclosure, with penalties for violations and corporate liability provisions.",
+      "score": 64,
+      "score_breakdown": "+20 mots critiques: money laundering, suspicious transaction | +20 mots forts: aml, kyc, compliance | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "fc104a22d7ad54f2",
@@ -2668,7 +2740,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre réglementaire de conformité aux régimes de sanctions."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre les navires ravitaillant la Russie, relevant du cadre de conformité aux régimes de sanctions."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2830,7 +2902,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article traite de la conformité réglementaire bancaire concernant le traitement transitoire des expositions souveraines en devises non nationales jusqu'en 2026."
+      "ai_summary": "L'EBA clarifies les règles de transition sur le traitement prudentiel des expositions souveraines en devises non domestiques jusqu'à fin 2026."
     },
     {
       "hash": "ddee7aa3901a36e2",
@@ -3280,7 +3352,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "85a0a65740948744",
@@ -4144,7 +4216,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "37d2bd6593242c98",
@@ -4162,7 +4234,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "fcf657356744050a",
@@ -4198,7 +4270,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4cd60d8d5e1999ca",
@@ -4216,7 +4288,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e31fe9748c2e91e6",
@@ -4288,7 +4360,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les sanctions imposent des obligations légales de gel d'actifs et de contrôle des transactions commerciales avec la Russie."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ffe3d3b2232bde3b",
@@ -4360,7 +4432,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il rapporte les ratios de capital CET1, de liquidité et de NPL des banques de l'UE/EEA, indicateurs clés de conformité réglementaire."
+      "ai_summary": "Cet article concerne la conformité financière car il présente les ratios de capital (CET1), liquidité et créances douteuses des banques EU/EEA, éléments clés de la réglementation prudentielle."
     },
     {
       "hash": "952a8f644df3a4e5",
@@ -5263,6 +5335,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il présente les initiatives de formation financière des autorités de supervision de l'UE."
     },
     {
+      "hash": "4e34179f9919f68a",
+      "source_name": "Global Investigations Review",
+      "source_type": "press",
+      "category": "presse",
+      "title": "DOJ ends money laundering probe into car auction company",
+      "url": "https://globalinvestigationsreview.com/just-sanctions/article/doj-ends-money-laundering-probe-car-auction-company",
+      "author": "Duncan Randall",
+      "published": "2026-12-22T20:53:54",
+      "summary": "Copart will not face enforcement after the now-defunct consumer protection branch investigated the company's procedures for catching financial misconduct by online users.",
+      "score": 39,
+      "score_breakdown": "+20 mots critiques: money laundering | +3 Presse | +3 Géo Intl: doj | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "d7eaf0c32d1da12b",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -5458,7 +5548,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "L'EBA met à jour ses lignes directrices sur les limites d'exposition au shadow banking, alignées avec CRR3 et applicables à partir d'avril 2027."
     },
     {
       "hash": "f020794b4ef7652a",
@@ -5476,7 +5566,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la simplification du processus de réduction des fonds propres et passifs éligibles, relevant de la conformité réglementaire bancaire."
     },
     {
       "hash": "9695a1fd17068f12",
@@ -5494,7 +5584,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Les gestionnaires de fonds monétaires doivent se conformer aux tests de stress réglementaires couvrant liquidité, crédit, taux et changes."
     },
     {
       "hash": "07faa605c03f30fe",
@@ -5854,7 +5944,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5908,7 +5998,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "688edc97080af0e8",
@@ -5926,7 +6016,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des modifications des normes techniques relatives au calcul des exigences de fonds propres (MREL)."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e044e28669113af5",
@@ -6322,7 +6412,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f183b5cd21cae3b1",
@@ -6430,7 +6520,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il décrit une amende administrative imposée pour non-respect des obligations de notification de violation de données."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une amende administrative pour non-respect des obligations de notification de violation de données personnelles."
     },
     {
       "hash": "709a78f1f69e9e76",
@@ -6700,7 +6790,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "09dd1be0ce2a02d5",
@@ -6898,7 +6988,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ee7d88ff2900412f",
@@ -6916,7 +7006,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "15a8d50848d09186",
@@ -6934,7 +7024,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ed02620799fb9791",
@@ -6988,7 +7078,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "68449aa4da3c5846",
@@ -7096,7 +7186,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "82729b039a5ccad7",
@@ -7510,7 +7600,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7546,7 +7636,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "453f955c78e28b11",
@@ -7654,7 +7744,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7708,7 +7798,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "cb214e0014b0c84a",
@@ -8014,7 +8104,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Les directives révisées sur le shadow banking encadrent l'exposition des institutions aux entités non régulées, relevant de la conformité prudentielle et du risque systémique."
     },
     {
       "hash": "d200fd1725a900a1",
@@ -8194,7 +8284,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger et d'abus de confiance, violations majeures des normes de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des règles anti-corruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -8212,7 +8302,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et des paiements dissimulés par une entreprise du groupe Bolloré."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et détournement de fonds pour des campagnes électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8341,7 +8431,7 @@
       "ai_summary": "Cet article concerne les conséquences de fraude transfrontalière et de conformité dans les enquêtes internationales liées à la corruption."
     }
   ],
-  "last_update": "2026-12-22T14:27:00.250476+00:00",
+  "last_update": "2026-12-22T22:40:43.257985+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
