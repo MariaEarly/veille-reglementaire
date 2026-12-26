@@ -958,7 +958,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret modifie les règles applicables aux prestataires de services de paiement selon le code monétaire et financier, relevant de la conformité réglementaire financière."
+      "ai_summary": "Ce décret modifie les règles applicables aux prestataires de services de paiement en droit financier, relevant de la conformité réglementaire bancaire et des obligations légales."
     },
     {
       "hash": "fceacecac41bf614",
@@ -1519,24 +1519,6 @@
       "ai_summary": "Cet arrêté applique les obligations de gel des avoirs et de conformité aux sanctions financières internationales."
     },
     {
-      "hash": "65277bd6363cfcd2",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Arrêté du 20 novembre 2026 portant application des articles L. 562-2 et suivants du code monétaire et financier",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055144142",
-      "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
-      "published": "2026-11-26T00:00:00",
-      "summary": "Par arrêté du ministre de l'intérieur et du ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique en date du 20 novembre 2026, vu le code monétaire et financier, notamment ses articles L. 562-2 et suivants, les fonds et ressources économiques qui appartiennent à, sont possédés, détenus ou contrôlés par M. Ridha DAROUAZI, né le 4 mars 1979 à Ghardimaou (Tunisie), ainsi que les fonds et ressources économiques qui appartiennent à, sont possédés, détenus o",
-      "score": 82,
-      "score_breakdown": "+10 mots forts: code monétaire | +25 Source FR | +20 Géo FR: code monétaire | ×1.5 (<24h)",
-      "doc_type": "ARRÊTÉ",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la lutte contre le financement du terrorisme et les sanctions financières en application du code monétaire et financier."
-    },
-    {
       "hash": "1549cd15d97c4c75",
       "source_name": "EBA - European Banking Authority",
       "source_type": "rss",
@@ -1679,6 +1661,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite des obligations de lutte contre le blanchiment d'argent pour les institutions financières."
+    },
+    {
+      "hash": "27447a0201625a21",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Avis modifiant l'organisation des concours de la branche surveillance pour le recrutement de personnels de catégorie C des ministères économiques et financiers au titre de l'année 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347053",
+      "author": "Ministère de l'action et des comptes publics",
+      "published": "2026-12-26T00:00:00",
+      "summary": "L'avis de concours pour le recrutement au titre de l'année 2026 de personnels de catégorie C des ministères économiques et financiers (NOR : CPPE2609577V), paru au Journal officiel de la République française du 23 avril 2026, est modifié comme suit.Au point « V. - Date des épreuves », le cinquième alinéa est remplacé par les dispositions suivantes :« L'épreuve orale d'admission des concours externes et internes de la branche surveillance aura lieu du 1er au 5 février 2027. »",
+      "score": 75,
+      "score_breakdown": "+5 mots moyens: ppe | +25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.5 (<24h)",
+      "doc_type": "AVIS",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "695b685b7d1b6afb",
@@ -2092,7 +2092,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des investigations sur les sanctions et des échanges de données fiscales automatisés."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, de l'échange de données fiscales et de la lutte contre la criminalité financière."
     },
     {
       "hash": "a2eb0a0e5c46999d",
@@ -2113,22 +2113,22 @@
       "ai_summary": "Entain conclut un accord avec l'agence australienne AML concernant des clients liés au crime organisé."
     },
     {
-      "hash": "50ae81ba279a1db8",
+      "hash": "ca0bfc352ba1dda2",
       "source_name": "JORF - Financier",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Décret du 22 décembre 2026 portant fin de délégation de procureur financier dirigeant le ministère public (chambres régionales des comptes)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055334066",
-      "author": "Premier ministre",
-      "published": "2026-12-24T00:00:00",
-      "summary": "Il est mis fin à la délégation de M. Laurent CALBO, premier conseiller de chambre régionale des comptes, dans les fonctions de procureur financier dirigeant le ministère public près la chambre régionale et territoriale des comptes Antilles-Guyane, à compter du 1er janvier 2027.\nLe Premier ministre est responsable de l'application du présent décret qui sera publié au Journal officiel de la République française.",
+      "title": "Arrêté du 21 décembre 2026 modifiant l'organisation des concours de la branche surveillance pour le recrutement de personnels de catégorie C des ministères économiques et financiers au titre de l'année 2026",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346474",
+      "author": "Ministère de l'action et des comptes publics",
+      "published": "2026-12-26T00:00:00",
+      "summary": "Le cinquième alinéa de l'article 7 de l'arrêté du 20 avril 2026 susvisé est remplacé par les dispositions suivantes :« L'épreuve orale d'admission des concours externes et internes de la branche surveillance aura lieu du 1er au 5 février 2027. »\nLe présent arrêté sera publié au Journal officiel de la République française.",
       "score": 67,
       "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.5 (<24h)",
-      "doc_type": "DÉCRET",
+      "doc_type": "ARRÊTÉ",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "b01cc7a38dcbcedd",
@@ -2614,7 +2614,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions économiques contre la Russie et les navires contournant les restrictions commerciales, relevant de la conformité aux régimes de sanctions internationales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre la Russie et du contrôle des flux commerciaux illégaux de pétrole."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -3244,25 +3244,25 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
-      "hash": "2ac4c49893fd5615",
-      "source_name": "JORF - Sanctions",
+      "hash": "4b2c12b8da107a3d",
+      "source_name": "JORF - Financier",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Arrêté du 17 décembre 2026 imposant des obligations de service public sur les services aériens entre Clermont-Ferrand et Paris (Orly)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319616",
-      "author": "Ministère des transports",
-      "published": "2026-12-23T00:00:00",
-      "summary": "Les obligations de service public dont le contenu est annexé au présent arrêté sont imposées sur les services aériens réguliers entre Clermont-Ferrand et Paris (Orly), à compter du 1er septembre 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE1. Les obligations de service public imposées sur les services aériens réguliers entre l'aéroport de Clermont-Ferrand et celui de Paris (Orly) sont les suivantes :En termes de fréquences minimales :Les services doiv",
+      "title": "Décret du 22 décembre 2026 portant fin de délégation de procureur financier (chambres régionales des comptes)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055334060",
+      "author": "Premier ministre",
+      "published": "2026-12-24T00:00:00",
+      "summary": "Il est mis fin à la délégation de M. Damien DUNOGUE, premier conseiller de chambre régionale des comptes, dans les fonctions de procureur financier près la chambre régionale des comptes Grand Est, à compter du 1er janvier 2027.\nLe Premier ministre est responsable de l'application du présent décret, qui sera publié au Journal officiel de la République française.",
       "score": 54,
       "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.2 (<3d)",
-      "doc_type": "ARRÊTÉ",
+      "doc_type": "DÉCRET",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "85a0a65740948744",
@@ -3982,7 +3982,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "a3a5d7bd84910600",
@@ -4073,6 +4073,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Ce décret concerne la conformité financière car il établit des contrôles pour prévenir le financement du terrorisme et de la prolifération d'armes."
+    },
+    {
+      "hash": "2ac4c49893fd5615",
+      "source_name": "JORF - Sanctions",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 17 décembre 2026 imposant des obligations de service public sur les services aériens entre Clermont-Ferrand et Paris (Orly)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319616",
+      "author": "Ministère des transports",
+      "published": "2026-12-23T00:00:00",
+      "summary": "Les obligations de service public dont le contenu est annexé au présent arrêté sont imposées sur les services aériens réguliers entre Clermont-Ferrand et Paris (Orly), à compter du 1er septembre 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE1. Les obligations de service public imposées sur les services aériens réguliers entre l'aéroport de Clermont-Ferrand et celui de Paris (Orly) sont les suivantes :En termes de fréquences minimales :Les services doiv",
+      "score": 45,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.0 (7d)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "fcf657356744050a",
@@ -4720,25 +4738,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "2b6134c3613c78b4",
-      "source_name": "Commission EU - Press",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Commission reports on partner countries' compliance with visa-free travel requirements",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2911",
-      "author": "",
-      "published": "2026-12-22T23:00:00",
-      "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the Commission adopted its ninth Visa Suspension Mechanism report, monitoring the EU visa-free regimes. While most partner countries have taken steps to address the recommendations issued under the previous Visa Suspension Mechanism reports, challenges persist.",
-      "score": 42,
-      "score_breakdown": "+10 mots forts: compliance | +15 Source EU | +10 Géo EU: european commission | ×1.2 (<3d)",
-      "doc_type": "RAPPORT",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -5713,42 +5713,6 @@
       "ai_summary": "L'EBA publie un correctif pour le cadre de reporting 4.4 destiné à améliorer la conformité des déclarations financières des banques."
     },
     {
-      "hash": "3b7f451253bf02cf",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Avis de vacance d'emplois de directeur d'établissements sanitaires, sociaux et médico-sociaux",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055281275",
-      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
-      "published": "2026-12-18T00:00:00",
-      "summary": "L'avis de vacance d'emplois de directeur d'établissements sanitaires, sociaux et médico-sociaux publié au Journal officiel de la République française du 28 novembre 2026, texte 95 sur 110 (SFHN2632019V), est modifié comme suit :Dans le paragraphe II :Il convient d'ajouter l'emploi suivant :- EHPAD « Résidence du parc » à Audincourt (Doubs), (cf. fiche de poste en annexe I-1)(Le reste est sans changement.)\nANNEXE 1FICHE DE POSTEEmploi de directeur ou de directrice de l'EHPAD « Résidence du parc »",
-      "score": 36,
-      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×0.8 (14d)",
-      "doc_type": "AVIS",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "4cd60d8d5e1999ca",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Arrêté du 10 décembre 2026 portant approbation de la modification de la convention constitutive du groupement d'intérêt public « Institut national du cancer »",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273168",
-      "author": "Ministère de la santé, des familles, de l'autonomie et des personnes handicapées",
-      "published": "2026-12-17T00:00:00",
-      "summary": "La modification de la convention constitutive du groupement d'intérêt public « Institut national du cancer » adoptée par l'assemblée générale du 15 octobre 2026 est approuvée.Le texte de cette convention, qui figure en annexe, peut être consulté par toute personne intéressée au siège du groupement, 30, cours de l'Ile-Seguin, 92100 Boulogne-Billancourt (Hauts-de-Seine) ou sur le site  www.cancer.fr.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXECONVENTION CON",
-      "score": 36,
-      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×0.8 (14d)",
-      "doc_type": "ARRÊTÉ",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "81c102a8acc2a0bd",
       "source_name": "Cass. - Blanchiment",
       "source_type": "rss",
@@ -5764,7 +5728,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cette décision de cassation concerne le blanchiment de capitaux, infraction financière majeure relevant de la conformité et de la lutte anti-blanchiment."
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5801,6 +5765,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la compétitivité bancaire européenne et de l'efficacité opérationnelle, hors du périmètre direct de la conformité financière."
+    },
+    {
+      "hash": "2b6134c3613c78b4",
+      "source_name": "Commission EU - Press",
+      "source_type": "rss",
+      "category": "autorite_eu",
+      "title": "Commission reports on partner countries' compliance with visa-free travel requirements",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2911",
+      "author": "",
+      "published": "2026-12-22T23:00:00",
+      "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the Commission adopted its ninth Visa Suspension Mechanism report, monitoring the EU visa-free regimes. While most partner countries have taken steps to address the recommendations issued under the previous Visa Suspension Mechanism reports, challenges persist.",
+      "score": 35,
+      "score_breakdown": "+10 mots forts: compliance | +15 Source EU | +10 Géo EU: european commission | ×1.0 (7d)",
+      "doc_type": "RAPPORT",
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "e044e28669113af5",
@@ -6232,7 +6214,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "268e78be5565a289",
@@ -6307,24 +6289,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de réunions de l'autorité anti-blanchiment avec des dirigeants du secteur financier."
     },
     {
-      "hash": "cd9295e44797fbaf",
-      "source_name": "Parlement EU - ECON",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Briefing - Public hearing with Claudia Buch, Chair of the ECB / SSM Supervisory Board - PE 795.838 - Committee on Economic and Monetary Affairs",
-      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/795838/ECTI_BRI(2026)795838_EN.pdf",
-      "author": "",
-      "published": "2026-11-25T23:00:00",
-      "summary": "Prepared for the public hearing with Claudia Buch, Chair of the Single Supervisory Mechanism (SSM), scheduled for 1 December 2026 in the ECON Committee, this briefing explores key developments in European banking supervision. It focuses on eight key areas:\n1.\tThe \"Inside Deutsche Bank\" leak\n2.\tThe UniCredit-Commerzbank takeover\n3.\tAI and supervision\n4.\tThe SSM’s take on the wider banking sector competitiveness agenda\n5.\tSSM’s work on simplification\n6.\tSupervisory priorities 2027-29\n7.\t2026 SREP ",
-      "score": 30,
-      "score_breakdown": "+10 mots moyens: supervisory, bank | +15 Source EU | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire européenne et des enjeux de conformité des banques."
-    },
-    {
       "hash": "41479a14f58ba3b1",
       "source_name": "BIS - Speeches",
       "source_type": "rss",
@@ -6358,7 +6322,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e07bdca7be13a0cf",
@@ -6376,7 +6340,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "eb24ea243ae1a386",
@@ -6394,7 +6358,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "63e4aa5b2ada5975",
@@ -6574,7 +6538,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "688edc97080af0e8",
@@ -6610,7 +6574,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "f246973e51538aa1",
@@ -6628,7 +6592,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "04e4558a550154da",
@@ -6844,7 +6808,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "a25b788cea5f319c",
@@ -6898,7 +6862,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "4f8c53212079693b",
@@ -6970,7 +6934,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "ee7d88ff2900412f",
@@ -6988,7 +6952,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "15a8d50848d09186",
@@ -7006,7 +6970,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "9a9a89cc55b7463d",
@@ -7222,7 +7186,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e51f33902aaa9641",
@@ -7240,7 +7204,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "96da23b4428d5717",
@@ -7456,7 +7420,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7582,7 +7546,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7780,7 +7744,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0d5027a32fa99700",
@@ -8068,7 +8032,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger et d'abus de confiance, violations majeures des réglementations anti-corruption."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des règles anticorruption et de gouvernance d'entreprise."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -8086,7 +8050,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il évoque des accusations de corruption liées à un système de facturation opaque utilisé pour dissimuler le financement de campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption et de facturation opaque dans des transactions commerciales du groupe Bolloré."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8197,7 +8161,7 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption impliquant un dirigeant d'entreprise."
     }
   ],
-  "last_update": "2026-12-25T22:20:28.284263+00:00",
+  "last_update": "2026-12-26T03:50:51.707081+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
