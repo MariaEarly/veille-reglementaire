@@ -958,7 +958,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret modifie les règles applicables aux prestataires de services de paiement en droit financier, relevant de la conformité réglementaire bancaire et des obligations légales."
+      "ai_summary": "Ce décret modifie le code monétaire et financier concernant les prestataires de services de paiement, relevant directement de la conformité financière."
     },
     {
       "hash": "fceacecac41bf614",
@@ -1678,7 +1678,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne les procédures de recrutement dans les ministères économiques et financiers, relevant de la gestion administrative plutôt que de la conformité financière stricto sensu."
     },
     {
       "hash": "695b685b7d1b6afb",
@@ -1930,7 +1930,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des nouvelles règles de paiement de l'UE visant à protéger contre la fraude et les frais cachés."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de nouvelles règles de paiement visant à protéger contre la fraude et les frais cachés."
     },
     {
       "hash": "26e86c9c364d4e23",
@@ -2092,7 +2092,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, de l'échange de données fiscales et de la lutte contre la criminalité financière."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, des échanges de données fiscales et cryptomonnaies."
     },
     {
       "hash": "a2eb0a0e5c46999d",
@@ -2128,7 +2128,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "b01cc7a38dcbcedd",
@@ -2491,24 +2491,6 @@
       "ai_summary": "Cet article concerne la coopération entre unités de renseignement financier pour renforcer la conformité anti-blanchiment dans l'UE."
     },
     {
-      "hash": "c3c26308c083bc0d",
-      "source_name": "EBA - News",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "The EBA follow-up review confirms high level of supervisory convergence in applying default rules across the EU/EEA",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-follow-review-confirms-high-level-supervisory-convergence-applying-default-rules-across-eueea",
-      "author": "Jana Jaklic",
-      "published": "2026-11-26T08:09:01",
-      "summary": "The European Banking Authority (EBA) today published a follow-up report on the application of its Guidelines on the definition of default (DoD), confirming strong implementation across all reviewed EU/EEA jurisdictions and a high degree of supervisory convergence in the application of the framework.",
-      "score": 67,
-      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: supervisory, bank | +15 Source EU | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de l'harmonisation des règles de défaut bancaire dans l'UE/EEE."
-    },
-    {
       "hash": "bbcf8c2efc76f80a",
       "source_name": "Commission EU Finance (X)",
       "source_type": "rss",
@@ -2614,7 +2596,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions internationales contre la Russie et du contrôle des flux commerciaux illégaux de pétrole."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des sanctions économiques contre la Russie, un enjeu majeur de conformité internationale."
     },
     {
       "hash": "ec1c4ee023eceda7",
@@ -2671,24 +2653,6 @@
       "ai_summary": "Cet article concerne la conformité réglementaire des jouets vendus en ligne, avec 77% non-conformes aux législations applicables."
     },
     {
-      "hash": "3179745e9f4858dd",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "The GIR Insight Sanctions Roundtable",
-      "url": "https://globalinvestigationsreview.com/guide/the-guide-sanctions/seventh-edition/article/the-gir-insight-sanctions-roundtable",
-      "author": "",
-      "published": "2026-11-26T09:00:00",
-      "summary": "GIR hosted a debate in October 2026 to consider recent developments in the global sanctions arena. The discussion covered core aspects of the current landscape in Europe and the EU, the United Kingdom and the United States in this rapidly evolving area, analysing some of the most urgent trends such as the use of sanctions as a trade policy and foreign policy tool and the litigation boom, as well a...",
-      "score": 64,
-      "score_breakdown": "+20 mots critiques: sanction | +10 mots forts: eba | +3 Presse | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": "SANCTION",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car les sanctions sont un domaine clé du respect des réglementations financières internationales."
-    },
-    {
       "hash": "7a39248b11ddab88",
       "source_name": "Global Investigations Review",
       "source_type": "press",
@@ -2705,6 +2669,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Anthropic renforce sa conformité avec un expert FCPA pour gérer les risques de corruption et les interactions avec les autorités gouvernementales."
+    },
+    {
+      "hash": "de3c412737c3b4b9",
+      "source_name": "JORF - Financier",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 17 décembre 2026 modifiant l'arrêté du 23 décembre 2013 relatif au régime prudentiel des sociétés de financement",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346103",
+      "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+      "published": "2026-12-26T00:00:00",
+      "summary": "Après l'article 11 est inséré un article 11-1 ainsi rédigé :« Art. 11-1. - Pour les sociétés de financement exerçant à titre principal une activité de cautionnement immobilier, le paragraphe 2 de l'article 465 du règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 susvisé s'applique au-delà de la limite fixée au 31 décembre 2029 par ce paragraphe. ».\nL'article 3 de l'arrêté du 20 mai 2015 susvisé est ainsi modifié :1° Au premier alinéa, les mots : « , dans leur version",
+      "score": 60,
+      "score_breakdown": "+5 mots moyens: règlement | +25 Source FR | +10 Géo EU: parlement européen | ×1.5 (<24h)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "f732d22fb263de29",
@@ -3229,24 +3211,6 @@
       "ai_summary": "Aellia aide les entreprises pétrolières et gazières à respecter les normes environnementales de réduction des émissions de méthane."
     },
     {
-      "hash": "86198341993fbb61",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Arrêté du 17 décembre 2026 modifiant l'arrêté du 17 août 2023 fixant la liste des emplois de chef de service administratif de la direction générale des finances publiques",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333716",
-      "author": "Ministère de l'action et des comptes publics",
-      "published": "2026-12-24T00:00:00",
-      "summary": "Les annexes de l'arrêté du 17 août 2023 fixant la liste des emplois de chef de service administratif de la direction générale des finances publiques sont remplacées par les annexes 1 à 4 du présent arrêté.\nLes dispositions du présent arrêté entrent en vigueur au 1er janvier 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE 3FONCTIONS ADMINISTRATIVES D'ENCADREMENT, D'ANIMATION OU D'EXPERTISE COMPORTANT DES RESPONSABILITÉS PARTICULIÈRES CONFIÉES À DES CHEFS",
-      "score": 54,
-      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.2 (<3d)",
-      "doc_type": "ARRÊTÉ",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "4b2c12b8da107a3d",
       "source_name": "JORF - Financier",
       "source_type": "rss",
@@ -3262,7 +3226,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il modifie l'organisation du contrôle des finances publiques en mettant fin à une délégation de procureur auprès d'une chambre régionale des comptes."
     },
     {
       "hash": "85a0a65740948744",
@@ -3982,7 +3946,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "a3a5d7bd84910600",
@@ -4090,7 +4054,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fcf657356744050a",
@@ -4738,7 +4702,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -5728,7 +5692,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cette décision de cassation concerne le blanchiment de capitaux, infraction financière majeure relevant de la conformité et de la lutte anti-blanchiment."
+      "ai_summary": "Cette décision de cassation en matière de blanchiment concerne directement la conformité financière en traitant de la prévention et de la répression du blanchiment de capitaux."
     },
     {
       "hash": "9df01f86e112ac36",
@@ -5749,24 +5713,6 @@
       "ai_summary": "Cet article traite de l'inclusion financière des femmes en investissement, relevant de la responsabilité sociétale de l'AMF."
     },
     {
-      "hash": "1f8f4a4b2eef4230",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "🏦 Is scale the missing piece in European banking competitiveness? Yesterday at the European Association of Public Banks (EAPB) CEO...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531643351024996352",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-26T09:01:46",
-      "summary": "🏦 Is scale the missing piece in European banking competitiveness?\nYesterday at the European Association of Public Banks (EAPB) CEO Conference in Brussels, our Director Kamil Liberadzki shared the EBA's view on this question.\n\n📌 The starting point: European banks are resilient and operationally efficient, but they face a structural competitiveness challenge linked to scale.\n🔍 What the evidence shows\n ❌ Broad deregulation is not the answer. Regulatory differences explain little of the overall perf",
-      "score": 36,
-      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: regulation, bank | +10 Géo EU: eba | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article traite de la compétitivité bancaire européenne et de l'efficacité opérationnelle, hors du périmètre direct de la conformité financière."
-    },
-    {
       "hash": "2b6134c3613c78b4",
       "source_name": "Commission EU - Press",
       "source_type": "rss",
@@ -5782,7 +5728,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e044e28669113af5",
@@ -6214,7 +6160,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "268e78be5565a289",
@@ -6322,7 +6268,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e07bdca7be13a0cf",
@@ -6340,7 +6286,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "eb24ea243ae1a386",
@@ -6358,7 +6304,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "63e4aa5b2ada5975",
@@ -6538,7 +6484,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "688edc97080af0e8",
@@ -6574,7 +6520,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f246973e51538aa1",
@@ -6592,7 +6538,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "04e4558a550154da",
@@ -6775,6 +6721,42 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire par la BCE sur les institutions significatives."
     },
     {
+      "hash": "ecea9655afd2f0b6",
+      "source_name": "Conseil d'État (JURICAF)",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil d'État, 5ème et 6ème chambres réunies, 24 décembre 2026, 505081",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261224-505081",
+      "author": "5ème et 6ème chambres réunies",
+      "published": "2026-12-24T12:00:00",
+      "summary": "Vu la procédure suivante :    Par une requête et un mémoire en réplique, enregistrés les 10 juin 2025 et 6 mars 2026 au secrétariat du contentieux du Conseil d’Etat, le syndicat national des personnels de la communication et de l’audiovisuel CFE-CGC SNPCA CFE-CGC demande au Conseil d’Etat :    1° d’annuler pour excès de pouvoir la décision implicite de rejet née du silence gardé par l’Autorité de régulation de la communication audiovisuelle et numérique Arcom sur sa demande du 10 février 2025 te",
+      "score": 24,
+      "score_breakdown": "+20 Géo FR: france | ×1.2 (<3d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "e6266c4deb89e47d",
+      "source_name": "Cass. - Blanchiment",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil d'État, Juge des référés, 24 décembre 2026, 521557",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261224-521557",
+      "author": "Juge des référés",
+      "published": "2026-12-24T12:00:00",
+      "summary": "Vu la procédure suivante :    Par une requête, enregistré le 17 décembre 2026 au secrétariat du contentieux du Conseil d’Etat, l’Association culturelle d’Aulnay-Sud demande au juge des référés du Conseil d’Etat, statuant sur le fondement de l’article L. 521‑1 du code de justice administrative :     1° d’ordonner la suspension de l’exécution du décret du 16 septembre 2026 portant dissolution de l’Association culturelle d’Aulnay-Sud ACAS, publié au Journal officiel du 17 septembre 2026, jusqu’à ce",
+      "score": 24,
+      "score_breakdown": "+20 Géo FR: france, journal officiel | ×1.2 (<3d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "0af249764a96a6ae",
       "source_name": "Cass. - Blanchiment",
       "source_type": "rss",
@@ -6791,24 +6773,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car il traite d'une action en responsabilité contre la Société Générale portant sur le blanchiment."
-    },
-    {
-      "hash": "dc80bae68da68e70",
-      "source_name": "Cass. - Corruption",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Conseil d'État, 5ème et 6ème chambres réunies, 07 décembre 2026, 505687",
-      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261207-505687",
-      "author": "5ème et 6ème chambres réunies",
-      "published": "2026-12-07T12:00:00",
-      "summary": "36-07-01-01 FONCTIONNAIRES ET AGENTS PUBLICS. - STATUTS, DROITS, OBLIGATIONS ET GARANTIES. - STATUT GÉNÉRAL DES FONCTIONNAIRES DE L`ÉTAT ET... Vu la procédure suivante :    M. B... E... a demandé au tribunal administratif  d’annuler pour excès de pouvoir la décision du 15 décembre 2020 par laquelle le directeur du centre hospitalier Pierre Oudot lui a infligé une sanction d’exclusion temporaire de ses fonctions pour une durée de six semaines dont deux assorties du sursis. Par un jugement n° 2100",
-      "score": 24,
-      "score_breakdown": "+20 mots critiques: sanction | +20 Géo FR: france | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "a25b788cea5f319c",
@@ -6862,7 +6826,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4f8c53212079693b",
@@ -6919,24 +6883,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de corruption et de pots-de-vin impliquant des contrats publics et militaires."
     },
     {
-      "hash": "4fc1b56d4ccf00e6",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "🎙️ Meet our speakers for the joint conference \"𝑻𝒉𝒆 𝒇𝒊𝒓𝒔𝒕 𝒕𝒘𝒐 𝒚𝒆𝒂𝒓𝒔 𝒐𝒇 𝑫𝑶𝑹𝑨 𝑶𝒗𝒆𝒓𝒔𝒊𝒈𝒉𝒕: 𝑨 𝒌𝒆𝒚 𝑬𝒖𝒓𝒐𝒑𝒆𝒂𝒏 𝒓𝒆𝒔𝒑𝒐𝒏𝒔𝒆 𝒊𝒏 𝒂 𝒄𝒐𝒏𝒕𝒆𝒙𝒕 𝒐𝒇 𝒓𝒊𝒔𝒊𝒏...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531624133432922112",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-26T07:45:24",
-      "summary": "🎙️ Meet our speakers for the joint conference \"𝑻𝒉𝒆 𝒇𝒊𝒓𝒔𝒕 𝒕𝒘𝒐 𝒚𝒆𝒂𝒓𝒔 𝒐𝒇 𝑫𝑶𝑹𝑨 𝑶𝒗𝒆𝒓𝒔𝒊𝒈𝒉𝒕: 𝑨 𝒌𝒆𝒚 𝑬𝒖𝒓𝒐𝒑𝒆𝒂𝒏 𝒓𝒆𝒔𝒑𝒐𝒏𝒔𝒆 𝒊𝒏 𝒂 𝒄𝒐𝒏𝒕𝒆𝒙𝒕 𝒐𝒇 𝒓𝒊𝒔𝒊𝒏𝒈 𝒈𝒍𝒐𝒃𝒂𝒍 𝒄𝒚𝒃𝒆𝒓 𝒄𝒉𝒂𝒍𝒍𝒆𝒏𝒈𝒆𝒔\"\n\nThe programme includes:\n ➡️ Welcoming remarks by François-Louis Michaud, Chair of the EBA \n ➡️ Opening keynote by Denis Beau, First Deputy Governor of the Banque de France \nPanel  1️⃣: 𝑫𝒆𝒔𝒊𝒈𝒏𝒂𝒕𝒊𝒐𝒏𝒔, 𝑫𝒆𝒑𝒆𝒏𝒅𝒆𝒏𝒄𝒊𝒆𝒔 𝒂𝒏𝒅 𝑫𝒊𝒈𝒊𝒕𝒂𝒍 𝑺𝒐𝒗𝒆𝒓𝒆𝒊𝒈𝒏𝒕𝒚\nPanel  2️⃣: 𝑭𝒖𝒕𝒖𝒓𝒆 𝑻𝒓𝒆𝒏𝒅𝒔 𝒊𝒏 𝑶𝒗𝒆𝒓𝒔𝒊𝒈𝒉𝒕: 𝑰𝒏𝒏𝒐𝒗𝒂𝒕𝒊𝒐𝒏, 𝑹𝒆𝒔𝒊𝒍𝒊𝒆𝒏𝒄𝒆 𝒂𝒏𝒅 𝑨𝒓𝒕𝒊𝒇𝒊𝒄𝒊𝒂𝒍 𝑰𝒏𝒕𝒆𝒍𝒍𝒊𝒈𝒆𝒏𝒄𝒆  \n ➡️ Closing ",
-      "score": 21,
-      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: banque | +20 Géo FR: france, banque de france | ×0.6 (>14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "ee7d88ff2900412f",
       "source_name": "Cass. - Bancaire",
       "source_type": "rss",
@@ -6952,7 +6898,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "15a8d50848d09186",
@@ -6968,6 +6914,24 @@
       "score_breakdown": "+10 mots forts: compliance | +15 Source EU | ×0.8 (14d)",
       "doc_type": null,
       "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "2b3cf2a9f8728ca2",
+      "source_name": "BFM Business Économie",
+      "source_type": "press",
+      "category": "presse",
+      "title": "C'est un record historique: la Chine en passe d'atteindre 300 milliards de dollars de recettes fiscales sur le revenu, après une vaste offensive contre les grandes fortunes et les cryptomonnaies",
+      "url": "https://www.bfmtv.com/economie/international/c-est-un-record-historique-la-chine-en-passe-d-atteindre-300-milliards-de-dollars-de-recettes-fiscales-sur-le-revenu-apres-une-vaste-offensive-contre-les-grandes-fortunes-et-les-cryptomonnaies_AN-202612260124.html",
+      "author": "",
+      "published": "2026-12-26T11:20:53",
+      "summary": "La Chine s’apprête à battre un record historique de recettes fiscales sur le revenu, avec près de 298 milliards de dollars attendus cette année. Une hausse portée par le durcissement des contrôles fiscaux, qui cible particulièrement les contribuables fortunés et leurs actifs non déclarés, y compris à l’étranger. ",
+      "score": 19,
+      "score_breakdown": "+10 mots forts: crypto | +3 Presse | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
       "status": "new",
       "early_brief": false,
       "ai_summary": null
@@ -7186,7 +7150,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e51f33902aaa9641",
@@ -7204,7 +7168,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "96da23b4428d5717",
@@ -7420,7 +7384,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7546,7 +7510,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7744,7 +7708,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0d5027a32fa99700",
@@ -8032,7 +7996,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des règles anticorruption et de gouvernance d'entreprise."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance dans des transactions commerciales internationales."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -8050,7 +8014,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption et de facturation opaque dans des transactions commerciales du groupe Bolloré."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'un système de facturation opaque utilisé pour dissimuler le financement de campagnes électorales, violant ainsi les règles de transparence financière et de lutte contre la corruption."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -8161,7 +8125,7 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption impliquant un dirigeant d'entreprise."
     }
   ],
-  "last_update": "2026-12-26T06:22:36.654790+00:00",
+  "last_update": "2026-12-26T12:08:33.010769+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
