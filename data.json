@@ -1156,7 +1156,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article fixe les taux d'usure maximaux applicables aux crédits à partir du 1er janvier 2027, assurant la conformité des établissements de crédit avec la réglementation."
+      "ai_summary": "Cet article établit les seuils légaux d'usure applicables aux crédits à partir du 1er janvier 2027, relevant de la conformité réglementaire bancaire."
     },
     {
       "hash": "ac5b721644840bd7",
@@ -1174,7 +1174,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret modifie les contributions financières dues à l'Autorité des marchés financiers, relevant directement de la conformité réglementaire et financière."
+      "ai_summary": "Ce décret concerne la conformité financière car il fixe les contributions financières dues à l'Autorité des marchés financiers."
     },
     {
       "hash": "8e1bec5a61b0d6a6",
@@ -1192,7 +1192,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il précise les conditions de déblocage anticipé du PER, régulant ainsi les obligations de conformité des organismes gestionnaires de plans épargne retraite."
+      "ai_summary": "Ce décret établit les modalités réglementaires de déblocage anticipé du Plan d'Épargne Retraite, encadrant ainsi la gestion et le contrôle des flux financiers relatifs aux produits d'épargne retraite."
     },
     {
       "hash": "48b5a5667713b58a",
@@ -2110,25 +2110,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, des échanges automatisés de données fiscales et de crypto-monnaies."
-    },
-    {
-      "hash": "a2eb0a0e5c46999d",
-      "source_name": "Global Investigations Review",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Entain close to settling Australian AML case",
-      "url": "https://globalinvestigationsreview.com/article/entain-close-settling-australian-aml-case",
-      "author": "Sam Fry",
-      "published": "2026-11-27T15:12:46",
-      "summary": "London-based gambling company Entain has reached a tentative agreement with Australia’s anti-money laundering agency to resolve claims the business retained customers tied to serious organised crime.",
-      "score": 69,
-      "score_breakdown": "+20 mots critiques: money laundering | +20 mots forts: aml, anti-money | +3 Presse | +3 Géo Intl: australia | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Entain conclut un accord avec l'agence australienne AML concernant des clients liés au crime organisé."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, des échanges de données fiscales et de lutte contre la criminalité financière."
     },
     {
       "hash": "3d03ffdc037d8e52",
@@ -2146,7 +2128,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la conformité financière car il impose les justifications et documents requis pour l'attribution d'aides au logement, incluant les relevés bancaires obligatoires."
+      "ai_summary": "Cet arrêté impose des justifications documentaires et bancaires pour l'attribution d'aides au logement, relevant de la conformité réglementaire et de la traçabilité financière."
     },
     {
       "hash": "ca0bfc352ba1dda2",
@@ -2668,7 +2650,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté modifie le régime prudentiel des sociétés de financement, notamment pour le cautionnement immobilier, relevant directement de la conformité réglementaire financière."
+      "ai_summary": "Cet arrêté modifie les règles prudentielles applicables aux sociétés de financement, notamment pour le cautionnement immobilier, relevant de la conformité réglementaire financière."
     },
     {
       "hash": "f732d22fb263de29",
@@ -2959,42 +2941,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il explique les sanctions contre la Russie et la Biélorussie, obligations légales de conformité."
     },
     {
-      "hash": "3b86b2202f3aefe2",
-      "source_name": "Commission EU - Sanctions FAQ",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Asset freeze and prohibition to provide funds or economic resources",
-      "url": "https://finance.ec.europa.eu/publications/asset-freeze-and-prohibition-provide-funds-or-economic-resources_en",
-      "author": "",
-      "published": "2026-11-27T15:12:35",
-      "summary": "FAQs on sanctions against Russia and Belarus, with focus on the following legislation: Council Regulation (EU) No 269/2014.",
-      "score": 60,
-      "score_breakdown": "+20 mots critiques: sanction, asset freeze | +5 mots moyens: regulation | +15 Source EU | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des gels d'actifs et interdictions de financement imposés par les sanctions."
-    },
-    {
-      "hash": "80efe3dabbccc764",
-      "source_name": "Commission EU - Sanctions FAQ",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Export of energy products to Russia",
-      "url": "https://finance.ec.europa.eu/publications/export-energy-products-russia_en",
-      "author": "",
-      "published": "2026-11-27T15:12:22",
-      "summary": "FAQs on sanctions against Russia and Belarus, with focus on the following provision: Article 3c and 3k of Council Regulation (EU) No 833/2014.",
-      "score": 60,
-      "score_breakdown": "+20 mots critiques: sanction | +5 mots moyens: regulation | +15 Source EU | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité avec les sanctions financières et commerciales imposées à la Russie par l'UE."
-    },
-    {
       "hash": "452ba0e0e9f305ea",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -3190,7 +3136,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il modifie les responsabilités de contrôle au sein des chambres régionales des comptes, organes de supervision financière publique."
+      "ai_summary": "Ce décret concerne la conformité financière car il modifie l'organisation du contrôle financier en révoquant un procureur financier aux chambres régionales des comptes."
     },
     {
       "hash": "85a0a65740948744",
@@ -3425,24 +3371,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "L'article concerne comment l'IA peut améliorer les activités de supervision financière des régulateurs européens."
-    },
-    {
-      "hash": "8f1d6348db5b825b",
-      "source_name": "Commission EU - Sanctions FAQ",
-      "source_type": "rss",
-      "category": "autorite_eu",
-      "title": "Consolidated version",
-      "url": "https://finance.ec.europa.eu/publications/consolidated-version_en",
-      "author": "",
-      "published": "2026-11-27T15:12:13",
-      "summary": "Consolidated version of the FAQs on sanctions against Russia and Belarus.",
-      "score": 52,
-      "score_breakdown": "+20 mots critiques: sanction | +15 Source EU | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne les sanctions financières contre la Russie et la Biélorussie, relevant de la conformité réglementaire internationale."
     },
     {
       "hash": "1bfb35d5849e8fff",
@@ -3928,7 +3856,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fcf657356744050a",
@@ -4507,24 +4435,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la régulation des stablecoins et e-money tokens sous la directive MiCA."
     },
     {
-      "hash": "2b19f9cf8a393449",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "📊 Strengthening supervisory convergence across the EU/EEA The European Banking Authority (EBA) has published a follow-up report on...",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532083670279434241",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-27T14:11:26",
-      "summary": "📊 Strengthening supervisory convergence across the EU/EEA\n\nThe European Banking Authority (EBA) has published a follow-up report on the application of its Guidelines on the definition of default (DoD), confirming strong implementation across all reviewed jurisdictions and a high degree of supervisory convergence.\n\nThe review highlights several positive findings:\n🔹 The Guidelines have been implemented across all reviewed jurisdictions.\n🔹 Most competent authorities monitor their application throug",
-      "score": 45,
-      "score_breakdown": "+10 mots forts: eba | +10 mots moyens: supervisory, bank | +10 Géo EU: eba | ×1.5 (<24h)",
-      "doc_type": "RAPPORT",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'article concerne la convergence de la supervision bancaire en EU/EEA et l'application des directives sur la définition du défaut de paiement."
-    },
-    {
       "hash": "6c939672b654d2ad",
       "source_name": "JORF - Bancaire",
       "source_type": "rss",
@@ -4540,7 +4450,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -5497,24 +5407,6 @@
       "ai_summary": "L'EBA publie un correctif pour le cadre de reporting 4.4 destiné à améliorer la conformité des déclarations financières des banques."
     },
     {
-      "hash": "81c102a8acc2a0bd",
-      "source_name": "Cass. - Blanchiment",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Cour de cassation, Chambre criminelle - formation restreinte hors rnsm/na, 16 décembre 2026, 25-87.500",
-      "url": "http://juricaf.org/arret/FRANCE-COURDECASSATION-20261216-2587500",
-      "author": "Chambre criminelle - formation restreinte hors rnsm/na",
-      "published": "2026-12-16T12:00:00",
-      "summary": "N° A 25-87.500 F-D    N° 01705      ECF  16 DÉCEMBRE 2026      CASSATION      M. BONNAL président,                  R É P U B L I Q U E F R A N Ç A I S E _ AU NOM DU PEUPLE FRANÇAIS _ ARRÊT DE LA COUR DE CASSATION, CHAMBRE CRIMINELLE,   DU 16 DÉCEMBRE 2026        La société 12 a formé un pourvoi contre l'arrêt de la chambre de l'instruction de la cour d'appel de Nîmes, en date du 23 octobre 2025, qui, dans la procédure suivie des chefs de blanchiment et abus de biens sociaux, a confirmé l'ordonn",
-      "score": 36,
-      "score_breakdown": "+20 mots critiques: blanchiment | +5 mots moyens: ppe | +20 Géo FR: france, français | ×0.8 (14d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "9df01f86e112ac36",
       "source_name": "AMF France (X)",
       "source_type": "rss",
@@ -5548,7 +5440,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e044e28669113af5",
@@ -6019,24 +5911,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la réaction de la Papouasie-Nouvelle-Guinée au classement gris du FATF."
     },
     {
-      "hash": "b00b26118613e082",
-      "source_name": "EBA (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "Someone has to write these posts. It could soon be you. 👀 📢 We're hiring: Communications Assistant 📍 Paris 📄 3-year contract, extension possible 🗂️ Talent pool for future openings 📅 Apply by 22 January 2027, 23:59 CET 👉  #EUCareers",
-      "url": "https://x.com/EBA_News/status/2136046728692289908",
-      "author": "@EBA_News",
-      "published": "2026-12-24T10:30:00",
-      "summary": "Someone has to write these posts. It could soon be you. 👀📢 We're hiring: Communications Assistant📍 Paris📄 3-year contract, extension possible🗂️ Talent pool for future openings📅 Apply by 22 January 2027, 23:59 CET👉  link.europa.eu/6ffKDp #EUCareers  — EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 24, 2026",
-      "score": 30,
-      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "63e4aa5b2ada5975",
       "source_name": "Commission EU Finance (X)",
       "source_type": "rss",
@@ -6181,24 +6055,6 @@
       "ai_summary": "L'atelier de recherche annuel de l'EBA aborde la réglementation financière efficace et proportionnée pour soutenir le secteur financier compétitif."
     },
     {
-      "hash": "72e469c5300e340f",
-      "source_name": "Banque de France (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "De la fraude au quotidien à la stabilité du système financier : comment l’IA redessine la sécurité bancaire ? 🔐🤖 La monnaie repose sur la confiance. Face à l’automatisation des fraudes par l’IA, du SIM swapping et de l’usurpation vocale jusqu’aux attaques institutionnelles, les enjeux dépassent largement la seule protection des comptes individuels. Nous vous invitons à participer au prochain épisode de « Ensemble, Dialoguons », organisé à la Cité de l'Économie (Citéco) et consacré à la thématique « De la fraude individuelle aux cyberattaques : l'impact de l'IA sur la sécurité bancaire ». Ce rendez-vous d'échange sera co-animé par : - Cyrus North, créateur de contenu - Vincent Bignon, écono",
-      "url": "https://x.com/banquedefrance/status/2126345979184001029",
-      "author": "@banquedefrance",
-      "published": "2026-11-27T16:02:00",
-      "summary": "De la fraude au quotidien à la stabilité du système financier : comment l’IA redessine la sécurité bancaire ? 🔐🤖La monnaie repose sur la confiance. Face à l’automatisation des fraudes par l’IA, du SIM swapping et de l’usurpation vocale jusqu’aux attaques institutionnelles, les enjeux dépassent largement la seule protection des comptes individuels.Nous vous invitons à participer au prochain épisode de « Ensemble, Dialoguons », organisé à la Cité de l'Économie (Citéco) et consacré à la thématique ",
-      "score": 30,
-      "score_breakdown": "+20 mots critiques: fraude, fraud | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "L'article traite de la conformité financière en abordant les risques de fraude par IA, la sécurité bancaire et la stabilité du système financier."
-    },
-    {
       "hash": "e0691b2aa6fcf7aa",
       "source_name": "JORF - Crypto/PSAN",
       "source_type": "rss",
@@ -6214,7 +6070,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "688edc97080af0e8",
@@ -6250,7 +6106,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f246973e51538aa1",
@@ -6268,7 +6124,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "09dd1be0ce2a02d5",
@@ -6433,6 +6289,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de la supervision bancaire par la BCE sur les institutions significatives."
     },
     {
+      "hash": "b00b26118613e082",
+      "source_name": "EBA (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "Someone has to write these posts. It could soon be you. 👀 📢 We're hiring: Communications Assistant 📍 Paris 📄 3-year contract, extension possible 🗂️ Talent pool for future openings 📅 Apply by 22 January 2027, 23:59 CET 👉  #EUCareers",
+      "url": "https://x.com/EBA_News/status/2136046728692289908",
+      "author": "@EBA_News",
+      "published": "2026-12-24T10:30:00",
+      "summary": "Someone has to write these posts. It could soon be you. 👀📢 We're hiring: Communications Assistant📍 Paris📄 3-year contract, extension possible🗂️ Talent pool for future openings📅 Apply by 22 January 2027, 23:59 CET👉  link.europa.eu/6ffKDp #EUCareers  — EU Banking Authority - EBA 🇪🇺 (@EBA_News) Dec 24, 2026",
+      "score": 25,
+      "score_breakdown": "+10 mots forts: eba | +5 mots moyens: bank | +10 Géo EU: eba | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "e07bdca7be13a0cf",
       "source_name": "EBA (LinkedIn)",
       "source_type": "rss",
@@ -6448,7 +6322,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "eb24ea243ae1a386",
@@ -6466,43 +6340,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "ecea9655afd2f0b6",
-      "source_name": "Conseil d'État (JURICAF)",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Conseil d'État, 5ème et 6ème chambres réunies, 24 décembre 2026, 505081",
-      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261224-505081",
-      "author": "5ème et 6ème chambres réunies",
-      "published": "2026-12-24T12:00:00",
-      "summary": "Vu la procédure suivante :    Par une requête et un mémoire en réplique, enregistrés les 10 juin 2025 et 6 mars 2026 au secrétariat du contentieux du Conseil d’Etat, le syndicat national des personnels de la communication et de l’audiovisuel CFE-CGC SNPCA CFE-CGC demande au Conseil d’Etat :    1° d’annuler pour excès de pouvoir la décision implicite de rejet née du silence gardé par l’Autorité de régulation de la communication audiovisuelle et numérique Arcom sur sa demande du 10 février 2025 te",
-      "score": 24,
-      "score_breakdown": "+20 Géo FR: france | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
-      "hash": "e6266c4deb89e47d",
-      "source_name": "Cass. - Blanchiment",
-      "source_type": "rss",
-      "category": "jurisprudence",
-      "title": "France, Conseil d'État, Juge des référés, 24 décembre 2026, 521557",
-      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261224-521557",
-      "author": "Juge des référés",
-      "published": "2026-12-24T12:00:00",
-      "summary": "Vu la procédure suivante :    Par une requête, enregistré le 17 décembre 2026 au secrétariat du contentieux du Conseil d’Etat, l’Association culturelle d’Aulnay-Sud demande au juge des référés du Conseil d’Etat, statuant sur le fondement de l’article L. 521‑1 du code de justice administrative :     1° d’ordonner la suspension de l’exécution du décret du 16 septembre 2026 portant dissolution de l’Association culturelle d’Aulnay-Sud ACAS, publié au Journal officiel du 17 septembre 2026, jusqu’à ce",
-      "score": 24,
-      "score_breakdown": "+20 Géo FR: france, journal officiel | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0c36db3cc10748cd",
@@ -6520,7 +6358,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0af249764a96a6ae",
@@ -6592,7 +6430,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4f8c53212079693b",
@@ -6649,6 +6487,42 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de corruption et de pots-de-vin impliquant des contrats publics et militaires."
     },
     {
+      "hash": "ecea9655afd2f0b6",
+      "source_name": "Conseil d'État (JURICAF)",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil d'État, 5ème et 6ème chambres réunies, 24 décembre 2026, 505081",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261224-505081",
+      "author": "5ème et 6ème chambres réunies",
+      "published": "2026-12-24T12:00:00",
+      "summary": "Vu la procédure suivante :    Par une requête et un mémoire en réplique, enregistrés les 10 juin 2025 et 6 mars 2026 au secrétariat du contentieux du Conseil d’Etat, le syndicat national des personnels de la communication et de l’audiovisuel CFE-CGC SNPCA CFE-CGC demande au Conseil d’Etat :    1° d’annuler pour excès de pouvoir la décision implicite de rejet née du silence gardé par l’Autorité de régulation de la communication audiovisuelle et numérique Arcom sur sa demande du 10 février 2025 te",
+      "score": 20,
+      "score_breakdown": "+20 Géo FR: france | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "e6266c4deb89e47d",
+      "source_name": "Cass. - Blanchiment",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil d'État, Juge des référés, 24 décembre 2026, 521557",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261224-521557",
+      "author": "Juge des référés",
+      "published": "2026-12-24T12:00:00",
+      "summary": "Vu la procédure suivante :    Par une requête, enregistré le 17 décembre 2026 au secrétariat du contentieux du Conseil d’Etat, l’Association culturelle d’Aulnay-Sud demande au juge des référés du Conseil d’Etat, statuant sur le fondement de l’article L. 521‑1 du code de justice administrative :     1° d’ordonner la suspension de l’exécution du décret du 16 septembre 2026 portant dissolution de l’Association culturelle d’Aulnay-Sud ACAS, publié au Journal officiel du 17 septembre 2026, jusqu’à ce",
+      "score": 20,
+      "score_breakdown": "+20 Géo FR: france, journal officiel | ×1.0 (7d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "ee7d88ff2900412f",
       "source_name": "Cass. - Bancaire",
       "source_type": "rss",
@@ -6664,7 +6538,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "15a8d50848d09186",
@@ -6680,6 +6554,24 @@
       "score_breakdown": "+10 mots forts: compliance | +15 Source EU | ×0.8 (14d)",
       "doc_type": null,
       "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": "Hors périmètre compliance"
+    },
+    {
+      "hash": "bcea53cabf47b957",
+      "source_name": "Cass. - Corruption",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Cour de cassation, Chambre criminelle - formation restreinte hors rnsm/na, 16 décembre 2026, 25-85.115",
+      "url": "http://juricaf.org/arret/FRANCE-COURDECASSATION-20261216-2585115",
+      "author": "Chambre criminelle - formation restreinte hors rnsm/na",
+      "published": "2026-12-16T12:00:00",
+      "summary": "N° G 25-85.115 F-D    N° 01706      ECF  16 DÉCEMBRE 2026      CASSATION PARTIELLE      M. BONNAL président,                R É P U B L I Q U E F R A N Ç A I S E _ AU NOM DU PEUPLE FRANÇAIS _ ARRÊT DE LA COUR DE CASSATION, CHAMBRE CRIMINELLE,   DU 16 DÉCEMBRE 2026      MM. B U et D A ont formé des pourvois contre l'arrêt de la cour d'appel d'Orléans, chambre correctionnelle, en date du 17 juin 2025, qui, pour corruption active et usage de faux, les a condamnés, chacun, à un an d'emprisonnement a",
+      "score": 20,
+      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france, français | ×0.8 (14d)",
+      "doc_type": null,
+      "action_class": "info",
       "status": "new",
       "early_brief": false,
       "ai_summary": null
@@ -7096,7 +6988,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7132,7 +7024,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "453f955c78e28b11",
@@ -7240,7 +7132,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7438,7 +7330,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0d5027a32fa99700",
@@ -7726,7 +7618,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures de la conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite de corruption d'agent public et d'abus de confiance, violations majeures des règles de conformité anticorruption."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7855,7 +7747,7 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption impliquant un dirigeant d'entreprise."
     }
   ],
-  "last_update": "2026-12-27T13:46:12.329489+00:00",
+  "last_update": "2026-12-27T21:44:12.559689+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
