@@ -940,7 +940,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret modifie les règles applicables aux prestataires de services de paiement dans le code monétaire et financier, relevant de la conformité réglementaire financière."
+      "ai_summary": "Ce décret modifie le code monétaire et financier concernant les prestataires de services de paiement, relevant directement de la conformité financière."
     },
     {
       "hash": "fceacecac41bf614",
@@ -1192,7 +1192,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il précise les modalités de déblocage anticipé du PER, régulant ainsi les droits des titulaires et l'encadrement légal des opérations de liquidation."
+      "ai_summary": "Ce décret concerne la conformité financière car il établit les règles de déblocage anticipé du PER, régulant ainsi le respect des obligations légales en matière de gestion de produits d'épargne retraite."
     },
     {
       "hash": "48b5a5667713b58a",
@@ -2110,7 +2110,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, des échanges de données fiscales et cryptomonnaies."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des investigations transfrontalières, des sanctions et des échanges de données fiscales automatisés."
     },
     {
       "hash": "3d03ffdc037d8e52",
@@ -2128,7 +2128,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la conformité financière car il fixe les justifications obligatoires pour l'attribution d'aides au logement, incluant les documents bancaires requis."
+      "ai_summary": "Cet arrêté concerne la conformité financière car il établit les justifications requises pour l'attribution d'aides au logement, incluant les documents bancaires obligatoires."
     },
     {
       "hash": "ca0bfc352ba1dda2",
@@ -3013,24 +3013,6 @@
       "ai_summary": "Les cryptoactifs sont soumis à des obligations de déclaration et de conformité réglementaire selon les normes financières françaises et européennes."
     },
     {
-      "hash": "3e415fdddee3ef10",
-      "source_name": "EBA (X)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "Stablecoins, including e-money tokens (EMTs), play a central role in #DeFi lending and trading. Our new Report flags consumer protection and regulatory arbitrage risks and reiterates our call to assess extra requirements for CASPs in the #MiCA review.",
-      "url": "https://x.com/EBA_News/status/2126601994765008926",
-      "author": "@EBA_News",
-      "published": "2026-11-28T09:00:00",
-      "summary": "Stablecoins, including e-money tokens (EMTs), play a central role in  #DeFi lending and trading.Our new Report flags consumer protection and regulatory arbitrage risks and reiterates our call to assess extra requirements for CASPs in the  #MiCA review. link.europa.eu/H9P7qP Video  — EU Banking Authority - EBA 🇪🇺 (@EBA_News) Nov 28, 2026",
-      "score": 60,
-      "score_breakdown": "+20 mots forts: mica, casp, eba | +10 mots moyens: risk, bank | +10 Géo EU: eba, mica | ×1.5 (<24h)",
-      "doc_type": "RAPPORT",
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne les risques de conformité réglementaire des stablecoins et tokens monétaires en vertu de la directive MiCA."
-    },
-    {
       "hash": "c88c58a93244553d",
       "source_name": "Corporate Compliance Insights",
       "source_type": "press",
@@ -3085,24 +3067,6 @@
       "ai_summary": "Cet article concerne la conformité financière car l'ACPR contrôle les pratiques des assureurs concernant les bonus des fonds euros."
     },
     {
-      "hash": "e1f761b73f175d1c",
-      "source_name": "BFM Business Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Philippe Guldemont (Aellia) : Aellia aide à la réduction des émissions industrielles - 28/11",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-philippe-guldemont-aellia-aellia-aide-a-la-reduction-des-emissions-industrielles-28-11_VN-202611280231.html",
-      "author": "",
-      "published": "2026-11-28T09:31:12",
-      "summary": "BFM BUSINESS PARTENAIRE - Ce samedi 28 novembre, Philippe Guldemont, directeur général d'Aellia, a parlé de son groupe spécialisé dans l'accompagnement des entreprises pétroliers et gaziers à maîtriser leur émission de méthane et se mettre en conformité avec les normes en vigueur, dans l'émission Paroles d'entreprises présentée par Vincent Touraine. Paroles d'entreprises est à voir ou écouter le samedi sur BFM Business. Cette émission a été réalisée par notre partenaire Médias France.",
-      "score": 57,
-      "score_breakdown": "+10 mots forts: conformité | +5 mots moyens: ppe | +3 Presse | +20 Géo FR: france | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Aellia aide les entreprises pétrolières et gazières à respecter les normes environnementales de réduction des émissions de méthane."
-    },
-    {
       "hash": "4b2c12b8da107a3d",
       "source_name": "JORF - Financier",
       "source_type": "rss",
@@ -3118,7 +3082,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il porte sur le changement de procureur financier auprès d'une chambre régionale des comptes, institution de contrôle financier public."
+      "ai_summary": "Cet article concerne la conformité financière car il modifie les responsabilités de contrôle au sein des chambres régionales des comptes, organes de contrôle financier public."
     },
     {
       "hash": "85a0a65740948744",
@@ -3733,24 +3697,6 @@
       "ai_summary": "Cet article concerne l'IA responsable dans la conformité financière et la lutte contre la criminalité financière."
     },
     {
-      "hash": "26e0566ede73a3fa",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "Binance, géant mondial des cryptomonnaies, prépare sa sortie de l’Europe, faute de visa des régulateurs",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html",
-      "author": "",
-      "published": "2026-11-28T13:00:12",
-      "summary": "La plateforme d’échange de cryptoactifs n’a pas obtenu l’agrément devenu indispensable pour opérer dans l’Union européenne. Avant de fermer ses serveurs le 31 décembre, elle facture désormais des commissions à ses clients européens, ainsi incités à clôturer leurs comptes.",
-      "score": 49,
-      "score_breakdown": "+20 mots forts: crypto, agrément | +3 Presse | +10 Géo EU: union européenne | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Binance se retire d'Europe faute de conformité réglementaire MiCA, illustrant l'importance du respect des normes de licences financières."
-    },
-    {
       "hash": "a3a5d7bd84910600",
       "source_name": "Conseil d'État (JURICAF)",
       "source_type": "rss",
@@ -3838,7 +3784,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fcf657356744050a",
@@ -3947,6 +3893,24 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article traite de la résilience bancaire face aux risques émergents liés à l'IA et la cryptographie, enjeux majeurs de conformité financière."
+    },
+    {
+      "hash": "fdb41801157d5079",
+      "source_name": "AMF France (X)",
+      "source_type": "rss",
+      "category": "social",
+      "title": "🛡️ Connaissez-vous AMF Protect #Epargne ? Ce site vous permet de consulter nos listes noires, nos listes blanches, de vérifier si vous êtes victime d’une #arnaque et de nous contacter si vous avez un doute sur un placement. C’est ici ➡️",
+      "url": "https://x.com/AMF_actu/status/2137496558090264837",
+      "author": "@AMF_actu",
+      "published": "2026-12-28T10:31:00",
+      "summary": "🛡️ Connaissez-vous AMF Protect  #Epargne ? Ce site vous permet de consulter nos listes noires, nos listes blanches, de vérifier si vous êtes victime d’une  #arnaque et de nous contacter si vous avez un doute sur un placement.C’est ici ➡️  cutt.ly/Twdjeuyv Video  — AMF (@AMF_actu) Dec 28, 2026",
+      "score": 45,
+      "score_breakdown": "+10 mots forts: amf | +20 Géo FR: amf | ×1.5 (<24h)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "9ca9576c0660af95",
@@ -4399,24 +4363,6 @@
       "ai_summary": "L'euro numérique relève de la conformité financière car il concerne la régulation des paiements et la stabilité du système financier européen."
     },
     {
-      "hash": "7fc8f9cae0a71e45",
-      "source_name": "EBA (LinkedIn)",
-      "source_type": "rss",
-      "category": "social",
-      "title": "Stablecoins, including e-money tokens (EMTs) issued under MiCA, are a key component of the decentralised finance (DeFi) ecosystem....",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532367744000757760",
-      "author": "European Banking Authority (EBA)",
-      "published": "2026-11-28T09:00:15",
-      "summary": "Stablecoins, including e-money tokens (EMTs) issued under MiCA, are a key component of the decentralised finance (DeFi) ecosystem. They provide liquidity, collateral and settlement for DeFi trading and lending. What does this mean for consumers and supervisors?\nOur new Report looks at how EMTs and other selected stablecoins are used in DeFi.\n🔍 𝗞𝗲𝘆 𝗳𝗶𝗻𝗱𝗶𝗻𝗴𝘀:\n 🔹 EU consumer participation in DeFi is still limited, but access is getting easier through crypto-asset service providers (CASPs) and AI-en",
-      "score": 45,
-      "score_breakdown": "+20 mots forts: mica, casp, crypto | +10 Géo EU: mica | ×1.5 (<24h)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de la régulation des stablecoins et e-money tokens sous la directive MiCA."
-    },
-    {
       "hash": "6c939672b654d2ad",
       "source_name": "JORF - Bancaire",
       "source_type": "rss",
@@ -4432,7 +4378,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -5422,7 +5368,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e044e28669113af5",
@@ -6052,7 +5998,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "688edc97080af0e8",
@@ -6088,7 +6034,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "f246973e51538aa1",
@@ -6106,7 +6052,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "09dd1be0ce2a02d5",
@@ -6286,7 +6232,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e07bdca7be13a0cf",
@@ -6304,7 +6250,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "eb24ea243ae1a386",
@@ -6322,7 +6268,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0c36db3cc10748cd",
@@ -6340,7 +6286,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'une affaire de blanchiment, domaine clé de la lutte anti-blanchiment."
     },
     {
       "hash": "0af249764a96a6ae",
@@ -6412,7 +6358,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4f8c53212079693b",
@@ -6466,7 +6412,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e5cdacdb6faf5726",
@@ -6502,7 +6448,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e6266c4deb89e47d",
@@ -6520,7 +6466,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ee7d88ff2900412f",
@@ -6538,7 +6484,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "15a8d50848d09186",
@@ -6556,7 +6502,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "bcea53cabf47b957",
@@ -6574,7 +6520,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "2b3cf2a9f8728ca2",
@@ -6988,7 +6934,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7007,24 +6953,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la supervision bancaire et la conformité réglementaire par la présentation de la BCE au Parlement européen."
-    },
-    {
-      "hash": "e51f33902aaa9641",
-      "source_name": "Le Monde Économie",
-      "source_type": "press",
-      "category": "presse",
-      "title": "La télévision contrainte de se transformer pour éviter de disparaître",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-      "author": "",
-      "published": "2026-12-25T15:00:00",
-      "summary": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
-      "score": 13,
-      "score_breakdown": "+5 mots moyens: ppe | +3 Presse | +3 Géo Intl: sfo | ×1.2 (<3d)",
-      "doc_type": null,
-      "action_class": "info",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "453f955c78e28b11",
@@ -7132,7 +7060,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7330,7 +7258,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "0d5027a32fa99700",
@@ -7618,7 +7546,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public étranger et d'abus de confiance, violations majeures des règles anticorruption et de gouvernance."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agent public, violation majeure des règles de conformité et de gouvernance d'entreprise."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7636,7 +7564,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et des paiements détournés pour des campagnes électorales."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption impliquant des pratiques de facturation opaques et de financement illégal de campagnes électorales."
     },
     {
       "hash": "1777c2da774d4cec",
@@ -7747,7 +7675,7 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption impliquant un dirigeant d'entreprise."
     }
   ],
-  "last_update": "2026-12-28T07:08:08.177294+00:00",
+  "last_update": "2026-12-28T15:08:52.056491+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
