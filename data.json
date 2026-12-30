@@ -958,7 +958,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret modifie les règles applicables aux prestataires de services de paiement selon le code monétaire et financier, relevant de la conformité réglementaire financière."
+      "ai_summary": "Ce décret modifie les règles applicables aux prestataires de services de paiement selon le code monétaire et financier, relevant directement de la conformité financière."
     },
     {
       "hash": "fceacecac41bf614",
@@ -1210,7 +1210,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Ce décret concerne la conformité financière car il modifie les règles de déblocage anticipé du PER, produit d'épargne retraite, impactant les obligations réglementaires des gestionnaires et prestataires."
+      "ai_summary": "Ce décret concerne la conformité financière car il modifie les règles de déblocage anticipé du PER, instrument d'épargne retraite encadré par le code monétaire et financier."
     },
     {
       "hash": "48b5a5667713b58a",
@@ -1678,7 +1678,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Approbation des modifications des régimes d'assurance vieillesse complémentaire et invalidité-décès de la CAVOM, relevant de la conformité des régimes sociaux professionnels."
+      "ai_summary": "Cet arrêté approuve les modifications des règlements d'assurance complémentaire vieillesse et invalidité-décès, relevant de la conformité réglementaire des régimes sociaux professionnels."
     },
     {
       "hash": "27447a0201625a21",
@@ -2110,7 +2110,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions et des échanges de données fiscales automatisés."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des enquêtes transfrontalières, des sanctions, des échanges de données fiscales et des investigations sur les cryptomonnaies."
     },
     {
       "hash": "3d03ffdc037d8e52",
@@ -2128,7 +2128,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet arrêté concerne la conformité financière car il fixe les justifications requises pour l'attribution d'aides au logement, incluant les relevés d'identité bancaire obligatoires."
+      "ai_summary": "Cet arrêté modifie les justifications requises pour obtenir une aide au logement, incluant des documents de séjour et un relevé d'identité bancaire pour le versement des aides."
     },
     {
       "hash": "ca0bfc352ba1dda2",
@@ -2524,7 +2524,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "1b00a1b98b14c457",
@@ -3065,24 +3065,6 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Cet article concerne la conformité financière car l'ACPR contrôle les pratiques des assureurs concernant les bonus des fonds euros."
-    },
-    {
-      "hash": "4b2c12b8da107a3d",
-      "source_name": "JORF - Financier",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Décret du 22 décembre 2026 portant fin de délégation de procureur financier (chambres régionales des comptes)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055334060",
-      "author": "Premier ministre",
-      "published": "2026-12-24T00:00:00",
-      "summary": "Il est mis fin à la délégation de M. Damien DUNOGUE, premier conseiller de chambre régionale des comptes, dans les fonctions de procureur financier près la chambre régionale des comptes Grand Est, à compter du 1er janvier 2027.\nLe Premier ministre est responsable de l'application du présent décret, qui sera publié au Journal officiel de la République française.",
-      "score": 54,
-      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.2 (<3d)",
-      "doc_type": "DÉCRET",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "85a0a65740948744",
@@ -3787,22 +3769,22 @@
       "ai_summary": "Ce décret concerne la conformité financière car il établit des contrôles pour prévenir le financement du terrorisme et de la prolifération d'armes."
     },
     {
-      "hash": "2ac4c49893fd5615",
-      "source_name": "JORF - Sanctions",
+      "hash": "50ae81ba279a1db8",
+      "source_name": "JORF - Financier",
       "source_type": "rss",
       "category": "autorite_fr",
-      "title": "Arrêté du 17 décembre 2026 imposant des obligations de service public sur les services aériens entre Clermont-Ferrand et Paris (Orly)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319616",
-      "author": "Ministère des transports",
-      "published": "2026-12-23T00:00:00",
-      "summary": "Les obligations de service public dont le contenu est annexé au présent arrêté sont imposées sur les services aériens réguliers entre Clermont-Ferrand et Paris (Orly), à compter du 1er septembre 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE1. Les obligations de service public imposées sur les services aériens réguliers entre l'aéroport de Clermont-Ferrand et celui de Paris (Orly) sont les suivantes :En termes de fréquences minimales :Les services doiv",
+      "title": "Décret du 22 décembre 2026 portant fin de délégation de procureur financier dirigeant le ministère public (chambres régionales des comptes)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055334066",
+      "author": "Premier ministre",
+      "published": "2026-12-24T00:00:00",
+      "summary": "Il est mis fin à la délégation de M. Laurent CALBO, premier conseiller de chambre régionale des comptes, dans les fonctions de procureur financier dirigeant le ministère public près la chambre régionale et territoriale des comptes Antilles-Guyane, à compter du 1er janvier 2027.\nLe Premier ministre est responsable de l'application du présent décret qui sera publié au Journal officiel de la République française.",
       "score": 45,
       "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×1.0 (7d)",
-      "doc_type": "ARRÊTÉ",
+      "doc_type": "DÉCRET",
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "fcf657356744050a",
@@ -4396,7 +4378,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "544de3b44c5fee9a",
@@ -4450,7 +4432,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article traite du contrôle financier par l'armée cubaine via GAESA, conglomérat opaque contrôlant 40-70% de l'économie, relevant de la conformité financière et des risques géopolitiques."
+      "ai_summary": "Cet article concerne la conformité financière car il traite du contrôle d'entités économiques par l'armée cubaine et des enjeux de sanctions américaines liés au blanchiment d'actifs."
     },
     {
       "hash": "7984a62a9c900288",
@@ -5353,6 +5335,24 @@
       "ai_summary": "Cet article évalue la conformité des États-Unis aux normes anti-blanchiment, anti-terrorisme et anti-prolifération du FATF."
     },
     {
+      "hash": "2ac4c49893fd5615",
+      "source_name": "JORF - Sanctions",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 17 décembre 2026 imposant des obligations de service public sur les services aériens entre Clermont-Ferrand et Paris (Orly)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319616",
+      "author": "Ministère des transports",
+      "published": "2026-12-23T00:00:00",
+      "summary": "Les obligations de service public dont le contenu est annexé au présent arrêté sont imposées sur les services aériens réguliers entre Clermont-Ferrand et Paris (Orly), à compter du 1er septembre 2027.\nLe présent arrêté sera publié au Journal officiel de la République française.\nANNEXE1. Les obligations de service public imposées sur les services aériens réguliers entre l'aéroport de Clermont-Ferrand et celui de Paris (Orly) sont les suivantes :En termes de fréquences minimales :Les services doiv",
+      "score": 36,
+      "score_breakdown": "+25 Source FR | +20 Géo FR: français, française, journal officiel | ×0.8 (14d)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "9df01f86e112ac36",
       "source_name": "AMF France (X)",
       "source_type": "rss",
@@ -5386,7 +5386,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "e044e28669113af5",
@@ -5674,7 +5674,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite des réformes du système d'application de la loi en Corée du Sud, notamment les pénalités de protection des données et les programmes de dénonciation."
+      "ai_summary": "Les réformes sud-coréennes affectent l'application des lois financières, les pénalités de conformité et les mesures anti-fraude."
     },
     {
       "hash": "0a32ef19777041e6",
@@ -5783,6 +5783,42 @@
       "status": "new",
       "early_brief": false,
       "ai_summary": "Le Listing Act vise à simplifier l'accès aux marchés de capitaux en harmonisant les règles, ce qui relève de la conformité financière réglementaire."
+    },
+    {
+      "hash": "30f3ece34663254a",
+      "source_name": "ACPR",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "N° 186 : Les scénarios climatiques de court terme du NGFS appliqués au secteur de l’assurance-vie : résultats et enseignements d’une simulation - Banque de France",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdGh0ZlUzTURMRVNZNWJ6SkdJNXZDb1Y1NkxFdDJ4NU5zaTZaOFVubEQ4TGVpVm90V0RjdEtLLVhuTFpmV1FxTE1va0h6QzZDWGk5d183dHZ5MVgtaW1tdExFSFdGN0w5OWlWanEyRXM4M2ZaV1l4LXhqaG5xempqbktXOFNTQUJXOVFzVElxTU1wS3lOTVNoOUJIUUJ3bldZbEJPNXhBd3NnU29fdGNhbHVQOFBlSzVTY2M0SEtpMWNyTS0tTjM2d3lSaHBpZ21haVBxSDN3aEJLRTRsa240QlBubFdZRW9YMDlsZ2dpbHBJUHc0aGZTUHFKVm5haGpf?oc=5",
+      "author": "",
+      "published": "2026-11-30T08:00:00",
+      "summary": "N° 186 : Les scénarios climatiques de court terme du NGFS appliqués au secteur de l’assurance-vie : résultats et enseignements d’une simulation&nbsp;&nbsp;Banque de France",
+      "score": 30,
+      "score_breakdown": "+5 mots moyens: banque | +25 Source FR | +20 Géo FR: france, banque de france | ×0.6 (>14d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
+      "hash": "3d38e4bab53eaaf3",
+      "source_name": "Conseil d'État (JURICAF)",
+      "source_type": "rss",
+      "category": "jurisprudence",
+      "title": "France, Conseil d'État, 6ème chambre jugeant seule, 28 décembre 2026, 500974",
+      "url": "http://juricaf.org/arret/FRANCE-CONSEILDETAT-20261228-500974",
+      "author": "6ème chambre jugeant seule",
+      "published": "2026-12-28T12:00:00",
+      "summary": "Vu la procédure suivante :    L’association Lury sans Eoliennes, M. B..., M. et Mme O..., Mme F..., M. et Mme R..., M. W..., M. L..., et la société Pery – Tremblay ont demandé à la cour administrative d’appel de Versailles d’annuler l’arrêté du préfet du Cher du 24 août 2022 accordant à la société Lury Energie une autorisation environnementale pour la construction et l’exploitation d’un parc éolien composé de trois aérogénérateurs et d’un poste de livraison sur le territoire de la commune de Lur",
+      "score": 30,
+      "score_breakdown": "+5 mots moyens: ppe | +20 Géo FR: france | ×1.2 (<3d)",
+      "doc_type": null,
+      "action_class": "info",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
     },
     {
       "hash": "268e78be5565a289",
@@ -6034,7 +6070,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "688edc97080af0e8",
@@ -6070,7 +6106,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "f246973e51538aa1",
@@ -6088,7 +6124,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "09dd1be0ce2a02d5",
@@ -6268,7 +6304,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e07bdca7be13a0cf",
@@ -6286,7 +6322,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "eb24ea243ae1a386",
@@ -6304,7 +6340,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "0c36db3cc10748cd",
@@ -6358,7 +6394,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Cet article traite de conformité financière car il couvre des accusations FCPA (Foreign Corrupt Practices Act) et une condamnation pour corruption étrangère."
     },
     {
       "hash": "a25b788cea5f319c",
@@ -6412,7 +6448,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "4f8c53212079693b",
@@ -6466,7 +6502,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance."
     },
     {
       "hash": "e5cdacdb6faf5726",
@@ -6487,24 +6523,6 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de corruption et de pots-de-vin impliquant des contrats publics et militaires."
     },
     {
-      "hash": "f32238c521d4e6d3",
-      "source_name": "JORF - Blanchiment",
-      "source_type": "rss",
-      "category": "autorite_fr",
-      "title": "Arrêté du 27 novembre 2026 portant création de la spécialité « Art de la reliure et de la dorure » de brevet national des métiers d'art et fixant ses modalités de délivrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260288",
-      "author": "Ministère de l'éducation nationale",
-      "published": "2026-12-16T00:00:00",
-      "summary": "Il est créé la spécialité « Art de la reliure et de la dorure » de brevet national des métiers d'art dont la définition et les conditions de délivrance sont fixées par le présent arrêté.La présentation synthétique du référentiel du diplôme est définie en annexe I du présent arrêté.\nLe référentiel des activités professionnelles est défini en annexe II, et le référentiel de compétences est défini en annexe III.\nLe référentiel d'évaluation est fixé en annexe IV du présent arrêté qui comprend les pa",
-      "score": 20,
-      "score_breakdown": "+25 Source FR | ×0.8 (14d)",
-      "doc_type": "ARRÊTÉ",
-      "action_class": "action",
-      "status": "new",
-      "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
-    },
-    {
       "hash": "ecea9655afd2f0b6",
       "source_name": "Conseil d'État (JURICAF)",
       "source_type": "rss",
@@ -6520,7 +6538,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "e6266c4deb89e47d",
@@ -6538,7 +6556,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "ee7d88ff2900412f",
@@ -6556,7 +6574,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "15a8d50848d09186",
@@ -6574,7 +6592,7 @@
       "action_class": "action",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "bcea53cabf47b957",
@@ -6592,7 +6610,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cette décision de cassation en matière de corruption concerne directement la conformité financière en établissant la jurisprudence sur les infractions de corruption."
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "94f624449d418076",
@@ -6610,7 +6628,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Cet article concerne la conformité financière car il traite de fraude massive, de cybercriminalité et de vol de fonds, enjeux majeurs de la conformité anti-blanchiment et AML."
+      "ai_summary": "Cet article concerne la conformité financière car il traite des pertes financières liées aux cyberattaques et à la fraude, problématiques critiques de la conformité."
     },
     {
       "hash": "2b3cf2a9f8728ca2",
@@ -6865,6 +6883,24 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites FCPA contre un trader de Vitol pour corruption internationale."
     },
     {
+      "hash": "f32238c521d4e6d3",
+      "source_name": "JORF - Blanchiment",
+      "source_type": "rss",
+      "category": "autorite_fr",
+      "title": "Arrêté du 27 novembre 2026 portant création de la spécialité « Art de la reliure et de la dorure » de brevet national des métiers d'art et fixant ses modalités de délivrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260288",
+      "author": "Ministère de l'éducation nationale",
+      "published": "2026-12-16T00:00:00",
+      "summary": "Il est créé la spécialité « Art de la reliure et de la dorure » de brevet national des métiers d'art dont la définition et les conditions de délivrance sont fixées par le présent arrêté.La présentation synthétique du référentiel du diplôme est définie en annexe I du présent arrêté.\nLe référentiel des activités professionnelles est défini en annexe II, et le référentiel de compétences est défini en annexe III.\nLe référentiel d'évaluation est fixé en annexe IV du présent arrêté qui comprend les pa",
+      "score": 15,
+      "score_breakdown": "+25 Source FR | ×0.6 (>14d)",
+      "doc_type": "ARRÊTÉ",
+      "action_class": "action",
+      "status": "new",
+      "early_brief": false,
+      "ai_summary": null
+    },
+    {
       "hash": "094de87a2099da21",
       "source_name": "BIS - Speeches",
       "source_type": "rss",
@@ -7024,7 +7060,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "318fea6fb0b11273",
@@ -7150,7 +7186,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "Hors périmètre compliance"
+      "ai_summary": null
     },
     {
       "hash": "35bd1a0df000054f",
@@ -7600,7 +7636,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": null
+      "ai_summary": "Hors périmètre compliance"
     },
     {
       "hash": "fab8f4f36abe0904",
@@ -7636,7 +7672,7 @@
       "action_class": "info",
       "status": "new",
       "early_brief": false,
-      "ai_summary": "L'article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des règles de conformité."
+      "ai_summary": "Cet article concerne la conformité financière car il traite d'accusations de corruption d'agents publics étrangers et d'abus de confiance, violations majeures des règles de conformité."
     },
     {
       "hash": "22b9b4653ccaa4f3",
@@ -7765,7 +7801,7 @@
       "ai_summary": "Cet article concerne la conformité financière car il traite de poursuites judiciaires pour corruption impliquant un dirigeant d'entreprise."
     }
   ],
-  "last_update": "2026-12-29T22:58:51.001620+00:00",
+  "last_update": "2026-12-30T04:09:53.524210+00:00",
   "last_updated": "2026-06-09T12:16:04.020884",
   "last_fetch": "2026-06-09T12:16:04.020884",
   "generated_at": "2026-06-09T12:16:04.020884"
